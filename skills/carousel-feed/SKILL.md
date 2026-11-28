@@ -120,6 +120,38 @@
 
 - Jangan menambah hashtag asal banyak dan jangan memakai hashtag yang tidak nyambung dengan topik.
 
+## Sesuaikan caption per platform
+
+- Jangan menempel caption yang sama di semua platform. Pesannya tetap satu, cara ngomongnya ikut kebiasaan tiap platform.
+
+- Instagram: caption panjang, ajak swipe sampai akhir, CTA DM kata kunci, misalnya DM kata CEK ke @bustanularifin.sukses.
+
+- Threads: caption pendek kayak ngobrol, di bawah 500 karakter, CTA balas kata kunci di utas, karena Threads tidak bisa kirim DM otomatis.
+
+- Facebook Fanpage: caption santai, ajak komentar dan cerita pengalaman, CTA tulis kata kunci plus nomor titiknya di komentar.
+
+- X: caption paling pendek dan nendang, di bawah 280 karakter, CTA balas atau DM kata kunci.
+
+## Jadwalkan dan pasang balasan otomatis
+
+- Jadwalkan satu carousel di tiap platform dengan selang satu jam, urutannya Instagram dulu, lalu Threads, lalu Facebook, lalu X.
+
+- Jadwalkan lewat Repliz sebagai album 5 gambar, dengan waktu tayang dalam UTC, misalnya Instagram 12.00 WIB sama dengan 05.00 UTC.
+
+- Cek ulang jadwal di Repliz sebelum jam tayang dan pastikan statusnya pending, bukan sudah terbit atau gagal.
+
+- Pasang balasan otomatis kata kunci sebelum jam tayang pertama, supaya yang DM atau komen tidak mentok.
+
+- Balasan DM jangan mengulang isi caption. Beri nilai baru yang belum ada di caption, misalnya 3 pertanyaan diagnosa singkat yang jawabannya membantu membaca bocornya, lalu minta mereka balas dengan jawaban itu.
+
+- Balasan publik untuk yang komen kata kunci cukup mengarahkan ke DM, misalnya "Siap, cek DM kamu ya. Aku udah kirim cara ngeceknya di sana."
+
+- Batasi balasan otomatis satu kali per orang per hari dan beri jeda sekitar 10 sampai 20 detik supaya terasa natural.
+
+- Di Threads balasan otomatis hanya bisa membalas komen, tidak bisa kirim DM, jadi beri diagnosanya langsung di balasan publik.
+
+- Di X tidak ada otomatisasi, jadi balasan kata kunci di sana harus dibalas manual.
+
 ## Available connectors
 
 - [Canva](/opt/hatch/connectors/canva/CONNECTOR.md) for membuat dan mengekspor desain carousel yang bisa diedit.

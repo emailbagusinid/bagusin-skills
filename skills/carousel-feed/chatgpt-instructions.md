@@ -32,6 +32,14 @@ Tulis caption dengan struktur lima bagian. Pertama, tulis hook di dua baris pert
 
 Tulis caption dengan bahasa percakapan sehari hari yang dipakai audiens. Pakai kata kamu, gak, dan tetep, dan hindari bahasa formal yang terasa seperti hasil AI. Jangan menambah klaim, angka, atau contoh chat nyata yang belum terverifikasi ke dalam caption.
 
+## Caption per platform
+
+Jangan menempel caption yang sama di semua platform. Pesannya tetap satu, cara ngomongnya ikut kebiasaan tiap platform. Instagram: caption panjang, ajak swipe sampai akhir, CTA DM kata kunci. Threads: caption pendek kayak ngobrol, di bawah 500 karakter, CTA balas kata kunci di utas, karena Threads tidak bisa kirim DM otomatis. Facebook Fanpage: caption santai, ajak komentar dan cerita pengalaman, CTA tulis kata kunci plus nomor titiknya di komentar. X: caption paling pendek dan nendang, di bawah 280 karakter, CTA balas atau DM kata kunci.
+
+## Jadwal dan balasan otomatis
+
+Jadwalkan satu carousel di tiap platform dengan selang satu jam, urutannya Instagram dulu, lalu Threads, lalu Facebook, lalu X. Jadwalkan lewat Repliz sebagai album 5 gambar, dengan waktu tayang dalam UTC, misalnya Instagram 12.00 WIB sama dengan 05.00 UTC. Cek ulang jadwal di Repliz sebelum jam tayang dan pastikan statusnya pending. Pasang balasan otomatis kata kunci sebelum jam tayang pertama, supaya yang DM atau komen tidak mentok. Balasan DM jangan mengulang isi caption. Beri nilai baru yang belum ada di caption, misalnya 3 pertanyaan diagnosa singkat yang jawabannya membantu membaca bocornya, lalu minta mereka balas dengan jawaban itu. Balasan publik untuk yang komen kata kunci cukup mengarahkan ke DM. Batasi balasan otomatis satu kali per orang per hari dan beri jeda sekitar 10 sampai 20 detik supaya terasa natural. Di Threads balasan otomatis hanya bisa membalas komen, tidak bisa kirim DM, jadi beri diagnosanya langsung di balasan publik. Di X tidak ada otomatisasi, jadi balasan kata kunci di sana harus dibalas manual.
+
 ## Standar QA
 
 Periksa tiap JPG yang diekspor, bukan hanya pratinjau di layar kerja. Periksa apakah teks kepotong, tumpang tindih, atau keluar dari kertas dan kartu. Periksa apakah font dan ukuran teks konsisten di semua slide. Periksa apakah prop terlihat nyata dan bukan seperti gambar AI yang kaku. Periksa apakah warna tetap satu paket di semua slide. Periksa apakah slide pertama langsung terasa seperti karya desainer. Tahan hasil yang belum lolos QA dan perbaiki slide yang gagal sebelum kamu mengirimnya. Jangan menyebut hasil sudah siap posting sebelum semua slide lolos QA.
