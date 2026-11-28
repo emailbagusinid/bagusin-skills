@@ -296,6 +296,32 @@
 
 - Tinjau rencana mingguan sekali seminggu: apa yang terbit, hasilnya terhadap baseline, apa yang belum diketahui, dan satu perubahan untuk diuji minggu berikutnya. Pisahkan hasil organik dan berbayar.
 
+## Tema visual master spreadsheet
+
+- Master spreadsheet tidak dibiarkan polos. Terapkan tema visual brand di tiap tab bulanan, supaya enak dilihat dan gampang dibaca sekilas.
+
+- Palet Bagusin: ungu gelap #221C35 untuk header, ungu #7C3AED untuk aksen, ungu muda #F5F3FF untuk baris selang-seling. Warna tab mengikuti bulan: ungu untuk bulan berjalan, ungu gelap untuk bulan berikutnya.
+
+- Baris header: isi ungu gelap, teks putih tebal, rata tengah. Bekukan baris header. Baris isi selang-seling putih dan ungu muda.
+
+- Beri warna pada kolom Platform: Instagram merah muda, Threads abu-abu, Facebook biru, X ungu gelap dengan teks putih. Beri warna pada kolom Tujuan: TOFU biru, MOFU ungu, BOFU hijau. Beri warna pada kolom Status terbit: Dijadwalkan kuning, Terbit hijau, Draft abu-abu, Gagal merah.
+
+- Atur lebar kolom supaya pesan, CTA, dan caption terbaca tanpa harus melebar-melebar terus. Pesan dan caption paling lebar, lalu CTA, arah visual, dan hasil.
+
+## Dashboard di sheet pertama
+
+- Buat satu sheet "Dashboard" sebagai tab pertama master spreadsheet. Dashboard ini sumber utama untuk mengecek performa media sosial: berapa konten yang sudah terbit, berapa yang masih direncanakan, per bulan dan per hari.
+
+- Semua angka di dashboard dihitung otomatis dengan rumus dari tab bulanan. Jangan isi angka manual. Kalau ada angka yang tidak cocok, perbaiki datanya di tab bulanan, bukan di dashboard.
+
+- Isi dashboard: kartu KPI di atas (total slot konten, sudah terbit, dijadwalkan, menunggu verifikasi, slot kosong, persen terbit), tabel konten per platform, tabel konten per funnel TOFU/MOFU/BOFU, tabel cek per bulan (satu baris per tab bulan, tambah baris baru tiap bulan baru dibuat), dan blok cek per hari (satu sel tanggal yang bisa diganti, lalu ringkasan dan per platform untuk tanggal itu).
+
+- Tambah dua grafik: grafik batang konten per platform dan grafik pie status konten, dari tabel yang sama di dashboard.
+
+- Bagian hasil: hitung berapa konten yang sudah ada datanya di kolom Hasil. Kolom Hasil diisi mingguan (jangkauan, simpan, bagikan, DM) beserta tanggal pengambilannya. Jangan isi data yang belum ada dengan nol.
+
+- Status "Pending saat dibuat" berarti jadwal sudah dibuat tapi terbitnya belum diverifikasi. Setelah verifikasi, ubah jadi "Terbit" dan isi Link terbit.
+
 ## Alur balasan: komen sampai DM
 
 - Aturan ini berlaku umum untuk carousel apa pun, bukan cuma satu contoh. Tiap carousel cukup isi variabelnya: kata kunci, jenis nilai baru di DM, dan teks balasan publik.
@@ -327,3 +353,11 @@
 - Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.
 
 - If nothing here fits, look on the web for a maintained API or MCP server and set it up with [Custom Connectors and MCPs](/opt/muse/skills/custom-connector-setup/SKILL.md), or build a custom connector.
+
+## Aturan pembaruan skill
+
+- Apa pun yang diperintahkan pengguna dan sudah terverifikasi hasilnya, langsung masukkan ke skill ini. Jangan menunggu diminta lagi. Perintah yang belum terverifikasi jangan ditulis sebagai aturan yang sudah jalan.
+
+- Pembaruan mencakup langkah kerjanya, bukan cuma hasilnya. Tulis sumber, alat, dan cara verifikasinya, supaya orang lain bisa mengulang langkah yang sama.
+
+- Setelah file skill lokal diperbarui, dorong ke repo skill dan catat commit-nya. Kalau dorongan ditolak, jangan mengulang diam-diam; simpan dulu di lokal dan beri tahu pengguna.
