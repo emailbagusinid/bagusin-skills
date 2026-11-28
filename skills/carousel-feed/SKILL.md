@@ -36,6 +36,20 @@
 
 - Tulis satu pesan dan satu ajakan bertindak untuk tiap carousel.
 
+## Tentukan arah visual
+
+- Setelah niche, tujuan, pesan, dan CTA dipilih, AI yang merekomendasikan arah visual, bukan cuma menunggu referensi dari pengguna.
+
+- Beri 3 pilihan arah visual yang cocok dengan niche, tujuan, dan pesan itu. Tiap pilihan berisi nama arahnya, palet warna, kesan tipografi, jangkar visual atau prop utamanya, dan suasana yang ditimbulkan.
+
+- Pengguna tinggal memilih satu arah visual dari rekomendasi itu, atau menyebut referensinya sendiri, misalnya dengan mengunggah gambar contoh.
+
+- Satu carousel memakai satu arah visual yang sama di semua slide. Ganti arah visual antar carousel supaya hasilnya tidak monoton.
+
+- Arah visual harus mendukung pesan, bukan mengalihkan perhatian dari pesan. Keterbacaan teks tetap yang utama.
+
+- Contoh arah visual, bukan daftar baku: Struk Kasir dengan kertas krem, huruf hitam tebal, aksen merah, dan prop struk; Dark Executive Editorial dengan tinta gelap, putih, dan aksen violet; Foto Editorial dengan foto nyata dan diagram; Minimal Clean dengan ruang kosong dan satu aksen warna.
+
 ## Jaga isi dan gaya
 
 - Pertahankan isi yang sudah kuat saat kamu mengganti visual.
