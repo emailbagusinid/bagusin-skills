@@ -9,6 +9,10 @@ description: Buat carousel feed Instagram dan Threads yang hooknya membuat orang
 
 # Carousel Feed
 
+## Alur kerja lengkap
+
+Ikuti langkah ini secara berurutan untuk tiap carousel atau single feed. Jangan loncat ke langkah berikutnya sebelum langkah sebelumnya selesai dan dikunci. 1. Tentukan niche. 2. Pilih tujuan, pesan, dan CTA dari rekomendasi AI. 3. Kunci isi konten, termasuk jumlah slide dan isi tiap slide. 4. Tentukan arah visual dari riset referensi. 5. Generate visual dengan Gemini dan Canva sampai draf 95 persen final, lalu QA. 6. Tulis caption per platform. 7. Hubungkan Repliz, unggah JPG, jadwalkan, dan pasang balasan otomatis. 8. Verifikasi tiap postingan terbit dan catat hasilnya.
+
 ## Tentukan niche dulu
 
 Sebelum menentukan tujuan, pesan, dan CTA, tanyakan dulu niche apa yang mau dikhususkan untuk carousel ini. Kalau niche sudah disebut di brief, pakai niche itu dan jangan tanya lagi. Kalau belum disebut, tanyakan dengan opsi di bawah ini dan biarkan pengguna memilih satu, atau menyebut niche sendiri kalau tidak ada di daftar. Opsi niche: AI dan teknologi, bisnis, content creation, design, edukasi, entertainment, mindset, personal finance, health and fitness atau wellness, productivity, relationship, food and cooking, fashion and beauty. Pilih satu niche utama untuk tiap carousel. Jangan campur dua niche dalam satu carousel. Topik, contoh, bahasa, dan CTA harus disesuaikan dengan niche yang sudah dipilih. Kalau topik yang diminta keluar dari niche itu, beri tahu pengguna dan tanyakan apakah niche-nya mau diganti atau topiknya disesuaikan.

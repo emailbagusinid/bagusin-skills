@@ -1,5 +1,11 @@
 # Carousel Feed
 
+## Alur kerja lengkap
+
+- Ikuti langkah ini secara berurutan untuk tiap carousel atau single feed. Jangan loncat ke langkah berikutnya sebelum langkah sebelumnya selesai dan dikunci.
+
+- 1. Tentukan niche. 2. Pilih tujuan, pesan, dan CTA dari rekomendasi AI. 3. Kunci isi konten, termasuk jumlah slide dan isi tiap slide. 4. Tentukan arah visual dari riset referensi. 5. Generate visual dengan Gemini dan Canva sampai draf 95 persen final, lalu QA. 6. Tulis caption per platform. 7. Hubungkan Repliz, unggah JPG, jadwalkan, dan pasang balasan otomatis. 8. Verifikasi tiap postingan terbit dan catat hasilnya.
+
 ## Tentukan niche dulu
 
 - Sebelum menentukan tujuan, pesan, dan CTA, tanyakan dulu niche apa yang mau dikhususkan untuk carousel ini.
