@@ -232,6 +232,14 @@
 
 - Setelah jam tayang lewat, verifikasi tiap postingan benar-benar terbit di platformnya dan catat tautannya. Jangan menyebut terbit hanya karena nomor jadwal sudah dibuat.
 
+- Begitu postingan terverifikasi terbit, langsung isi kolom Link terbit dan ubah kolom Status terbit di master spreadsheet Google Sheets. Jangan ditunda sampai akhir minggu.
+
+- Seminggu sekali, perbarui kolom Hasil di master spreadsheet untuk tiap baris yang sudah tayang: jangkauan, simpan, bagikan, dan jumlah DM atau komentar kata kunci yang masuk. Isi per platform, jangan digabung.
+
+- Tulis tanggal pengambilan hasil di kolom Hasil, supaya angkanya bisa dibandingkan dengan periode yang sama.
+
+- Jangan isi data yang tidak ada dengan nol. Kosongkan kolomnya kalau datanya belum tersedia, dan catat apa yang belum diketahui.
+
 ## Rencana konten batch dan master plan
 
 - Kerja satu hari bisa menyiapkan konten untuk 3 hari atau 7 hari ke depan. Jangan kerjakan satu konten lalu berhenti tanpa rencana hari berikutnya.
