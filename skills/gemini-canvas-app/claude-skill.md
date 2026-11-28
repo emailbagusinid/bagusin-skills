@@ -6,6 +6,7 @@ This skill is separate from any content workflow skill (for example carousel-fee
 
 ## Before you start
 
+0. Know the user's goal and big idea FIRST, before the blueprint and before building. Ask and record: (a) the big idea of the app for its users — what it takes the user from and to, in one or two sentences; (b) who the user is — one clear role; (c) what problems the app solves — real problems the user has today, each with a matching feature or step in the app; (d) what outcome is expected from using the app, with a measurable success metric, separating achieved results from hypotheses still to be tested; (e) what the app does NOT do. Write these as the opening section of the blueprint ("Big Idea and Problems Solved"). If the user cannot answer yet, help them formulate it first — do not proceed to the blueprint.
 1. You need a verified workflow and a v1.0 blueprint: system name, non-negotiable principles, ordered menus/steps, one-record data model, integrations, background-automation needs, the system prompt for Google Canvas, and limits. Never build the app from an untested workflow.
 2. The user decides the system name (offer 2–3 options).
 3. Know which Google account owns the Gemini conversation. Sign-in goes through the secure vault, never through chat.

@@ -14,12 +14,23 @@ Skill ini **terpisah** dari skill carousel-feed. Skill carousel-feed berisi alur
 
 ## Prasyarat
 
-1. **Alur kerja yang sudah terverifikasi.** Aplikasi Canvas dibangun dari blueprint, bukan dari nol. Blueprint ditulis dulu dari skill alur kerja yang sudah terbukti lewat hasil nyata (contoh: carousel 1 yang sudah tayang dan terverifikasi terbit). Jangan membangun aplikasi dari alur yang belum teruji.
+1. **Goal dan ide besar pengguna sudah diketahui.** Sebelum blueprint ditulis dan sebelum aplikasi dibangun, tanyakan dulu dan catat: ide besar aplikasi ini bagi penggunanya seperti apa yang diharapkan, siapa penggunanya, masalah apa yang diselesaikan aplikasi ini, dan hasil apa yang diharapkan dari pemakaian aplikasi. Jangan membangun aplikasi sebelum keempat hal ini jelas. Lihat "Langkah 0" di bawah.
+2. **Alur kerja yang sudah terverifikasi.** Aplikasi Canvas dibangun dari blueprint, bukan dari nol. Blueprint ditulis dulu dari skill alur kerja yang sudah terbukti lewat hasil nyata (contoh: carousel 1 yang sudah tayang dan terverifikasi terbit). Jangan membangun aplikasi dari alur yang belum teruji.
 2. **Blueprint v1.0.** Satu dokumen berisi: nama sistem, prinsip yang tidak boleh dilanggar, daftar menu/langkah berurutan, model data satu record, integrasi, kebutuhan otomatisasi latar belakang, prompt sistem untuk Google Canvas, dan batas. Simpan di folder file goal/proyek.
 3. **Akun Google pemilik aplikasi.** Tentukan akun mana yang menjadi pemilik percakapan pembuatan di Gemini, dan minta izin memakai browser dengan akun itu. Login Google dilakukan lewat Secure Vault, tidak pernah lewat chat.
 4. **Nama sistem diputuskan pengguna.** Tawarkan 2–3 opsi nama, pengguna memilih satu. Nama yang dipilih dipakai konsisten di aplikasi, blueprint, dan skill.
 
 ## Langkah kerja
+
+### 0. Kenali dulu goal dan ide besar pengguna (WAJIB, sebelum blueprint)
+Skill ini tidak boleh langsung membangun aplikasi. Tanyakan dulu dan catat jawaban pengguna:
+1. **Ide besar aplikasi ini bagi penggunanya seperti apa yang diharapkan?** Minta pengguna menjelaskan dalam satu-dua kalimat: aplikasi ini membawa pengguna dari mana ke mana. Contoh jawaban yang benar: "satu sistem kerja kreator yang membawa satu konten dari ide sampai terbit dan terukur, tanpa menyusun ulang cara kerja untuk setiap konten dan setiap brand."
+2. **Siapa penggunanya?** Satu peran yang jelas (misalnya operator/kreator, bukan "semua orang"). Catat juga tingkat keahliannya dan apa yang sudah mereka kuasai.
+3. **Masalah apa yang diselesaikan aplikasi ini?** Daftar masalah nyata yang dialami pengguna hari ini (misalnya: bingung mulai dari mana, kualitas tidak konsisten, alat terpencar, caption ditempel sama di semua platform, konten dikira sudah tayang padahal belum, ketergantungan pada orang tertentu, terlalu banyak yang harus diingat, tidak bisa jalan tanpa langganan pihak ketiga). Setiap masalah harus punya jawaban berupa fitur atau langkah di aplikasi; masalah tanpa jawaban berarti aplikasinya belum lengkap.
+4. **Hasil apa yang diharapkan dari pemakaian aplikasi?** Bukan sekadar "bisa posting", tapi hasil yang bisa diperiksa (misalnya: operator bisa menjalankan alur sendiri berulang-ulang dengan kualitas konsisten, tanpa menunggu arahan tiap konten). Tetapkan ukuran keberhasilannya (misalnya menit kerja aktif operator, beban revisi, jumlah aset lolos QA, ketepatan jadwal) dan pisahkan antara target yang sudah tercapai dan hipotesis yang masih harus diuji (misalnya "satu operator menangani sepuluh brand" adalah hipotesis, bukan hasil).
+5. **Batasnya apa?** Apa yang aplikasi ini TIDAK lakukan (misalnya tidak memposting tanpa izin tayang, tidak menggantikan penilaian manusia untuk QA akhir dan balasan DM).
+
+Tulis keempat jawaban ini sebagai bagian pembuka blueprint ("Ide Besar dan Masalah yang Diselesaikan") sebelum langkah 1. Kalau pengguna belum bisa menjawab, jangan lanjut ke blueprint — bantu mereka merumuskannya dulu dengan pertanyaan di atas.
 
 ### 1. Tulis blueprint dulu
 - Satu konten/record memakai satu format, satu niche utama, satu tujuan, satu pesan, satu CTA (sesuaikan dengan alur kerja yang dipakai).
