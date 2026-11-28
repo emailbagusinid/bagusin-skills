@@ -4,7 +4,19 @@
 
 - Ikuti langkah ini secara berurutan untuk tiap carousel atau single feed. Jangan loncat ke langkah berikutnya sebelum langkah sebelumnya selesai dan dikunci.
 
-- 1. Tentukan niche. 2. Pilih tujuan, pesan, dan CTA dari rekomendasi AI. 3. Kunci isi konten, termasuk jumlah slide dan isi tiap slide. 4. Tentukan arah visual dari riset referensi. 5. Generate visual dengan Gemini dan Canva sampai draf 95 persen final, lalu QA. 6. Tulis caption per platform. 7. Hubungkan Repliz, unggah JPG, jadwalkan, dan pasang balasan otomatis. 8. Verifikasi tiap postingan terbit dan catat hasilnya.
+- 1. Pilih format: single feed atau carousel. 2. Tentukan niche. 3. Pilih tujuan, pesan, dan CTA dari rekomendasi AI. 4. Kunci isi konten, termasuk jumlah slide dan isi tiap slide. 5. Tentukan arah visual dari riset referensi. 6. Generate visual dengan Gemini dan Canva sampai draf 95 persen final, lalu QA. 7. Tulis caption per platform. 8. Hubungkan Repliz, unggah JPG, jadwalkan, dan pasang balasan otomatis. 9. Verifikasi tiap postingan terbit dan catat hasilnya.
+
+## Pilih format dulu
+
+- Sebelum menentukan niche, tanyakan dulu ke pengguna: konten ini mau dibuat sebagai single feed atau carousel?
+
+- Kalau format sudah disebut di brief, pakai format itu dan jangan tanya lagi. Kalau belum disebut, tanyakan dengan dua pilihan ini dan biarkan pengguna memilih satu.
+
+- Opsi format: single feed, satu gambar utuh dengan satu pesan; atau carousel, 5 sampai 20 slide dengan satu pesan yang dipecah per slide.
+
+- Format yang dipilih menentukan langkah selanjutnya: single feed berarti satu gambar, satu pesan, tanpa jumlah slide; carousel berarti kunci dulu jumlah slide dan isi tiap slide sebelum arah visual.
+
+- Jangan generate visual sebelum format dikunci.
 
 ## Tentukan niche dulu
 
@@ -92,7 +104,7 @@
 
 ## Buat visual dengan Gemini dan Canva
 
-- Mulai generate hanya setelah semua yang di awal sudah dikunci: niche, tujuan, pesan, CTA, isi tiap slide, dan arah visual. Jangan generate sebelum ada satu pun yang belum dikunci.
+- Mulai generate hanya setelah semua yang di awal sudah dikunci: format, niche, tujuan, pesan, CTA, isi konten, dan arah visual. Jangan generate sebelum ada satu pun yang belum dikunci.
 
 - Minta Gemini membuat elemen atau prop gambar saja, sesuai arah visual yang sudah dipilih, termasuk palet dan suasananya.
 
@@ -244,11 +256,11 @@
 
 - Kerja satu hari bisa menyiapkan konten untuk 3 hari atau 7 hari ke depan. Jangan kerjakan satu konten lalu berhenti tanpa rencana hari berikutnya.
 
-- Buat rencana konten batch dari alur skill ini. Tiap hari dalam rencana berisi satu konten yang menjalankan 8 langkah alur kerja lengkap, dari niche sampai verifikasi terbit.
+- Buat rencana konten batch dari alur skill ini. Tiap hari dalam rencana berisi satu konten yang menjalankan 9 langkah alur kerja lengkap, dari format sampai verifikasi terbit.
 
 - Satu konten bisa tayang di beberapa platform di hari yang sama dengan selang satu jam, seperti carousel 1 yang tayang di Instagram, Threads, Facebook, dan X di hari yang sama.
 
-- Catat semua rencana di satu master spreadsheet sebagai sumber kebenaran. Template-nya ada di file content-plan-template.csv di folder skill ini. Kolomnya: tanggal, hari, platform, akun, niche, tujuan dan tahap funnel, pesan, CTA, kata kunci, jumlah slide, isi dikunci, arah visual, link Canva, JPG final, caption, jadwal tayang, Schedule ID Repliz, balasan otomatis, status terbit, link terbit, dan hasil.
+- Catat semua rencana di satu master spreadsheet sebagai sumber kebenaran. Template-nya ada di file content-plan-template.csv di folder skill ini. Kolomnya: tanggal, hari, platform, akun, format (single feed atau carousel), niche, tujuan dan tahap funnel, pesan, CTA, kata kunci, jumlah slide, isi dikunci, arah visual, link Canva, JPG final, caption, jadwal tayang, Schedule ID Repliz, balasan otomatis, status terbit, link terbit, dan hasil.
 
 - Bagi master spreadsheet per bulan. Satu tab untuk satu bulan, namanya bulan dan tahun, misalnya "November 2026" lalu "Desember 2026".
 
