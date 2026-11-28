@@ -33,9 +33,13 @@ Tulis dengan bahasa percakapan sehari hari yang dipakai audiens. Pakai kata kamu
 
 ## Buat visual dengan Gemini dan Canva
 
-Minta Gemini membuat elemen atau prop gambar saja, misalnya mesin struk, kertas struk, kertas kusut, gulungan struk, buku spiral, atau pensil merah. Jangan minta Gemini membuat satu slide penuh dengan teks, karena teksnya rawan salah, kepotong, dan terkesan AI. Simpan prop sebagai gambar terpisah sebelum kamu membawanya ke Canva.
+Mulai generate hanya setelah semua yang di awal sudah dikunci: niche, tujuan, pesan, CTA, isi tiap slide, dan arah visual. Jangan generate sebelum ada satu pun yang belum dikunci. Minta Gemini membuat elemen atau prop gambar saja, misalnya mesin struk, kertas struk, kertas kusut, gulungan struk, buku spiral, atau pensil merah, sesuai arah visual yang sudah dipilih, termasuk palet dan suasananya. Jangan minta Gemini membuat satu slide penuh dengan teks, karena teksnya rawan salah, kepotong, dan terkesan AI. Simpan prop sebagai gambar terpisah sebelum kamu membawanya ke Canva.
 
-Rakit layout, teks, dan susunan slide di Canva. Atur margin aman supaya teks tidak menyentuh tepi slide. Hapus latar putih pada logo sebelum kamu menaruhnya di slide. Ekspor tiap slide sebagai JPG berukuran 1080 kali 1350. Jangan memakai pratinjau HTML dan ilustrasi garis sebagai file akhir untuk posting.
+Rakit layout, teks, dan susunan slide di Canva, memakai isi yang sudah dikunci kata per kata, tanpa mengubah isinya. Atur margin aman supaya teks tidak menyentuh tepi slide. Hapus latar putih pada logo sebelum kamu menaruhnya di slide. Ekspor tiap slide sebagai JPG berukuran 1080 kali 1350. Jangan memakai pratinjau HTML dan ilustrasi garis sebagai file akhir untuk posting.
+
+## Draf pertama harus 95 persen final
+
+Draf pertama yang disajikan ke pengguna harus sudah 95 persen final: cocok dengan brief yang sudah dikunci, isinya sama dengan isi yang dikunci, arah visualnya sama dengan yang dipilih, jumlah slide-nya benar, dan palet serta tipografinya konsisten. Sisa 5 persennya hanya revisi kecil, misalnya geser posisi, rapikan jarak, atau perbaiki satu dua kata atas permintaan pengguna. Bukan ganti konsep, bukan ganti isi, dan bukan ganti arah visual. Sebelum menyajikan draf pertama, periksa sendiri tiap slide terhadap brief yang dikunci. Kalau ada slide yang menyimpang dari brief, perbaiki dulu sebelum ditunjukkan ke pengguna. Sajikan draf pertama sebagai draf 95 persen final untuk direview, lengkap dengan catatan per slide tentang apa yang masih bisa direvisi kecil.
 
 ## Lakukan QA sebelum kirim
 
