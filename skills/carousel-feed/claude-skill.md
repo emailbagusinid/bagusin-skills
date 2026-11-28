@@ -9,9 +9,13 @@ description: Buat carousel feed Instagram dan Threads yang hooknya membuat orang
 
 # Carousel Feed
 
+## Tentukan niche dulu
+
+Sebelum menentukan tujuan, pesan, dan CTA, tanyakan dulu niche apa yang mau dikhususkan untuk carousel ini. Kalau niche sudah disebut di brief, pakai niche itu dan jangan tanya lagi. Kalau belum disebut, tanyakan dengan opsi di bawah ini dan biarkan pengguna memilih satu, atau menyebut niche sendiri kalau tidak ada di daftar. Opsi niche: AI dan teknologi, bisnis, content creation, design, edukasi, entertainment, mindset, personal finance, health and fitness atau wellness, productivity, relationship, food and cooking, fashion and beauty. Pilih satu niche utama untuk tiap carousel. Jangan campur dua niche dalam satu carousel. Topik, contoh, bahasa, dan CTA harus disesuaikan dengan niche yang sudah dipilih. Kalau topik yang diminta keluar dari niche itu, beri tahu pengguna dan tanyakan apakah niche-nya mau diganti atau topiknya disesuaikan.
+
 ## Tujuan
 
-Tentukan satu tujuan untuk tiap carousel sebelum kamu menulis isi. Ukur hasil dari swipe sampai akhir dan dari bagikan, bukan dari likes saja. Rancang tiap carousel supaya jangkauannya sampai ke non follower, bukan hanya ke follower saat ini. Buat sampul sebagai hook pertama yang membuat orang berhenti dan mau swipe. Tulis satu pesan dan satu ajakan bertindak untuk tiap carousel.
+Tentukan satu tujuan untuk tiap carousel sebelum kamu menulis isi, dan turunkan tujuan itu dari niche yang sudah dipilih. Ukur hasil dari swipe sampai akhir dan dari bagikan, bukan dari likes saja. Rancang tiap carousel supaya jangkauannya sampai ke non follower, bukan hanya ke follower saat ini. Buat sampul sebagai hook pertama yang membuat orang berhenti dan mau swipe. Tulis satu pesan dan satu ajakan bertindak untuk tiap carousel.
 
 ## Jaga isi dan gaya
 
