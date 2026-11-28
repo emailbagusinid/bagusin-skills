@@ -232,6 +232,24 @@
 
 - Setelah jam tayang lewat, verifikasi tiap postingan benar-benar terbit di platformnya dan catat tautannya. Jangan menyebut terbit hanya karena nomor jadwal sudah dibuat.
 
+## Rencana konten batch dan master plan
+
+- Kerja satu hari bisa menyiapkan konten untuk 3 hari atau 7 hari ke depan. Jangan kerjakan satu konten lalu berhenti tanpa rencana hari berikutnya.
+
+- Buat rencana konten batch dari alur skill ini. Tiap hari dalam rencana berisi satu konten yang menjalankan 8 langkah alur kerja lengkap, dari niche sampai verifikasi terbit.
+
+- Satu konten bisa tayang di beberapa platform di hari yang sama dengan selang satu jam, seperti carousel 1 yang tayang di Instagram, Threads, Facebook, dan X di hari yang sama.
+
+- Catat semua rencana di satu master spreadsheet sebagai sumber kebenaran. Template-nya ada di file content-plan-template.csv di folder skill ini. Kolomnya: tanggal, hari, platform, akun, niche, tujuan dan tahap funnel, pesan, CTA, kata kunci, jumlah slide, isi dikunci, arah visual, link Canva, JPG final, caption, jadwal tayang, Schedule ID Repliz, balasan otomatis, status terbit, link terbit, dan hasil.
+
+- Isi satu baris untuk tiap platform di tiap tanggal. Jangan gabung beberapa platform dalam satu baris, supaya status dan tautan tiap platform bisa dicek sendiri.
+
+- Hubungkan rencana ini dengan Google Calendar. Buat satu event kalender untuk tiap slot tayang, judulnya berisi tanggal, platform, dan judul konten, waktunya sama dengan jadwal tayang di Repliz, dan deskripsinya berisi kata kunci, tautan Canva, tautan JPG, dan tautan terbit setelah tayang.
+
+- Perbarui status di spreadsheet dan kalender setelah tiap langkah selesai: isi dikunci, draf 95 persen final, caption selesai, dijadwalkan, terbit, lalu hasil setelah 24 jam.
+
+- Tinjau rencana mingguan sekali seminggu: apa yang terbit, hasilnya terhadap baseline, apa yang belum diketahui, dan satu perubahan untuk diuji minggu berikutnya. Pisahkan hasil organik dan berbayar.
+
 ## Alur balasan: komen sampai DM
 
 - Aturan ini berlaku umum untuk carousel apa pun, bukan cuma satu contoh. Tiap carousel cukup isi variabelnya: kata kunci, jenis nilai baru di DM, dan teks balasan publik.
@@ -255,6 +273,10 @@
 - [Canva](/opt/hatch/connectors/canva/CONNECTOR.md) for membuat dan mengekspor desain carousel yang bisa diedit.
 
 - [Repliz](~/workspace/custom-connectors/custom.repliz/CONNECTOR.md) for mengunggah gambar, menjadwalkan postingan, dan memasang balasan otomatis kata kunci di Instagram, Threads, Facebook, dan X.
+
+- [Google Calendar](/opt/hatch/connectors/google_calendar/CONNECTOR.md) for membuat event tiap slot tayang dalam rencana konten batch.
+
+- [Google Sheets](/opt/hatch/connectors/google_sheets/CONNECTOR.md) for master spreadsheet rencana konten, dengan template content-plan-template.csv di folder skill ini.
 
 - Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.
 
