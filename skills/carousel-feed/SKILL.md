@@ -250,6 +250,12 @@
 
 - Catat semua rencana di satu master spreadsheet sebagai sumber kebenaran. Template-nya ada di file content-plan-template.csv di folder skill ini. Kolomnya: tanggal, hari, platform, akun, niche, tujuan dan tahap funnel, pesan, CTA, kata kunci, jumlah slide, isi dikunci, arah visual, link Canva, JPG final, caption, jadwal tayang, Schedule ID Repliz, balasan otomatis, status terbit, link terbit, dan hasil.
 
+- Bagi master spreadsheet per bulan. Satu tab untuk satu bulan, namanya bulan dan tahun, misalnya "November 2026" lalu "Desember 2026".
+
+- Tiap tab hanya berisi tanggal bulan itu, dan konten bulan itu berakhir di tanggal terakhir bulan itu. Misalnya November 2026 hanya berisi 28, 29, dan 30 November, karena bulan sudah berjalan.
+
+- Di akhir bulan, buat tab bulan berikutnya dengan header yang sama sebelum mengisi konten bulan baru. Jangan campur dua bulan dalam satu tab.
+
 - Isi satu baris untuk tiap platform di tiap tanggal. Jangan gabung beberapa platform dalam satu baris, supaya status dan tautan tiap platform bisa dicek sendiri.
 
 - Hubungkan rencana ini dengan Google Calendar. Buat satu event kalender untuk tiap slot tayang, judulnya berisi tanggal, platform, dan judul konten, waktunya sama dengan jadwal tayang di Repliz, dan deskripsinya berisi kata kunci, tautan Canva, tautan JPG, dan tautan terbit setelah tayang.
