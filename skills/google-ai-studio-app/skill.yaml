@@ -1,0 +1,5 @@
+name: "google_ai_studio_app"
+title: "Google AI Studio App Builder"
+description: "Ubah alur kerja yang sudah terverifikasi menjadi aplikasi interaktif di Google AI Studio mode Build: langkah berurutan yang bisa dikunci, rekomendasi AI di bagian penting, dropdown pilihan baku, generate gambar live lewat Nano Banana, dan mode manual yang tetap jalan tanpa ketergantungan pihak ketiga."
+category: "Work and knowledge"
+include_in_prompt: true

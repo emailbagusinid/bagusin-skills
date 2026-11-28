@@ -1,3 +1,9 @@
+# ⚠️ SKILL INI SUDAH TIDAK DIPAKAI LAGI
+
+**Per 28 November 2026 (keputusan Boss, voice call 17.34 WIB), skill gemini-canvas-app digantikan oleh skill `google-ai-studio-app` (folder `skills/google-ai-studio-app/`).** Pembuatan aplikasi pindah dari Gemini Canvas ke Google AI Studio (https://aistudio.google.com/apps). Alasannya: Gemini Canvas hanya pratinjau HTML statis tanpa akses API, jadi gambar harus disematkan dulu sebagai base64 dan tidak bisa generate live — penyematan base64 raksasa bahkan merusak aplikasi total 3 kali. Google AI Studio mode Build membuat aplikasi sungguhan yang memakai Gemini API key dan bisa memanggil model gambar Nano Banana secara live. Tautan Canvas versi 10 poin https://share.gemini.google/NX2UDct5j9QH tetap sebagai arsip. Folder skill ini dipertahankan sebagai arsip dan JANGAN dipakai untuk membangun aplikasi baru.
+
+---
+
 # Skill: Gemini Canvas App Builder
 
 ## Apa ini
