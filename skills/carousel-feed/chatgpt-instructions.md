@@ -8,7 +8,7 @@ Sebelum menentukan tujuan, pesan, dan CTA, tanyakan dulu niche apa yang mau dikh
 
 ## Tujuan
 
-Buat carousel yang terlihat seperti karya ahli sosial media, bukan karya amatir. Ukur hasilnya dari orang yang swipe sampai akhir dan dari orang yang membagikan carousel, bukan dari likes saja. Rancang carousel supaya jangkauannya sampai ke non follower, bukan hanya ke follower saat ini. Tentukan satu tujuan, satu pesan, dan satu ajakan bertindak untuk tiap carousel, dan turunkan ketiganya dari niche yang sudah dipilih.
+Buat carousel yang terlihat seperti karya ahli sosial media, bukan karya amatir. Ukur hasilnya dari orang yang swipe sampai akhir dan dari orang yang membagikan carousel, bukan dari likes saja. Rancang carousel supaya jangkauannya sampai ke non follower, bukan hanya ke follower saat ini. Setelah niche dipilih, AI yang merekomendasikan tujuan, pesan, dan CTA, bukan cuma menunggu ide dari pengguna. Beri 3 pilihan tujuan yang cocok dengan niche itu, masing-masing dengan tahap funnel dan KPI utamanya: TOFU untuk ditemukan dan dijangkau non-follower, MOFU untuk membantu pertimbangan, BOFU untuk mendorong tindakan yang bisa ditelusuri. Beri 3 pilihan pesan yang cocok dengan niche dan tujuan itu, satu pesan untuk tiap pilihan. Beri 3 pilihan CTA yang cocok dengan niche, pesan, dan tahap funnel itu. Pengguna tinggal memilih satu tujuan, satu pesan, dan satu CTA dari rekomendasi itu, atau menyebut pilihannya sendiri kalau tidak ada yang cocok. Satu carousel atau satu single feed memakai satu tujuan, satu pesan, dan satu CTA yang sudah dipilih. Aturan ini berlaku untuk carousel maupun single feed.
 
 ## Prinsip isi dan gaya
 

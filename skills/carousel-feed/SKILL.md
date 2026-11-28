@@ -14,6 +14,18 @@
 
 ## Tentukan tujuan dan ukuran
 
+- Setelah niche dipilih, AI yang merekomendasikan tujuan, pesan, dan CTA, bukan cuma menunggu ide dari pengguna.
+
+- Beri 3 pilihan tujuan yang cocok dengan niche itu, masing-masing dengan tahap funnel dan KPI utamanya: TOFU untuk ditemukan dan dijangkau non-follower, MOFU untuk membantu pertimbangan, BOFU untuk mendorong tindakan yang bisa ditelusuri.
+
+- Beri 3 pilihan pesan yang cocok dengan niche dan tujuan itu, satu pesan untuk tiap pilihan.
+
+- Beri 3 pilihan CTA yang cocok dengan niche, pesan, dan tahap funnel itu.
+
+- Pengguna tinggal memilih satu tujuan, satu pesan, dan satu CTA dari rekomendasi itu, atau menyebut pilihannya sendiri kalau tidak ada yang cocok.
+
+- Satu carousel atau satu single feed memakai satu tujuan, satu pesan, dan satu CTA yang sudah dipilih. Aturan ini berlaku untuk carousel maupun single feed.
+
 - Tentukan satu tujuan untuk tiap carousel sebelum kamu menulis isi, dan turunkan tujuan itu dari niche yang sudah dipilih.
 
 - Ukur hasil dari swipe sampai akhir dan dari bagikan, bukan dari likes saja.
