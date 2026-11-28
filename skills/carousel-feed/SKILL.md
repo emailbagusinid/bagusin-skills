@@ -210,6 +210,22 @@
 
 - Pasang balasan otomatis sebelum jam tayang pertama, supaya yang DM atau komen tidak mentok.
 
+## Koneksi Repliz
+
+- Hubungkan Repliz dan pastikan akun Premium-nya aktif. Periksa akun tiap platform sudah terhubung, dan pakai akun brand yang benar, jangan pakai akun brand lain.
+
+- Unggah JPG final ke storage Repliz dulu, satu per satu, sampai selesai dan dapat URL publiknya. Jangan menjadwalkan sebelum semua gambar terunggah.
+
+- Jadwalkan sebagai album dengan caption per platform yang sudah ditulis, selang satu jam, urutannya Instagram dulu, lalu Threads, lalu Facebook, lalu X, dengan waktu tayang dalam UTC.
+
+- Jangan menjadwalkan tanpa izin tayang yang mengikat versi, kanal, dan waktu.
+
+- Cek ulang jadwal di Repliz sebelum jam tayang dan pastikan statusnya pending, bukan sudah terbit atau gagal.
+
+- Pasang balasan otomatis kata kunci sebelum jam tayang pertama, sesuai alur balasan di atas.
+
+- Setelah jam tayang lewat, verifikasi tiap postingan benar-benar terbit di platformnya dan catat tautannya. Jangan menyebut terbit hanya karena nomor jadwal sudah dibuat.
+
 ## Alur balasan: komen sampai DM
 
 - Aturan ini berlaku umum untuk carousel apa pun, bukan cuma satu contoh. Tiap carousel cukup isi variabelnya: kata kunci, jenis nilai baru di DM, dan teks balasan publik.
@@ -231,6 +247,8 @@
 ## Available connectors
 
 - [Canva](/opt/hatch/connectors/canva/CONNECTOR.md) for membuat dan mengekspor desain carousel yang bisa diedit.
+
+- [Repliz](~/workspace/custom-connectors/custom.repliz/CONNECTOR.md) for mengunggah gambar, menjadwalkan postingan, dan memasang balasan otomatis kata kunci di Instagram, Threads, Facebook, dan X.
 
 - Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.
 
