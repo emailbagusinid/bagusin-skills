@@ -140,17 +140,25 @@
 
 - Cek ulang jadwal di Repliz sebelum jam tayang dan pastikan statusnya pending, bukan sudah terbit atau gagal.
 
-- Pasang balasan otomatis kata kunci sebelum jam tayang pertama, supaya yang DM atau komen tidak mentok.
+- Pasang balasan otomatis sebelum jam tayang pertama, supaya yang DM atau komen tidak mentok.
 
-- Balasan DM jangan mengulang isi caption. Beri nilai baru yang belum ada di caption, misalnya 3 pertanyaan diagnosa singkat yang jawabannya membantu membaca bocornya, lalu minta mereka balas dengan jawaban itu.
+## Alur balasan: komen sampai DM
 
-- Balasan publik untuk yang komen kata kunci cukup mengarahkan ke DM, misalnya "Siap, cek DM kamu ya. Aku udah kirim cara ngeceknya di sana."
+- Aturan ini berlaku umum untuk carousel apa pun, bukan cuma satu contoh. Tiap carousel cukup isi variabelnya: kata kunci, jenis nilai baru di DM, dan teks balasan publik.
+
+- Pilih satu kata kunci untuk tiap carousel. Satu kata, gampang diketik, sama dengan kata di slide terakhir dan caption.
+
+- Alurnya lima langkah. Pertama, orang komen kata kunci di postingan atau langsung DM kata kunci. Kedua, balas komennya secara publik dengan singkat, tanpa memberi jawabannya di sana, dan arahkan ke DM. Ketiga, kirim DM pembuka yang isinya nilai baru yang belum ada di caption, misalnya pertanyaan diagnosa, ceklist mandiri, atau template singkat yang bisa langsung dipakai. Keempat, minta mereka membalas dengan jawaban singkat itu, lalu bantu membaca hasilnya dan beri satu langkah pertama yang paling gampang. Kelima, kalau mereka membalas, lanjutkan obrolannya secara manual atau arahkan ke langkah berikutnya yang sudah ditentukan.
+
+- Balasan DM jangan pernah mengulang isi caption atau isi slide. Kalau jawabannya sudah ada di caption, orang tidak punya alasan untuk DM.
+
+- Balasan publik jangan memberi nilai utamanya. Tugasnya cuma mengarahkan orang ke DM.
 
 - Batasi balasan otomatis satu kali per orang per hari dan beri jeda sekitar 10 sampai 20 detik supaya terasa natural.
 
-- Di Threads balasan otomatis hanya bisa membalas komen, tidak bisa kirim DM, jadi beri diagnosanya langsung di balasan publik.
+- Di Instagram dan Facebook, alur penuhnya jalan: balas komen dan kirim DM. Di Threads, balasan otomatis hanya bisa membalas komen, tidak bisa kirim DM, jadi beri nilai barunya langsung di balasan publik. Di X tidak ada otomatisasi, jadi balasan kata kunci di sana harus dibalas manual.
 
-- Di X tidak ada otomatisasi, jadi balasan kata kunci di sana harus dibalas manual.
+- Contoh penerapan, bukan aturan baku: carousel pertama pakai kata kunci CEK, balasan publiknya "Siap, cek DM kamu ya. Aku udah kirim cara ngeceknya di sana.", dan DM-nya berisi 3 pertanyaan diagnosa singkat tentang produk yang paling sering ditanya, kalimat terakhir chat yang tidak jadi beli, dan apa yang disuruh setelah menawari.
 
 ## Available connectors
 
