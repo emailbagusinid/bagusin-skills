@@ -1,0 +1,124 @@
+# Skill: Gemini Canvas App Builder
+
+## Apa ini
+
+Skill ini mengubah sebuah alur kerja yang sudah terverifikasi (misalnya skill carousel-feed) menjadi aplikasi interaktif di **Gemini Canvas** (Google Canvas): satu aplikasi web yang memandu pengguna langkah demi langkah dari ide sampai hasil, dengan rekomendasi AI di bagian-bagian penting, penguncian tiap langkah, dan mode manual yang tetap jalan tanpa ketergantungan pihak ketiga.
+
+Skill ini **terpisah** dari skill carousel-feed. Skill carousel-feed berisi alur kerja kontennya; skill ini berisi cara mengubah alur kerja apa pun menjadi aplikasi Gemini Canvas. Contoh pertama yang dibangun dengan skill ini: **Bagusin Kreator Studio** (28 November 2026).
+
+## Kapan dipakai
+
+- Pengguna meminta alur kerja yang sudah ada dijadikan aplikasi / sistem / tool di Gemini Canvas atau Google Canvas.
+- Pengguna meminta aplikasi baru yang memandu langkah demi langkah dengan rekomendasi AI dan penguncian tiap langkah.
+- Jangan dipakai untuk sekadar membuat satu konten (pakai skill alur kerjanya langsung), dan jangan dipakai untuk membangun prototipe web di Muse (itu pekerjaan artifact, bukan Canvas).
+
+## Prasyarat
+
+1. **Alur kerja yang sudah terverifikasi.** Aplikasi Canvas dibangun dari blueprint, bukan dari nol. Blueprint ditulis dulu dari skill alur kerja yang sudah terbukti lewat hasil nyata (contoh: carousel 1 yang sudah tayang dan terverifikasi terbit). Jangan membangun aplikasi dari alur yang belum teruji.
+2. **Blueprint v1.0.** Satu dokumen berisi: nama sistem, prinsip yang tidak boleh dilanggar, daftar menu/langkah berurutan, model data satu record, integrasi, kebutuhan otomatisasi latar belakang, prompt sistem untuk Google Canvas, dan batas. Simpan di folder file goal/proyek.
+3. **Akun Google pemilik aplikasi.** Tentukan akun mana yang menjadi pemilik percakapan pembuatan di Gemini, dan minta izin memakai browser dengan akun itu. Login Google dilakukan lewat Secure Vault, tidak pernah lewat chat.
+4. **Nama sistem diputuskan pengguna.** Tawarkan 2–3 opsi nama, pengguna memilih satu. Nama yang dipilih dipakai konsisten di aplikasi, blueprint, dan skill.
+
+## Langkah kerja
+
+### 1. Tulis blueprint dulu
+- Satu konten/record memakai satu format, satu niche utama, satu tujuan, satu pesan, satu CTA (sesuaikan dengan alur kerja yang dipakai).
+- Urutan langkah dikunci dan tidak boleh loncat. Isi dikunci dulu sebelum arah visual.
+- Tulis prompt sistem untuk Google Canvas di dalam blueprint (bagian 7 blueprint Bagusin Kreator Studio adalah contohnya).
+- Catat keputusan yang hanya bisa dibuat manusia: siapa memberi ACC strategi, siapa memberi izin tayang, dan bahwa izin tayang mengikat versi, kanal, dan waktu.
+
+### 2. Bangun aplikasi baru di Gemini Canvas lewat browser
+- Buka percakapan pembuatan di Gemini dengan akun pemilik. Minta Gemini membuat aplikasi **BARU** dengan nama yang sudah dipilih.
+- **Jangan pernah** mengedit aplikasi Canvas lain yang sudah ada (misalnya "Tools Kreator") kecuali pengguna secara eksplisit memintanya.
+- Tempel prompt sistem dari blueprint beserta daftar menu/langkahnya.
+- Tema visual mengikuti brand (contoh Bagusin: ungu gelap #221C35, ungu #7C3AED, ungu muda #F5F3FF).
+- Perbaikan dan perubahan berikutnya **selalu** dilakukan di percakapan pembuatan yang sama, bukan dengan membuat aplikasi baru.
+
+### 3. Verifikasi di tautan berbagi, bukan hanya di preview
+- Setelah dibuat, buka **tautan berbagi (share link)** di tab baru dan klik tiap menu satu per satu.
+- Preview di percakapan pembuatan bukan bukti: ada fitur yang tampil di preview tapi hilang di tautan berbagi (pernah terjadi pada sidebar).
+- Verifikasi di viewport desktop **dan** mobile (atau minimal viewport HP sempit).
+
+### 4. Aturan tautan berbagi — PENTING
+- **Setiap pembaruan menghasilkan tautan berbagi BARU.** Tautan lama adalah snapshot versi lama dan tidak ikut berubah.
+- Setiap kali selesai memperbarui, ambil tautan berbagi terbaru, buka dan verifikasi isinya, lalu berikan tautan terbaru itu ke pengguna dan catat di memory. Jangan pernah memberikan tautan lama setelah ada pembaruan.
+- Simpan riwayat tautan dengan tanggal dan isi perubahannya di memory.
+
+### 5. Iterasi perbaikan
+- Kumpulkan masukan pengguna per langkah, lalu sampaikan ke Gemini dalam satu pesan perbaikan yang sama di percakapan pembuatan.
+- Jika dua perbaikan menyentuh aplikasi yang sama, kirimkan sebagai kelanjutan tugas browser yang sama supaya tidak ada dua agen yang mengedit bersamaan.
+- Setelah perbaikan, ulangi langkah 3 dan 4 (verifikasi di tautan berbagi terbaru).
+
+## Aturan desain aplikasi (pelajaran dari Bagusin Kreator Studio)
+
+### Navigasi
+- Desktop: sidebar kiri menempel setinggi layar (`height: 100vh`, sticky, bisa di-scroll sendiri), menampilkan semua menu sampai tombol bawah. Sidebar harus tampil juga di tautan berbagi, bukan hanya di preview.
+- Mobile: navigasi bawah tetap (bottom bar) dengan menu utama berikon, target sentuh minimal 44px, kolom isian huruf 16px supaya browser tidak auto-zoom saat mengetik.
+
+### Penguncian langkah
+- Langkah tidak langsung terkunci. Pengguna bebas memilih dulu, kunci hanya saat menekan tombol kunci.
+- Tombol kunci langkah tampil di bagian akhir setiap section. Begitu sampai di akhir suatu langkah, munculkan ajakan lanjut ke tab langkah berikutnya.
+- Langkah berikutnya baru terbuka penuh setelah langkah sebelumnya dikunci (sesuai aturan urutan kerja).
+
+### Rekomendasi AI
+- Setiap kolom yang harus diisi wajib punya rekomendasi AI, **kecuali** bagian yang memang harus manual sebagai ide besar pengguna (misalnya Topik / Ide Besar Konten). Untuk bagian manual itu, rekomendasi AI tetap dimunculkan sebagai saran saja, tidak mengisi otomatis.
+- **Jangan terlalu banyak tombol AI.** Rekomendasi AI cukup di bagian-bagian penting saja, supaya tampilan tetap simpel dan user friendly, tapi semua bagian tetap terisi.
+- Rekomendasi AI harus relevan dengan langkah-langkah sebelumnya (judul, niche, audiens, masalah, tujuan, pesan, CTA). Tampilkan konteks langkah sebelumnya di panel rekomendasi.
+- Aturan jumlah: rekomendasi pesan menampilkan **5 pesan** sekali klik; kalau pengguna menambah kolom sampai 7 kolom, sistem mengisi sesuai jumlah kolom yang tersedia (5 adalah jumlah awal, bukan batas kaku).
+- Untuk pesan: 3 pesan adalah jumlah minimal, pengguna boleh menambah dan menentukan sendiri inti pesannya. Rekomendasi AI maksimal 7 pesan penting.
+- Panel "Rekomendasi pengisian oleh AI" muncul di card utama langkah yang bersangkutan, bukan tersembunyi di sub-menu.
+
+### Pilihan (dropdown, bukan isian manual)
+- Pilihan yang daftarnya sudah baku harus berupa **dropdown**, bukan isian teks manual. Contoh: Niche Utama memakai dropdown 13 niche standar (AI dan teknologi, bisnis, content creation, design, edukasi, entertainment, mindset, personal finance, health and fitness atau wellness, productivity, relationship, food and cooking, fashion and beauty).
+- Kalau yang dicari tidak ada di dropdown, sediakan tombol "Minta referensi AI": pengguna menulis bidang/topiknya, AI memberi 5 referensi beserta alasannya, dan mengklik satu referensi langsung memakai nilai itu (nilai di luar daftar ikut masuk opsi dropdown).
+- Nilai contoh yang sudah terisi harus tetap bisa dipilih atau tetap tampil sebagai opsi.
+
+### Script Builder dan hook (Langkah 4 pada contoh Kreator Studio)
+- Tampilan Script Builder dibuat simpel: satu kartu per slide, kolom yang jelas (judul/tema, teks kata per kata, catatan visual), tidak berbelit.
+- Khusus Slide 1 (Hook / Pembuka), variasi rekomendasi AI dibangun dari kerangka hook kelas dunia, dan nama sumbernya ditampilkan di panel:
+  1. Brendan Kane — *Hook Point: How to Stand Out in a 3-Second World* (2020): Hook Point = Pattern Interrupt + Value Promise + Connection, aturan 3 detik, 5 jenis hook (Contrarian Insight, Shock Statistic, Relatable Pain, Curiosity Gap, Trend Tie-in), 3 pemicu (Tension, Specificity, Identity Signal).
+  2. Chip & Dan Heath — *Made to Stick* (2007): SUCCESs (Simple, Unexpected, Concrete, Credible, Emotional, Stories) dan Curiosity Gap.
+  3. Eugene Schwartz — *Breakthrough Advertising* (1966): 5 Stages of Awareness, hook dipilih sesuai tahap kesadaran audiens.
+  4. Joseph Sugarman — *The Adweek Copywriting Handbook*: Slippery Slide, First Sentence Rule, 30 psychological triggers.
+  5. John Caples — *Tested Advertising Methods* (1932): formula headline teruji (How-to, daftar angka, pertanyaan).
+  6. Robert Bly — *The Copywriter's Handbook*: tes 4 U's (Useful, Urgent, Unique, Ultra-specific).
+- Tiap variasi hook diberi label kerangka asalnya (misalnya "Hook Point — Curiosity Gap", "Schwartz — Problem-Aware").
+- Isi slide lainnya wajib relevan dan mengacu pada langkah-langkah sebelumnya.
+
+### Visual Direction dan generate gambar
+- Langkah Visual Direction menjadi sumber referensi bagaimana sistem melakukan generate visual di langkah berikutnya.
+- Sediakan kemampuan upload contoh (misalnya contoh carousel dari pengguna): sistem membaca referensinya lalu mengisi otomatis isian arah visual. Kalau upload dan pembacaan gambar tidak memungkinkan di Canvas, buat alur alternatif yang jelas (tempel tautan/deskripsi contoh) dan laporkan mana yang berhasil dibuat.
+- Langkah generate gambar bekerja sekaligus dari rancangan langkah-langkah sebelumnya: format dari langkah 1 (single feed atau carousel), detail dari langkah isi, referensi visual dari langkah arah visual.
+- Sertakan **prompt siap salin yang netral** (tanpa label Gemini Canvas) untuk tiap gambar/slide, supaya pengguna bisa generate di AI lain seperti ChatGPT atau Higgsfield.
+- Gambar memakai sistem pembuatan gambar Gemini sendiri sebisa mungkin di dalam Canvas. Batas jujur: aplikasi Canvas pada dasarnya adalah antarmuka panduan, bukan aplikasi yang bisa memanggil API gambar secara langsung. Sampaikan batas ini ke pengguna sebelum berjanji.
+
+### Caption dan salin sekali klik
+- Langkah caption menampilkan isian otomatis karena sistem sudah membaca langkah-langkah sebelumnya yang sudah disubmit dan dikunci; pengguna tinggal cek hasilnya.
+- Setiap platform punya tombol **salin sekali klik** untuk caption-nya. Struktur caption mengikuti skill alur kerja (per platform berbeda, pesan tetap satu, kata kunci tetap sama).
+
+### Koneksi pihak ketiga dan mode manual
+- Buat bagian **pengaturan koneksi tersendiri** untuk tiap layanan pihak ketiga (contoh: Repliz untuk penjadwalan, Google Calendar untuk event), dengan penjelasan cara menghubungkannya untuk pengguna umum.
+- Jika pengguna tidak punya akses ke layanan itu, sistem tetap bisa dipakai **manual dan berdiri sendiri** tanpa ketergantungan pihak ketiga: pengguna bisa download seluruh paket gambar yang sudah di-generate sekaligus, dan setiap caption siap salin untuk masing-masing platform, lalu posting mandiri. Pastikan alur manual ini mudah dilakukan.
+
+### Data contoh dan penyimpanan
+- Aplikasi boleh memuat data contoh supaya pengguna langsung melihat cara kerjanya, tapi tandai jelas sebagai contoh dan sediakan tombol "Muat Ulang Data Contoh" dan "Kosongkan Workspace".
+- Progres tersimpan di localStorage browser, jadi progres tersimpan per browser/perangkat. Sampaikan ini ke pengguna.
+- Jangan simpan kredensial, data pelanggan mentah, atau angka rahasia di dalam aplikasi atau di memory bersama.
+
+### Izin tayang
+- Keputusan tayang tetap dari pengguna. Brief per akun berasal dari pengguna.
+- Aplikasi tidak boleh memposting atau menjadwalkan tanpa izin tayang yang mengikat versi, kanal, dan waktu.
+
+## Batas dan kegagalan yang pernah terjadi (28 November 2026)
+
+- **Limit Gemini.** Pernah muncul "Limit reached. Resets 6:12 PM" saat memperbarui aplikasi. Kadang permintaan tetap terkirim dan Gemini tetap merespons; kadang tidak. Kalau limit memblokir, laporkan apa adanya dan tawarkan menunggu reset atau upgrade (Boss meng-upgrade lewat voucher Play Store yang ditukar jadi saldo, lalu upgrade lewat aplikasi Gemini di HP supaya saldo Play bisa dipakai).
+- **Preview rusak setelah pembaruan.** Pernah terjadi: jawaban Gemini kosong, preview menampilkan kode sumber sebagai teks, atau error `SyntaxError` / `ReferenceError` dan "Something went wrong". Penanganannya: pakai tombol "Fix error" Gemini; kalau gagal, kembalikan Canvas ke versi terakhir yang tampil benar, lalu lanjutkan perbaikan dari sana. Jangan membuat aplikasi baru untuk menutupi error.
+- **Penolakan aneh dari Gemini.** Tombol "Fix error" pernah menjawab tidak bisa membantu, dan satu permintaan penulisan ulang pernah ditolak. Kalau terjadi, ulangi permintaan dengan kata yang lebih spesifik atau kembalikan ke versi terakhir yang benar.
+- **Aplikasi Canvas tidak bisa memanggil API eksternal** (Repliz, Canva, dan sejenisnya) dan tidak bisa benar-benar me-render gambar seperti aplikasi penuh. Penjadwalan dan publikasi tetap berjalan lewat layanan aslinya dan lewat Muse. Sampaikan batas ini di awal, jangan menjanjikan otomatisasi penuh.
+- **Dua agen tidak boleh mengedit aplikasi yang sama bersamaan.** Selalu lanjutkan perbaikan lewat tugas browser yang sama.
+
+## Penyimpanan skill
+
+- Skill ini disimpan di repo privat bagusin-skills (`https://github.com/emailbagusinid/bagusin-skills`), folder `skills/gemini-canvas-app/`, terpisah dari `skills/carousel-feed/`.
+- File: `SKILL.md` (ini), `skill.yaml`, `chatgpt-instructions.md`, `claude-skill.md`.
+- Aturan Boss (28 November 2026): apa pun yang diperintahkan Boss dan sudah terverifikasi hasilnya, langsung masukkan ke skill, tanpa menunggu diminta lagi.

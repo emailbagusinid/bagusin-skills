@@ -1,0 +1,52 @@
+# Gemini Canvas App Builder — Skill for Claude
+
+Turn a verified workflow into an interactive app in Gemini Canvas (Google Canvas): a step-by-step app with lockable steps, AI recommendations on the important fields only, dropdowns for fixed option lists, and a manual mode that works without third-party services.
+
+This skill is separate from any content workflow skill (for example carousel-feed). The workflow skill holds the content workflow; this skill holds how to turn any workflow into a Canvas app.
+
+## Before you start
+
+1. You need a verified workflow and a v1.0 blueprint: system name, non-negotiable principles, ordered menus/steps, one-record data model, integrations, background-automation needs, the system prompt for Google Canvas, and limits. Never build the app from an untested workflow.
+2. The user decides the system name (offer 2–3 options).
+3. Know which Google account owns the Gemini conversation. Sign-in goes through the secure vault, never through chat.
+
+## Build
+
+- Ask Gemini to create a NEW app with the chosen name. Never edit another existing Canvas app unless the user explicitly asks.
+- Paste the system prompt from the blueprint with the menu/step list. Apply the brand theme.
+- All later fixes go through the same creation conversation, never a new app.
+
+## Verify — in the share link, not just the preview
+
+- Open the latest share link in a new tab and click every menu. A feature can appear in the conversation preview but be missing in the share link (this happened with a sidebar).
+- Check desktop and mobile widths.
+
+## Share-link rule — important
+
+- Every update produces a NEW share link. The old link is a snapshot of the old version and does not change. After each update, take the newest share link, open and verify it, give that link to the user, and record it with the date and what changed.
+
+## Design rules
+
+- Desktop: sticky full-height sidebar (100vh, scrollable on its own) with all menus, visible in the share link too. Mobile: fixed bottom navigation, 44px touch targets, 16px input text so the browser does not auto-zoom.
+- Steps are not locked automatically. The user chooses first and locks only by pressing the lock button. Put a lock button at the end of each section, and when a step ends, offer to continue to the next tab.
+- A later step only opens fully after the earlier step is locked, following the workflow order.
+- Every field that must be filled needs an AI recommendation, except the user's big idea (for example Topic / Big Idea), which stays manual — but still show AI recommendations there as suggestions only, never auto-filling.
+- Do not overload the app with AI buttons. AI recommendations belong on the important parts only, so the app stays simple and user friendly, while every part still gets filled.
+- AI recommendations must stay relevant to earlier steps (title, niche, audience, problem, goal, message, CTA). Show the earlier context in the recommendation panel.
+- Message recommendations: one click shows 5 messages; if the user adds columns up to 7, fill according to the number of columns. Minimum 3 messages; the user may add more and decide the core message. AI recommendations max 7 important messages.
+- Show an "AI fill recommendations" panel on the main card of the step, not hidden in a sub-menu.
+- Fixed option lists must be dropdowns, not manual text inputs. Example: Main Niche as a dropdown of 13 standard niches. If the wanted value is not in the list, provide an "Ask AI for references" button: the user writes the field/topic, the AI gives 5 references with reasons, and clicking one applies it (values outside the list join the dropdown options). Keep prefilled example values selectable.
+- Script Builder: keep it simple, one card per slide (title/theme, word-for-word text, visual note). For Slide 1 (Hook), build AI hook variations from world-class sources and show the sources in the panel: Brendan Kane, Hook Point (2020); Chip & Dan Heath, Made to Stick (2007); Eugene Schwartz, Breakthrough Advertising (1966); Joseph Sugarman, The Adweek Copywriting Handbook; John Caples, Tested Advertising Methods (1932); Robert Bly, The Copywriter's Handbook. Label each variation with its source framework.
+- Visual Direction is the reference source for image generation in the next step. Support uploading a reference example (for example a carousel) that the system reads and uses to auto-fill the visual direction; if upload and image reading are impossible in Canvas, provide a clear alternative flow (paste a link/description) and report honestly what worked.
+- The image generation step generates all images at once from the earlier steps: format from step 1 (single feed or carousel), details from the content step, visual reference from the direction step. Include a neutral copy-ready prompt (no Gemini Canvas label) per image/slide so the user can generate in another AI such as ChatGPT or Higgsfield. Use Gemini's own image generation as far as Canvas allows.
+- The caption step auto-fills from the earlier locked steps; the user only checks the result. Every platform gets a one-click copy button.
+- Provide a separate connection settings section for each third-party service (for example Repliz for scheduling, Google Calendar for events), with instructions for general users. If the user has no access, the app must still work manually and stand alone: the user can download the whole generated image package at once, and every caption is copy-ready per platform for manual posting.
+- Example data is allowed but must be clearly marked as example, with "Reload Example Data" and "Clear Workspace" buttons. Progress is stored in the browser's localStorage, per browser/device — tell the user.
+- Publication permission always stays with the user. The app must not post or schedule without binding permission (version, channel, time).
+
+## Honest limits
+
+- A Canvas app cannot call external APIs (scheduling tools, design tools) and cannot truly render images like a full app. Scheduling and publishing still run through the real services. Say this up front.
+- Gemini usage limits can appear; sometimes requests still go through, sometimes not. Report it as it is.
+- If an update breaks the preview (blank answer, raw source code shown, SyntaxError/ReferenceError), use Gemini's "Fix error" button; if that fails, restore the Canvas to the last version that rendered correctly and continue from there. Never create a new app to cover an error.
+- Never have two agents editing the same app at the same time.
