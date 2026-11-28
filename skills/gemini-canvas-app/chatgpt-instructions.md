@@ -45,6 +45,22 @@ This skill is separate from any content workflow skill (for example carousel-fee
 - Example data is allowed but must be clearly marked as example, with "Reload Example Data" and "Clear Workspace" buttons. Progress is stored in the browser's localStorage, per browser/device — tell the user.
 - Publication permission always stays with the user. The app must not post or schedule without binding permission (version, channel, time).
 
+## Sellability analysis — making the app a digital product
+
+The goal of this skill is not just to build apps, but to be a mass app-printing tool: users create many apps that solve many problems, and those apps are worth selling as digital products. Before an app is declared sellable, analyse it with evidence, not claims. The ambition is an app almost everyone in its segment wants — treat that as the bar, not a promise.
+
+- Do not sell before it is proven internally. Start internal, only consider selling after proven repeated use, stable quality, and measurable results.
+- Validate without forced interviews. Prefer voluntary responses (waitlist sign-ups, access requests, paid pre-orders) over required interviews.
+- Score 1–5 on each of these, and only sell when the total is at least 28 of 35 AND demand evidence scores at least 4:
+  1. The problem is real and frequent — how often, how painful (time, money, lost opportunity)?
+  2. One specific buyer segment — who they are, what they do, what they can pay, where they gather. "Everyone" means the app is not sharp yet.
+  3. Proof of demand — at least one of: voluntary waitlist, paid pre-order, access requests after a demo, or repeated internal use for at least 2 weeks.
+  4. Value versus price — one value sentence ("this app lets the user do X in Y minutes, without Z") and the buyer must feel the value is at least 10x the price. Decide the pricing model: one-time, subscription, or per app.
+  5. Different from free alternatives — what can this app do that manual work, a spreadsheet, or a plain AI chat cannot?
+  6. Usable in the first 5 minutes — a new user produces something useful within 5 minutes without long guidance.
+  7. Social proof and real results — real internal results only, never fabricated testimonials or unverified numbers.
+- After it is declared sellable: prepare an offer page (big idea, problems solved, demo or screenshots, price, how to use), start with one small segment, measure voluntary response, and expand only if proven. Record every printed app: big idea, problem, segment, demand evidence, price, and sellability score, so winning patterns can be repeated.
+
 ## Honest limits
 
 - A Canvas app cannot call external APIs (scheduling tools, design tools) and cannot truly render images like a full app. Scheduling and publishing still run through the real services. Say this up front.

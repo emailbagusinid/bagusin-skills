@@ -120,6 +120,29 @@ Tulis keempat jawaban ini sebagai bagian pembuka blueprint ("Ide Besar dan Masal
 - Keputusan tayang tetap dari pengguna. Brief per akun berasal dari pengguna.
 - Aplikasi tidak boleh memposting atau menjadwalkan tanpa izin tayang yang mengikat versi, kanal, dan waktu.
 
+## Analisis kelayakan jual sebagai produk digital (tujuan akhir skill ini)
+
+Tujuan skill ini bukan sekadar membuat aplikasi, tapi menjadi **alat pencetak aplikasi secara massive**: pengguna bisa menciptakan banyak aplikasi yang memecahkan banyak persoalan, dan aplikasi-aplikasi itu layak dijual sebagai produk digital. Karena itu, sebelum sebuah aplikasi dinyatakan layak jual, skill ini mewajibkan analisis berikut. Target ambisinya: aplikasi yang dibuat membuat hampir semua orang di segmennya tertarik — tapi angka itu adalah ambisi, bukan janji; yang diukur adalah bukti, bukan klaim.
+
+### Aturan utama
+- **Jangan jual sebelum terbukti dipakai internal.** Seperti aturan Bagusin: mulai untuk internal, baru pertimbangkan menjual sistem setelah terbukti (dipakai berulang, kualitas terjaga, hasil terukur). Aplikasi yang belum pernah menyelesaikan masalah nyata penggunanya sendiri belum layak dijual.
+- **Validasi tanpa wawancara wajib.** Utamakan respons sukarela terhadap konten atau penawaran (misalnya orang mendaftar waitlist, meminta akses, atau membayar pre-order) dibanding mewajibkan wawancara.
+
+### Checklist analisis (isi satu per satu, dengan bukti)
+1. **Masalahnya nyata dan sering.** Masalah apa yang diselesaikan? Seberapa sering dialami (harian/mingguan)? Seberapa sakit (waktu terbuang, uang hilang, peluang lepas)? Masalah yang jarang atau tidak sakit tidak layak dijual, betapa pun bagusnya aplikasinya.
+2. **Siapa pembelinya, spesifik.** Satu segmen yang jelas (bukan "semua orang"): siapa mereka, apa pekerjaannya, berapa daya belinya, di mana mereka berkumpul. Kalau segmennya "semua orang", aplikasinya belum tajam.
+3. **Bukti permintaan, bukan dugaan.** Minimal satu dari: waitlist yang terisi sukarela, pre-order berbayar, orang yang meminta akses setelah melihat demo, atau pemakaian berulang oleh pengguna internal selama minimal 2 minggu. Tanpa satu pun bukti ini, statusnya "belum teruji", bukan "layak jual".
+4. **Nilai yang dijanjikan vs harga.** Tulis satu kalimat nilai ("aplikasi ini membuat pengguna bisa X dalam Y menit, tanpa Z") dan bandingkan dengan harga yang diminta. Pembeli harus merasa nilai yang didapat minimal 10 kali lipat dari harga yang dibayar. Tentukan model harga: sekali bayar, langganan, atau per aplikasi.
+5. **Beda dari alternatif gratis.** Apa yang membuat aplikasi ini lebih baik dari cara manual, spreadsheet, atau AI chat biasa? Kalau jawabannya hanya "lebih rapi", belum cukup — harus ada yang tidak bisa didapat dari alternatif gratis (misalnya alur terkunci yang memaksa kualitas, rekomendasi yang relevan dengan langkah sebelumnya, mode manual tanpa pihak ketiga).
+6. **Mudah dipakai dalam 5 menit pertama.** Pengguna baru harus bisa menghasilkan sesuatu yang berguna dalam 5 menit pertama tanpa panduan panjang: data contoh yang jelas, langkah 1 yang tidak terkunci, rekomendasi AI di bagian penting. Kalau butuh penjelasan panjang, aplikasinya belum sederhana.
+7. **Bukti sosial dan hasil nyata.** Kumpulkan hasil nyata dari pemakaian internal (misalnya "operator menyelesaikan 1 konten dalam X menit", "Y konten terbit dan terverifikasi"). Jangan memakai testimoni yang dibuat-buat atau angka yang belum terverifikasi.
+8. **Skor kelayakan jual.** Beri nilai 1–5 untuk tiap poin 1–7. Aplikasi layak dijual hanya jika totalnya minimal 28 dari 35 DAN poin 3 (bukti permintaan) minimal 4. Di bawah itu, kembali perbaiki masalah, segmen, atau buktinya — jangan memaksakan penjualan.
+
+### Setelah dinyatakan layak jual
+- Siapkan halaman penawaran: ide besar, masalah yang diselesaikan, demo atau tangkapan layar, harga, dan cara pakai.
+- Mulai dari satu segmen kecil, ukur respons sukarela, lalu perluas hanya jika hasilnya terbukti.
+- Setiap aplikasi yang dicetak dengan skill ini dicatat: ide besar, masalah, segmen, bukti permintaan, harga, dan skor kelayakan — supaya pola aplikasi yang laku bisa diulang.
+
 ## Batas dan kegagalan yang pernah terjadi (28 November 2026)
 
 - **Limit Gemini.** Pernah muncul "Limit reached. Resets 6:12 PM" saat memperbarui aplikasi. Kadang permintaan tetap terkirim dan Gemini tetap merespons; kadang tidak. Kalau limit memblokir, laporkan apa adanya dan tawarkan menunggu reset atau upgrade (Boss meng-upgrade lewat voucher Play Store yang ditukar jadi saldo, lalu upgrade lewat aplikasi Gemini di HP supaya saldo Play bisa dipakai).
