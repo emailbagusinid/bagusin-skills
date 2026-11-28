@@ -122,6 +122,26 @@
 
 - Jangan memakai pratinjau HTML dan ilustrasi garis sebagai file akhir untuk posting.
 
+## Sumber ilustrasi dan lisensi
+
+- Yang dimasukkan ke skill adalah daftar sumbernya, bukan gambarnya. Setiap kali butuh ilustrasi, cari dari sumber di bawah ini, cek lisensi tiap file-nya, lalu catat URL sumber beserta lisensinya di file kerja.
+
+- Utamakan ilustrasi yang terasa hidup: foto nyata atau render 3D dengan bayangan, kedalaman, dan tekstur, bukan garis datar yang kaku. Untuk Reels, animasi boleh dipakai sebagai penggerak visual.
+
+- Lima sumber referensi, minimal tiga dipakai tiap kali riset visual:
+
+  1. **Pixabay** (pixabay.com) — sumber utama untuk render 3D, ilustrasi, vektor, foto, video, musik, GIF, dan model 3D. Lisensi Pixabay Content License: gratis untuk komersial, tanpa atribusi. Jangan jual file apa adanya dan jangan pakai konten yang menampilkan merek dagang untuk komersial.
+  2. **Unsplash** (unsplash.com) — foto resolusi tinggi, termasuk render 3D dan foto arsitektur. Lisensi Unsplash License: gratis untuk komersial, tanpa atribusi. Jangan pakai foto Unsplash+ yang berbayar.
+  3. **Pexels** (pexels.com) — foto dan video gratis, termasuk video untuk Reels. Lisensi Pexels License: gratis untuk komersial, tanpa atribusi. Jangan jual file apa adanya dan jangan menyiratkan orang atau merek di foto mendukung produkmu.
+  4. **Icons8 Ouch** (icons8.com/illustrations) — ilustrasi 3D siap pakai dengan gaya konsisten, misalnya 3D Fluency, 3D Glassy, dan 3D Casual, format PNG dan SVG, plus versi animasi Lottie dan WebM. Gratis dengan syarat kredit tautan Icons8 yang terlihat; langganan menghapus kewajiban atribusi dan membuka pemakaian komersial penuh. Cek lencana Free di tiap file sebelum dipakai.
+  5. **LottieFiles** (lottiefiles.com) — animasi gratis format Lottie JSON, dotLottie, GIF, dan MP4 untuk Reels dan elemen gerak. Animasi publik gratis memakai Lottie Simple License: boleh komersial, boleh diubah, tanpa atribusi wajib. Filter ke Free dulu, karena file Premium di sebelahnya memakai lisensi berbayar.
+
+- Aturan lisensi: lisensi berlaku per file, bukan per situs. Cek lencana atau halaman lisensi tiap file sebelum dipakai, dan jangan pakai gambar ber-watermark, gambar dari hasil pencarian tanpa lisensi yang jelas, atau gambar dari situs stok berbayar.
+
+- Gemini hanya membuat prop bila tidak ada referensi gratis yang cocok dengan arah visual. Jangan minta Gemini membuat satu slide penuh dengan teks.
+
+- Logo harus transparan sebelum dipasang: hapus latar belakang logo dulu, supaya tidak muncul kotak gelap di atas latar gelap atau kotak putih di atas latar terang.
+
 ## Draf pertama harus 95 persen final
 
 - Draf pertama yang disajikan ke pengguna harus sudah 95 persen final: cocok dengan brief yang sudah dikunci, isinya sama dengan isi yang dikunci, arah visualnya sama dengan yang dipilih, jumlah slide-nya benar, dan palet serta tipografinya konsisten.
