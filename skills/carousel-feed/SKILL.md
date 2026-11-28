@@ -36,13 +36,29 @@
 
 - Tulis satu pesan dan satu ajakan bertindak untuk tiap carousel.
 
+## Kunci isi konten dulu
+
+- Sebelum menentukan arah visual, kunci dulu isi konten carousel-nya. Jangan loncat ke visual sebelum isi dikunci.
+
+- Tanyakan ke pengguna mau berapa slide yang dibuat, minimal 5 dan maksimal 20, dan beri rekomendasi jumlah slide yang cocok dengan topik dan tujuan itu.
+
+- Setelah jumlah slide disepakati, jelaskan isi tiap slide satu per satu: slide 1 hook, slide tengah isi utama satu pesan per slide, slide terakhir recap dan CTA.
+
+- Tulis draf isi tiap slide dengan lengkap dan minta pengguna mengunci isinya. Isi yang sudah dikunci tidak diganti hanya karena arah visual berubah.
+
+- Kalau pengguna minta isi diubah setelah dikunci, catat perubahannya dan kunci ulang sebelum lanjut ke visual.
+
 ## Tentukan arah visual
 
-- Setelah niche, tujuan, pesan, dan CTA dipilih, AI yang merekomendasikan arah visual, bukan cuma menunggu referensi dari pengguna.
+- Setelah isi konten dikunci, baru tentukan arah visual. Arah visual mengikuti isi yang sudah dikunci, bukan sebaliknya.
 
-- Beri 3 pilihan arah visual yang cocok dengan niche, tujuan, dan pesan itu. Tiap pilihan berisi nama arahnya, palet warna, kesan tipografi, jangkar visual atau prop utamanya, dan suasana yang ditimbulkan.
+- AI yang merekomendasikan arah visual, tapi pilihannya harus sesuai keinginan pengguna. Beri 3 pilihan arah visual yang cocok dengan niche, tujuan, dan pesan itu. Tiap pilihan berisi nama arahnya, palet warna, kesan tipografi, jangkar visual atau prop utamanya, dan suasana yang ditimbulkan.
 
-- Pengguna tinggal memilih satu arah visual dari rekomendasi itu, atau menyebut referensinya sendiri, misalnya dengan mengunggah gambar contoh.
+- Sebelum memberi pilihan, lakukan riset referensi dari dua sumber. Pertama, referensi dari pengguna, misalnya gambar contoh yang diunggah. Kedua, riset di topcarousels.com pada kategori yang cocok dengan niche-nya, misalnya topcarousels.com/carousel-ideas/business untuk niche bisnis, dan catat jenis formatnya, misalnya List, Case Study, How-to, Opinion, atau Story, serta arah visualnya.
+
+- Sajikan 3 pilihan itu ke pengguna lengkap dengan tautan referensinya, jenis formatnya, dan arah visualnya, supaya pengguna bisa memilih, misalnya "saya mau yang seperti ini".
+
+- Pengguna tinggal memilih satu arah visual dari rekomendasi itu, atau menyebut referensinya sendiri.
 
 - Satu carousel memakai satu arah visual yang sama di semua slide. Ganti arah visual antar carousel supaya hasilnya tidak monoton.
 
