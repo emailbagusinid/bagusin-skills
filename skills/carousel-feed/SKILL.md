@@ -186,17 +186,19 @@
 
 - Jangan menambah hashtag asal banyak dan jangan memakai hashtag yang tidak nyambung dengan topik.
 
-## Sesuaikan caption per platform
+## Struktur caption per platform
 
-- Jangan menempel caption yang sama di semua platform. Pesannya tetap satu, cara ngomongnya ikut kebiasaan tiap platform.
+- Jangan menempel caption yang sama di semua platform. Pesannya tetap satu dan kata kuncinya tetap sama, cara ngomongnya ikut kebiasaan tiap platform.
 
-- Instagram: caption panjang, ajak swipe sampai akhir, CTA DM kata kunci, misalnya DM kata CEK ke @bustanularifin.sukses.
+- Instagram, strukturnya 5 bagian. Pertama, hook di dua baris pertama, berupa pertanyaan yang kena masalah audiens. Kedua, empati dan rasa penasaran, misalnya "kamu ngerasa juga gak sih" lalu bantah dugaan yang salah. Ketiga, isi dari slide, ditulis sebagai daftar bernomor yang sama dengan isi carousel. Keempat, ajakan swipe sampai akhir dan cek satu satu. Kelima, CTA DM kata kunci, lalu maksimal 3 hashtag.
 
-- Threads: caption pendek kayak ngobrol, di bawah 500 karakter, CTA balas kata kunci di utas, karena Threads tidak bisa kirim DM otomatis.
+- Threads, strukturnya 4 bagian dan di bawah 500 karakter. Pertama, hook berupa pertanyaan singkat. Kedua, satu kalimat insight, misalnya bocornya di 1 dari 3 titik. Ketiga, pertanyaan yang minta jawaban jujur dari pembaca. Keempat, CTA balas kata kunci di utas, lalu 1 hashtag.
 
-- Facebook Fanpage: caption santai, ajak komentar dan cerita pengalaman, CTA tulis kata kunci plus nomor titiknya di komentar.
+- Facebook Fanpage, strukturnya 5 bagian. Pertama, hook berupa pertanyaan plus "siapa yang ngerasain juga". Kedua, paragraf cerita yang empatik, menggambarkan masalah yang dialami. Ketiga, ringkasan isi carousel tanpa daftar panjang. Keempat, ajakan cek lalu CTA tulis kata kunci plus nomor titiknya di komentar. Kelima, maksimal 3 hashtag.
 
-- X: caption paling pendek dan nendang, di bawah 280 karakter, CTA balas atau DM kata kunci.
+- X, strukturnya 3 bagian dan di bawah 280 karakter. Pertama, hook berupa pertanyaan singkat. Kedua, satu kalimat insight. Ketiga, CTA DM atau balas kata kunci, lalu 1 hashtag.
+
+- Contoh penerapan, bukan aturan baku: carousel pertama pakai kata kunci CEK di semua platform. Instagram memakai struktur 5 bagian dengan daftar 3 titik bocor dan CTA DM kata CEK ke @bustanularifin.sukses. Threads memakai struktur 4 bagian dan CTA balas CEK di utas. Facebook memakai struktur 5 bagian dan CTA tulis CEK plus nomor titik 1, 2, atau 3 di komentar. X memakai struktur 3 bagian dan CTA DM CEK.
 
 ## Jadwalkan dan pasang balasan otomatis
 
