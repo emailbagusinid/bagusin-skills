@@ -125,6 +125,15 @@ npx remotion render <CompositionId> out/<proyek>/<nama>.mp4 --concurrency=$(( $(
 - Tidak ada browser bawaan / computer-use di VM. CapCut tetap di laptop.
 - Cara Muse menafsirkan instruksi bisa berbeda dari Claude — periksa hasil beberapa pekerjaan pertama dengan teliti.
 
+## Font standar (disetujui Boss 1 Des 2026)
+
+Lima font SIL OFL terpasang di `~/.fonts/` (gratis komersial, sudah terverifikasi tampil lewat render contoh): Quicksand, Nunito, Fredoka, Baloo 2, Comic Neue (Regular/Bold/Italic/BoldItalic).
+
+- **Pasangan standar: Nunito untuk caption/isi teks, Quicksand untuk judul.**
+- Pelengkap animasi: Fredoka untuk judul animasi, Baloo 2 untuk penekanan/CTA, Comic Neue untuk gaya komik.
+- Pasangan ini menggantikan Poppins yang di `brand.md` masih berstatus draf menunggu persetujuan Brand Owner. Instrument Serif Italic tetap dipakai untuk kata aksen judul kinetik (lihat `brand.md`).
+- Arial tetap belum terpasang; bila komposisi meminta Arial, fontconfig mengganti dengan Liberation Sans.
+
 ## Aturan pembaruan skill
 
 Apa pun yang diperintahkan Boss dan sudah terverifikasi hasilnya, langsung masukkan ke skill ini tanpa menunggu diminta lagi. Perintah yang belum terverifikasi jangan ditulis sebagai aturan yang sudah jalan.
