@@ -58,7 +58,7 @@ Setup pertama di VM ini gagal sebagian (30 Nov 2026, `SETUP_EXIT=1`). Perbaikan 
 
 1. **Naskah terkunci.** Satu video = satu pesan, satu CTA. VO per scene + teks layar per scene ditulis dulu dan dikunci sebelum membangun scene. Perubahan naskah setelah scene jadi = kerja ulang.
 2. **VO via n8n** (lihat bagian di bawah).
-3. **Timestamp kata dengan Scribe** (`eleven_scribe_v1`) **1× saja**, lalu potong VO per scene. Jangan transcribe dua kali untuk audio yang sama. Transkripsi lokal (faster-whisper) sudah terbukti gagal total — jangan dipakai.
+3. **Timestamp kata dengan Scribe** (`eleven_scribe_v1`) **1× saja via webhook n8n `https://n8n.finepro.my.id/webhook/scribe`** (POST `{"drive_id": "...", "name": "..."}` → JSON words dengan start/end detik; workflow "Scribe — Timestamp Kata", aktif 1 Des 2026, tanpa kartu persetujuan), lalu potong VO per scene. Jangan transcribe dua kali untuk audio yang sama. Transkripsi lokal (faster-whisper) sudah terbukti gagal total — jangan dipakai. Fallback bila n8n mati: Scribe via konektor ElevenLabs (kartu persetujuan muncul lagi).
 4. **Render** di Remotion (lihat bagian di bawah).
 5. **QA** (lihat bagian di bawah).
 6. **Serah terima**: MP4 final + cover + laporan QA. Arva tidak upload/publish.
