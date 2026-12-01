@@ -1,0 +1,5 @@
+name: "bagusin_video_studio"
+title: "Bagusin Video Studio"
+description: "Jalankan studio video Bagusin / Esok Jago AI di VM Muse — setup mesin render Remotion, VO clone via n8n tanpa kartu persetujuan, render, QA, dan serah terima MP4 siap tayang."
+category: "Work and knowledge"
+include_in_prompt: true
