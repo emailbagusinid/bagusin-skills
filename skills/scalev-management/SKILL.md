@@ -137,3 +137,11 @@
 - Save the same update in the local Muse skill and in the bagusin-skills GitHub repository under skills/scalev-management, so both copies stay in sync.
 
 - Update the repository README skill list in the same GitHub push when a Scalev skill is added or renamed.
+
+## Buyer purchase emails and custom domain verified on 2026-12-01
+
+- Expect every buyer purchase email to already be on at store level in Notification Settings for Customers, because New Order and the digital product access link email are mandatory on, and Confirmed, Shipped, and Completed were also on; these store settings cover all products and the bundle.
+- Find the per product Email Failure Notification on for KreasiLayar AI Basic, Cuan Kit, and Cuan Kit Upgrade, while the bundle editor has no such setting at all.
+- Expect no email sender or template editor in Scalev notification settings, because the Set Sender dialogs only configure the WhatsApp sender; Mailev is Scalev's separate email tool and had no identity set up, so no per product email series exists.
+- Find bagusin.web.id added as a custom domain with status not yet active pending verification, because the plan allows three custom domains and one is now used; activation needs a CNAME at the apex pointing to domains.scalev.id plus the two TXT records Scalev shows on its Domain settings page, and the store and homepage still need assigning to the domain after verification.
+- Note that Cuan Kit delivery was observed changed on 2026-12-01 to three URLs starting with the Kreasi Layar AI - Cuan KIT Drive folder followed by the Gemini and YouTube links, instead of the four URL master document structure verified earlier; who made that change is unconfirmed.
