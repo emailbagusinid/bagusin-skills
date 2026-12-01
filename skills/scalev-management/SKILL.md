@@ -110,9 +110,9 @@
 
 - Find Cuan Kit delivery holding exactly four URLs in order: the master access document, the Paket A Drive folder, the Gemini main link, and the YouTube tutorial; the two individual blueprint links were removed from this list because both documents remain reachable inside the master document.
 
-- Find Cuan Kit Upgrade delivery holding exactly four URLs in order: the master access document, then the Blueprint Cuan dari Jasa Dracin, Blueprint 7 Hari Media Dracin, and Template 30 Hari Content Plan Dracin documents.
+- Find Cuan Kit Upgrade delivery holding exactly four URLs in order: the master access document, then the PDF links of Blueprint Cuan dari Jasa Dracin, Blueprint 7 Hari Media Dracin, and Template 30 Hari Content Plan Dracin; the links inside the master access document point to the same PDFs.
 
-- Deliver the three business documents only through the copies Bagusin owns inside his Kreasi Layar AI - Cuan KIT Drive folder with anyone-with-link reader access, because the master documents are owned by ewarrantid and their link permission lets anyone edit; never give buyers the master document links.
+- Deliver the three business documents to buyers as PDF only, because Bagusin decided on 2026-12-01 that buyers should only be able to download the PDF; the Kreasi Layar AI - Cuan KIT Drive folder holds the master access document as its only Google Doc plus one reader-only PDF per business document, while the editable Google Doc copies live in the Paket A Drive folder, and the master documents stay owned by ewarrantid with anyone-can-edit links that must never reach buyers.
 
 ## Paket A delivery verified on 2026-12-01
 
