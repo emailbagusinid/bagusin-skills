@@ -80,6 +80,18 @@
 
 - Fix the blocked videos on Kreasi AI A before launch by adding player.mediadelivery.net to the Security tab frame-src allowlist, because its six Cloudflare Stream embeds were blocked by the page Content Security Policy.
 
+## Paket A delivery verified on 2026-12-01
+
+- Deliver Paket A through the product inside the bundle, because the bundle itself has no delivery or access link settings and inherits delivery from KreasiLayar AI Basic.
+
+- Add more than one external delivery URL on a product with the add URL button in its Files and Links section, because Scalev supports multiple external URLs on one product.
+
+- Find two delivery URLs on KreasiLayar AI Basic after this update, the original Gemini share link and a Google Drive folder link added for Paket A buyers on 2026-12-01, and recheck both before launch because the user later named a different Gemini link as the main product link.
+
+- Fill the Paket A Drive folder with the four promised items only, namely KreasiLayar AI access, the Jago Pakai KreasiLayar AI video tutorial, product updates under the stated terms, and WhatsApp channel Bagusin Kreasi AI Studio access.
+
+- Warn the user that the free update promise says sesuai ketentuan in both the product description and the landing page, while no terms text is published in either place.
+
 ## Keep this skill current
 
 - Update this skill after every Scalev work session for Bagusin, whenever a product, price, checkout, page, tracking setup, or platform finding changes or gets verified.
