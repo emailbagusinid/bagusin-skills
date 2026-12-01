@@ -1,0 +1,30 @@
+name: meta-ads-direct-purchase
+version: "1.0.0"
+description: Jual KreasiLayar AI lewat Meta Ads dengan optimasi langsung ke event Purchase — Sales objective, Website, checkout Scalev, LP A/B, testing Rp2,5 juta/5 hari, target CPA Rp40.000.
+author: BAGUSIN
+created: "2026-12-01"
+verified: "2026-12-01"
+source_brief: BAGUSIN_Meta_Ads_Direct_Purchase_Brief_KreasiLayar_AI_v1.0.md
+product_example: KreasiLayar AI
+platforms:
+  - Muse
+  - ChatGPT
+  - Claude
+inputs:
+  - product
+  - landing_pages
+  - scalev_checkout
+  - pixel_dataset
+  - budget
+outputs:
+  - campaign Sales Website Purchase
+  - 2 ad set testing
+  - 6 creative pertama
+  - daily purchase report
+tags:
+  - meta-ads
+  - facebook-ads
+  - instagram-ads
+  - purchase
+  - kreasilayar-ai
+  - scalev
