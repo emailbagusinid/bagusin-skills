@@ -90,6 +90,18 @@
 
 - Note that the KreasiLayar AI Basic gallery held six images uploaded before this session and now holds five, because Bagusin approved removing the older Blueprint 7 Hari Media Dracin cover version from it on 2026-12-01 while the newer version stays in the Cuan Kit gallery.
 
+## Landing Page B and Cuan Kit product verified on 2026-12-01
+
+- Find Landing Page B as Kreasi AI - B, page ID 408703, published at https://bagusin.myscalev.com/kreasi-ai-b, while Kreasi AI - A stays the homepage; its checkout dialog continue link points to Checkout B and its pricing card shows Cuan Kit at Rp149.000 with Rp249.000 struck through.
+
+- Expect the Landing Page Studio Media tab to accept image files only, because font and video files are rejected there; load Manrope and Inter from Google Fonts instead, and treat WebM story videos as unhosted on Scalev until Bagusin supplies stream URLs, which he took over himself on 2026-12-01.
+
+- Keep an imported page script at the end of the body or deferred, because the page script queries body elements on load and fails with a null hidden error when it runs in the head.
+
+- Expect no compare price or harga coret field at product level in Scalev, because the price section and Advanced Settings were checked for Cuan Kit; the Rp249.000 anchor lives in the product description text and on Landing Page B instead.
+
+- Find the Cuan Kit product carrying the full seven benefit description, a short description, and the same three delivery URLs as Paket A, while its two blueprint and template links are still missing because Bagusin has not supplied them.
+
 ## Paket A delivery verified on 2026-12-01
 
 - Deliver Paket A through the product inside the bundle, because the bundle itself has no delivery or access link settings and inherits delivery from KreasiLayar AI Basic.
