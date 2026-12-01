@@ -1,0 +1,71 @@
+# Scalev Management
+
+## Manage the Bagusin Scalev store
+
+- Open the Scalev dashboard at https://app.scalev.com/dashboard through the browser and use a signed in session of the user when one is available.
+
+- Work only in the Bagusin store and preserve the official Bagusin identity in every product, page, and checkout you touch.
+
+- Never run a real payment without approval from Bagusin and hold every official launch until checkout, product delivery, and tracking are verified.
+
+## Audit before changing anything
+
+- List every existing product with its exact name, price, product type, and active or draft status before creating anything.
+
+- List every existing bundle, checkout flow, landing page, and thank you page with its linked offer, price, order bump, and publish status.
+
+- Stop creating when an item with the same name, price, and offer already exists and report the match instead of making a duplicate.
+
+- Recheck the findings below on each visit, because they were verified in the live account on 2026-12-01 and can change.
+
+- Find one active digital product named KreasiLayar AI Basic at Rp149.000 and one active bundle named Kreasi Layar AI Basic Diskon with a Rp99.000 price option for the first 100 buyers at the start of Operation 1000.
+
+- Expect the Landing Page Studio to support full custom HTML, CSS, and JavaScript through its Code tab, with Import HTML by upload or paste, Export, a Media tab on the Scalev CDN, and a Settings tab for slug, SEO, favicon, and embed options.
+
+- Add any external domain that is not already allowed to the Security tab allowlist before relying on it, because the page Content Security Policy allows Meta, TikTok, Kwai, and Google domains by default.
+
+- Add order bumps at bundle level with up to three products from the same store, and create the bump product first because a bump can only use an existing product.
+
+- Find tracking for Meta, Google Ads, TikTok, SnackVideo, and Google Tag Manager under Settings and Tracking, and check the landing page tracking settings as well because they are separate.
+
+- Use Store Trigger Event Purchase for the Purchase event, where Purchase Value was set to Gross Revenue at the time of the audit.
+
+- Check payment readiness before launch, because the audit found QRIS and virtual accounts available, e-wallets unavailable, no bank account registered for withdrawals, a Free plan, and no custom domain quota.
+
+## Operation 1000 funnels
+
+- Treat Cuan Kit as a new product at Rp149.000, decided by Bagusin on 2026-12-01, and not as a rename of KreasiLayar AI Basic.
+
+- Build Checkout A from the existing Rp99.000 bundle and add the Cuan Kit Upgrade order bump at Rp50.000 only on that funnel.
+
+- Build Checkout B from the Cuan Kit product at Rp149.000 and leave that funnel without an order bump.
+
+- Create the Cuan Kit Upgrade product before setting the bump, because the bump needs an existing product to attach to.
+
+- Create one thank you page for the Checkout A funnel and one thank you page for the Checkout B funnel.
+
+- Ask Bagusin for the delivery content of any new product when its file or access link is missing, and leave that product as a draft instead of inventing its content or promises.
+
+## Landing pages and tracking
+
+- Deploy Landing Page A and Landing Page B only through a method Scalev supports in the account and record which method was used for each page.
+
+- Preserve the original design and the original copywriting of both landing pages and change only the links and tracking the task requires.
+
+- Connect every call to action on Landing Page A to the official Checkout A URL and every call to action on Landing Page B to the official Checkout B URL, and never guess a checkout URL from a page title.
+
+- Ask Bagusin to upload a landing page file that is missing from the conversation and the workspace instead of recreating its design or copy.
+
+- Set the Purchase event value from the actual checkout total for each funnel and ask Bagusin for the Meta or TikTok pixel ID and token before connecting tracking, because no pixel was connected at the time of the audit.
+
+- Test each funnel on a desktop viewport and a mobile viewport and check layout, buttons, checkout opening, and thank you page routing.
+
+## Keep this skill current
+
+- Update this skill after every Scalev work session for Bagusin, whenever a product, price, checkout, page, tracking setup, or platform finding changes or gets verified.
+
+- Record only what a live check or a completed action verified, and mark anything untested as untested.
+
+- Save the same update in the local Muse skill and in the bagusin-skills GitHub repository under skills/scalev-management, so both copies stay in sync.
+
+- Update the repository README skill list in the same GitHub push when a Scalev skill is added or renamed.
