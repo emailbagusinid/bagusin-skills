@@ -88,7 +88,7 @@
 
 - Find the Basic Edition cover as the main photo of KreasiLayar AI Basic and already set as the bundle photo, the tutorial cover as its second gallery image, the Cuan Kit cover as the main image of Cuan Kit Upgrade and of Cuan Kit, and the three component covers in the Cuan Kit gallery.
 
-- Note that the KreasiLayar AI Basic gallery already held six images uploaded before this session, including a Blueprint 7 Hari Media Dracin cover version that Bagusin may still ask to remove.
+- Note that the KreasiLayar AI Basic gallery held six images uploaded before this session and now holds five, because Bagusin approved removing the older Blueprint 7 Hari Media Dracin cover version from it on 2026-12-01 while the newer version stays in the Cuan Kit gallery.
 
 ## Paket A delivery verified on 2026-12-01
 
