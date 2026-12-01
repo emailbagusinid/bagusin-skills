@@ -108,7 +108,7 @@
 
 - Find a master access document named Selamat Akses Cuan Kit Kamu Sudah Aktif as the first delivery URL on both Cuan Kit and Cuan Kit Upgrade, because Bagusin asked for one main Google Doc holding all Basic and Cuan Kit access; inside it are the seven benefits, the Gemini main link, the YouTube tutorial, the Paket A Drive folder, the three business documents, a WhatsApp channel line still marked as coming soon, start steps, and the honest limits.
 
-- Find Cuan Kit delivery holding exactly four URLs in order: the master access document, the Paket A Drive folder, the Gemini main link, and the YouTube tutorial; the two individual blueprint links were removed from this list because both documents remain reachable inside the master document.
+- Cuan Kit delivery originally held four URLs led by the master access document, but Bagusin replaced that structure himself on 2026-12-01 with three URLs led by the Kreasi Layar AI - Cuan KIT Drive folder; treat the folder-first three URL list as the current verified state.
 
 - Find Cuan Kit Upgrade delivery holding exactly four URLs in order: the master access document, then the PDF links of Blueprint Cuan dari Jasa Dracin, Blueprint 7 Hari Media Dracin, and Template 30 Hari Content Plan Dracin; the links inside the master access document point to the same PDFs.
 
@@ -144,4 +144,4 @@
 - Find the per product Email Failure Notification on for KreasiLayar AI Basic, Cuan Kit, and Cuan Kit Upgrade, while the bundle editor has no such setting at all.
 - Expect no email sender or template editor in Scalev notification settings, because the Set Sender dialogs only configure the WhatsApp sender; Mailev is Scalev's separate email tool and had no identity set up, so no per product email series exists.
 - Find bagusin.web.id added as a custom domain with status not yet active pending verification, because the plan allows three custom domains and one is now used; activation needs a CNAME at the apex pointing to domains.scalev.id plus the two TXT records Scalev shows on its Domain settings page, and the store and homepage still need assigning to the domain after verification.
-- Note that Cuan Kit delivery was observed changed on 2026-12-01 to three URLs starting with the Kreasi Layar AI - Cuan KIT Drive folder followed by the Gemini and YouTube links, instead of the four URL master document structure verified earlier; who made that change is unconfirmed.
+- Find Cuan Kit delivery holding three URLs, the Kreasi Layar AI - Cuan KIT Drive folder, the Gemini main link, and the YouTube tutorial, because Bagusin replaced the four URL master document structure with the folder link himself and confirmed it on 2026-12-01; buyers reach the master document, the PDFs, and the tracker copy inside that folder.
