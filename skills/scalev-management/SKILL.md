@@ -80,6 +80,16 @@
 
 - Fix the blocked videos on Kreasi AI A before launch by adding player.mediadelivery.net to the Security tab frame-src allowlist, because its six Cloudflare Stream embeds were blocked by the page Content Security Policy.
 
+## Checkout images and bump copy verified on 2026-12-01
+
+- Expect the Checkout A page template to render the main package only as text, because it has no slot for the main product image; the only product image on that checkout page is the order bump image.
+
+- Find the Cuan Kit cover installed as the Order Bump image in both the Checkout A flow and the bundle bump settings, with the bump title SATU LANGKAH LAGI: Ubah Dracinmu Jadi Cuan and a two-paragraph description that adds the full list of seven Cuan Kit benefits after the urgency paragraph.
+
+- Find the Basic Edition cover as the main photo of KreasiLayar AI Basic and already set as the bundle photo, the tutorial cover as its second gallery image, the Cuan Kit cover as the main image of Cuan Kit Upgrade and of Cuan Kit, and the three component covers in the Cuan Kit gallery.
+
+- Note that the KreasiLayar AI Basic gallery already held six images uploaded before this session, including a Blueprint 7 Hari Media Dracin cover version that Bagusin may still ask to remove.
+
 ## Paket A delivery verified on 2026-12-01
 
 - Deliver Paket A through the product inside the bundle, because the bundle itself has no delivery or access link settings and inherits delivery from KreasiLayar AI Basic.
