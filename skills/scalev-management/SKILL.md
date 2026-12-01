@@ -86,7 +86,7 @@
 
 - Add more than one external delivery URL on a product with the add URL button in its Files and Links section, because Scalev supports multiple external URLs on one product.
 
-- Find two delivery URLs on KreasiLayar AI Basic after the updates on 2026-12-01, in order the Paket A Google Drive folder and the Gemini share link with code IOsXjPliUrrR that Bagusin named as the actual main product link.
+- Find three delivery URLs on KreasiLayar AI Basic after the updates on 2026-12-01, in order the Paket A Google Drive folder, the Gemini share link with code IOsXjPliUrrR that Bagusin named as the actual main product link, and the YouTube video tutorial link youtu.be/OdAC8kRvB0s that Bagusin provided as the Jago Pakai KreasiLayar AI tutorial.
 
 - Remember that an older Gemini share link with code 03HuI107EI0G was attached earlier that day and that Bagusin removed it himself on 2026-12-01, so buyers now receive only the Drive folder and the main Gemini link.
 
