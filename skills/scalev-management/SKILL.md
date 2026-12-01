@@ -60,6 +60,26 @@
 
 - Test each funnel on a desktop viewport and a mobile viewport and check layout, buttons, checkout opening, and thank you page routing.
 
+## Verified execution on 2026-12-01
+
+- Find Cuan Kit Upgrade as product ID 516645 at Rp50.000 and Cuan Kit as product ID 516647 at Rp149.000, both active and public at bagusin.myscalev.com with the slugs cuan-kit-upgrade and cuan-kit.
+
+- Remember that the Scalev product create form offered no draft option during this execution, so a minimal new product goes live with only its name and price.
+
+- Treat both new products as launch blockers until Bagusin supplies their delivery file or link, description, images, and SKU, because their Files and Links delivery was on but empty and a buyer would receive nothing.
+
+- Find Checkout A as flow ID 408632, published, with the official URL https://bagusin.myscalev.com/checkout-a, built from the existing bundle at Rp99.000 with the Cuan Kit Upgrade bump at Rp50.000.
+
+- Enable an order bump in both the bundle settings and the checkout flow Order Bump tab, because the flow does not inherit the bundle bump automatically.
+
+- Find Checkout B as flow ID 408633, published, with the official URL https://bagusin.myscalev.com/checkout-b, built from Cuan Kit at Rp149.000 with no order bump.
+
+- Use the built in thank you page inside each checkout flow as the post purchase destination, because Scalev offered no separate thank you page settings in Studio and the landing page has no after conversion setting.
+
+- Wire the Kreasi AI A landing page call to action through its kl-config checkout.basic value, which sets every data-checkout link on that page, and verify the live href points to Checkout A.
+
+- Fix the blocked videos on Kreasi AI A before launch by adding player.mediadelivery.net to the Security tab frame-src allowlist, because its six Cloudflare Stream embeds were blocked by the page Content Security Policy.
+
 ## Keep this skill current
 
 - Update this skill after every Scalev work session for Bagusin, whenever a product, price, checkout, page, tracking setup, or platform finding changes or gets verified.

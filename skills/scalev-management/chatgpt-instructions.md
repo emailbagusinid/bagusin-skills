@@ -26,3 +26,12 @@ Aturan kerja:
    - Minta Pixel ID dan token Meta atau TikTok ke Bagusin sebelum menyambungkan tracking, karena saat audit belum ada pixel yang terhubung.
    - QA setiap funnel di tampilan desktop dan mobile, cek layout, tombol, checkout, dan rute thank you page.
 6. Setelah setiap sesi kerja Scalev, update skill ini dengan perubahan dan temuan yang terverifikasi saja, lalu sinkronkan versi Muse di sistem Tiara dan versi GitHub di repo bagusin-skills folder skills/scalev-management.
+
+Status eksekusi terverifikasi 2026-12-01:
+- Produk baru aktif: Cuan Kit Upgrade (ID 516645) Rp50.000 dan Cuan Kit (ID 516647) Rp149.000. Form buat produk Scalev tidak punya opsi draft, jadi produk minimal langsung live. Delivery, deskripsi, gambar, dan SKU keduanya masih kosong dan menjadi blocker launch utama, pembeli belum menerima apa pun setelah bayar.
+- Checkout A (flow 408632) publish, URL resmi https://bagusin.myscalev.com/checkout-a, dari bundle existing Rp99.000 plus bump Cuan Kit Upgrade Rp50.000. Order bump wajib diaktifkan di dua tempat, pengaturan bundle dan tab Order Bump di flow, karena flow tidak mewarisi bump bundle otomatis.
+- Checkout B (flow 408633) publish, URL resmi https://bagusin.myscalev.com/checkout-b, dari Cuan Kit Rp149.000 tanpa bump.
+- Thank You Page memakai halaman terima kasih bawaan di dalam tiap checkout flow, tidak ada halaman terpisah dan tidak ada pengaturan after conversion di landing page.
+- CTA Kreasi AI A diatur lewat nilai checkout.basic di kl-config halaman, yang mengisi semua link data-checkout, dan sudah terverifikasi live mengarah ke Checkout A.
+- Defect live: 6 embed video Cloudflare Stream di Kreasi AI A terblokir karena player.mediadelivery.net belum ada di allowlist frame-src tab Security. Tambahkan domain itu sebelum launch.
+- Purchase Value tetap Gross Revenue. Pixel Meta, TikTok, Google Ads, SnackVideo, dan GTM masih kosong, menunggu ID dan token dari Bagusin.

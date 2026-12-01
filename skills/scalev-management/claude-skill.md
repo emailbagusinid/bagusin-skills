@@ -24,3 +24,12 @@ Kelola toko Scalev Bagusin untuk menjual produk digital, termasuk Operation 1000
    - Pixel ID dan token Meta atau TikTok diminta ke Bagusin sebelum tracking disambungkan.
    - QA desktop dan mobile untuk layout, tombol, checkout, dan thank you page.
 6. Update skill ini setelah setiap sesi kerja Scalev dengan temuan terverifikasi saja, dan sinkronkan ke versi Muse di sistem Tiara dan repo GitHub bagusin-skills folder skills/scalev-management.
+
+Status eksekusi terverifikasi 2026-12-01:
+- Produk baru aktif: Cuan Kit Upgrade (ID 516645) Rp50.000 dan Cuan Kit (ID 516647) Rp149.000. Form buat produk Scalev tidak punya opsi draft, produk minimal langsung live. Delivery, deskripsi, gambar, dan SKU masih kosong, blocker launch utama.
+- Checkout A (flow 408632) publish, https://bagusin.myscalev.com/checkout-a, bundle existing Rp99.000 plus bump Rp50.000. Bump wajib diaktifkan di pengaturan bundle dan di tab Order Bump flow.
+- Checkout B (flow 408633) publish, https://bagusin.myscalev.com/checkout-b, Cuan Kit Rp149.000 tanpa bump.
+- Thank You Page bawaan di dalam tiap flow, tidak ada halaman terpisah.
+- CTA Kreasi AI A lewat checkout.basic di kl-config, terverifikasi live ke Checkout A.
+- Defect: video Cloudflare Stream terblokir CSP, tambahkan player.mediadelivery.net ke allowlist frame-src tab Security sebelum launch.
+- Purchase Value Gross Revenue, semua pixel masih kosong menunggu ID dan token Bagusin.
