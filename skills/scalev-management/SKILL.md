@@ -102,6 +102,18 @@
 
 - Find the Cuan Kit product carrying the full seven benefit description, a short description, and the same three delivery URLs as Paket A, while its two blueprint and template links are still missing because Bagusin has not supplied them.
 
+## Cuan Kit delivery and master access doc verified on 2026-12-01
+
+- Expect a product to accept at most five External File URLs in its Files and Links delivery, because the add URL control disappears once five URLs are present on Cuan Kit; keep delivery lists at four or fewer and put extra links inside the master access document.
+
+- Find a master access document named Selamat Akses Cuan Kit Kamu Sudah Aktif as the first delivery URL on both Cuan Kit and Cuan Kit Upgrade, because Bagusin asked for one main Google Doc holding all Basic and Cuan Kit access; inside it are the seven benefits, the Gemini main link, the YouTube tutorial, the Paket A Drive folder, the three business documents, a WhatsApp channel line still marked as coming soon, start steps, and the honest limits.
+
+- Find Cuan Kit delivery holding exactly four URLs in order: the master access document, the Paket A Drive folder, the Gemini main link, and the YouTube tutorial; the two individual blueprint links were removed from this list because both documents remain reachable inside the master document.
+
+- Find Cuan Kit Upgrade delivery holding exactly four URLs in order: the master access document, then the Blueprint Cuan dari Jasa Dracin, Blueprint 7 Hari Media Dracin, and Template 30 Hari Content Plan Dracin documents.
+
+- Deliver the three business documents only through the copies Bagusin owns inside his Kreasi Layar AI - Cuan KIT Drive folder with anyone-with-link reader access, because the master documents are owned by ewarrantid and their link permission lets anyone edit; never give buyers the master document links.
+
 ## Paket A delivery verified on 2026-12-01
 
 - Deliver Paket A through the product inside the bundle, because the bundle itself has no delivery or access link settings and inherits delivery from KreasiLayar AI Basic.
@@ -110,7 +122,7 @@
 
 - Find three delivery URLs on KreasiLayar AI Basic after the updates on 2026-12-01, in order the Paket A Google Drive folder, the Gemini share link with code IOsXjPliUrrR that Bagusin named as the actual main product link, and the YouTube video tutorial link youtu.be/OdAC8kRvB0s that Bagusin provided as the Jago Pakai KreasiLayar AI tutorial.
 
-- Remember that an older Gemini share link with code 03HuI107EI0G was attached earlier that day and that Bagusin removed it himself on 2026-12-01, so buyers now receive only the Drive folder and the main Gemini link.
+- Remember that an older Gemini share link with code 03HuI107EI0G was attached earlier that day and that Bagusin removed it himself on 2026-12-01, so buyers receive the Drive folder, the main Gemini link, and the YouTube tutorial.
 
 - Fill the Paket A Drive folder with the four promised items only, namely KreasiLayar AI access, the Jago Pakai KreasiLayar AI video tutorial, product updates under the stated terms, and WhatsApp channel Bagusin Kreasi AI Studio access.
 
