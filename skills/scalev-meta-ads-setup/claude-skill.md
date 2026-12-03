@@ -16,7 +16,7 @@ operasionalnya.
 - Portfolio PT Bagusin Kreasi Teknologi (2377644826342704).
 - Akun iklan Bagusin - Produk Digital (1467416168265592).
 - Set data Kreasi Layar AI (1217169717637522).
-- Page Bagusin Kreasi AI Studio; Instagram @bagusin.ai (perlu dihubungkan).
+- Page Bagusin Kreasi AI Studio; Instagram @bagusin.ai (terhubung ke portfolio, identitas IG di 12 iklan).
 - LP A https://bagusin.myscalev.com/kreasi-ai-a, LP B https://bagusin.myscalev.com/kreasi-ai-b.
 
 ## Build campaign (UI Indonesia)
@@ -31,7 +31,7 @@ operasionalnya.
 6. Duplikat ke ad set lain → ganti URL di tampilan konsolidasi → edit tiap salinan.
 
 ## Blocker sebelum publish
-Instagram terhubung, set data menerima event, hak audio, P0 gate +
+Set data menerima event, hak audio, P0 gate +
 persetujuan Growth Lead, harga coret di LP dihapus bila belum terbukti.
 
 Detail lengkap (helper JS, peta menu Scalev, uji terima) ada di `SKILL.md`.

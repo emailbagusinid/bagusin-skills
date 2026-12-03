@@ -30,5 +30,5 @@ token CAPI dan menempelnya di Scalev, hapus Purchase/InitiateCheckout ganda di
 pixel di Storefront, lalu uji: order belum dibayar tidak memicu Purchase, order
 Confirmed memicu tepat satu Purchase IDR.
 
-Blocker publish: Instagram terhubung, set data menerima event, hak audio
+Blocker publish: Set data menerima event, hak audio
 ElevenLabs, P0 gate dan persetujuan Growth Lead, harga coret di LP A.

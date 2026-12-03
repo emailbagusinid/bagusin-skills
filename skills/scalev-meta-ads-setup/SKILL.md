@@ -18,7 +18,7 @@
 | Akun iklan aktif | Bagusin - Produk Digital (1467416168265592) |
 | Set data target | Kreasi Layar AI (1217169717637522), terhubung ke akun iklan di atas, belum menerima aktivitas |
 | Page | Bagusin Kreasi AI Studio, dibuat di portfolio 3 Des 2026 (cek status; awalnya portfolio tidak punya Page) |
-| Instagram | @bagusin.ai (perlu dihubungkan ke Page/portfolio) |
+| Instagram | @bagusin.ai (ID 17841426926317651), dimiliki portfolio PT Bagusin Kreasi Teknologi sejak 3 Des 2026, jadi identitas Instagram di 12 iklan |
 | Pixel lama di Scalev | Bagusin (1761228928901598), akun Facebook yang sedang login tidak punya akses |
 | Bukan pixel web | Bagusin Kreasi AI (1199154075886102), sumber data aplikasi |
 | Akun lama (jangan dipakai) | 01 bagusin produk digital (1138024242475366), diakses lewat akun FB yang kena checkpoint |
@@ -44,7 +44,7 @@
 - 12 iklan draft lengkap (nama, Page Bagusin Kreasi AI Studio, LP, UTM, media 4:5 + 9:16, teks, CTA Belanja sekarang, enhancement off): AS01 = A01_WowEffect / A02_ProductDemo / A03_BeginnerFriendly `_VID`/`_IMG`; AS02 = B01_BusinessOpportunity / B02_FacelessMedia / B03_ValueStack `_VID`/`_IMG`.
 - AS01 masih berisi iklan kosong "Iklan Penjualan Baru" (120256207426310161); hapus draf sebelum publish (konfirmasi pengguna).
 - Page Bagusin Kreasi AI Studio (profil 61597241037003): foto profil, sampul, dan website sudah dipasang; email & WhatsApp belum.
-- Semua iklan error "Pilih Akun Instagram" (#1772103) sampai @bagusin.ai dihubungkan.
+- @bagusin.ai terhubung (3 Des 2026); 12 iklan lengkap tanpa tanda "tidak lengkap". Akun baru bagusinkreasi.ai sempat dibuat tapi langsung ditangguhkan (banding diajukan); jangan dipakai.
 - Akun lama 1138024242475366: 12 iklan hampir lengkap sebelum checkpoint; abaikan.
 
 ## Trik Ads Manager (teruji)
@@ -62,6 +62,7 @@
 - Enhancement: Meta menyalakan sendiri "Add overlays", "Add animation", "Adjust brightness and contrast" di iklan gambar. Matikan semua kecuali "Relevant comments" (Edit di Essential enhancements / Advanced preview). Cek ulang tiap iklan.
 - Page: jika identitas iklan hanya menampilkan "Buat Halaman", portfolio/akun belum punya Page. Buat via Business Settings → Akun → Halaman → Tambahkan → Buat Halaman Facebook baru (bio maks 100 karakter; pengguna yang mencentang Ketentuan).
 - Pixel baru: pengguna yang mengklik Create pixel (menerima Ketentuan).
+- Instagram: tanpa akun IG, 12 iklan tertahan "1 kolom perlu diisi" di Identitas (opsi "Gunakan Halaman Facebook" untuk IG tidak tersedia lagi). Hubungkan IG lewat Pengaturan Bisnis → Akun Instagram → Tambahkan (pengguna login IG; tidak perlu satu Accounts Center). Setelah terhubung, buka tiap iklan di pohon kiri sekali agar profil IG terisi otomatis. Hindari membuat akun IG baru dari browser yang sama: akun baru langsung ditangguhkan.
 
 ## Peta menu Scalev
 | Menu | URL | Relevansi iklan |
@@ -107,7 +108,7 @@
 - Mingguan: bandingkan jumlah Purchase Meta dengan order Confirmed di Scalev.
 
 ## Blocker sebelum publish
-- Page + Instagram terhubung ke portfolio dan akun iklan.
+- ~~Page + Instagram terhubung~~ selesai 3 Des 2026.
 - Set data Kreasi Layar AI menerima event (tracking Scalev selesai).
 - Hak pakai audio ElevenLabs (VO & musik) untuk iklan berbayar.
 - P0 readiness gate brief + persetujuan Growth Lead.
@@ -117,5 +118,6 @@ Setiap selesai mengubah pengaturan, perbarui bagian Status build / Kondisi audit
 
 ## Changelog
 - 3 Des 2026 v1: audit awal, belum ada pengaturan yang disimpan atau diterbitkan.
+- 3 Des 2026 v3.1: @bagusin.ai dihubungkan ke portfolio dan dipakai di 12 iklan; catatan Instagram ditambahkan ke trik.
 - 3 Des 2026 v3: 12 iklan draft selesai di akun 1467416168265592; foto/sampul/website Page dipasang; tambah alur wizard iklan, urutan isi teks, helper enhancement, trik upload & duplikat.
 - 3 Des 2026 v2: pindah ke akun iklan 1467416168265592 (akun FB lama kena checkpoint); campaign + 2 ad set draft dibuat; Page Bagusin Kreasi AI Studio dibuat di portfolio; tambah struktur campaign, trik Ads Manager, akses browser, blocker.
