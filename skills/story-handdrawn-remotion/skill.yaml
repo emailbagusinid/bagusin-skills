@@ -1,0 +1,5 @@
+name: "story_handdrawn_remotion"
+title: "Story Handdrawn Remotion"
+description: "Turn a story text into a hand-drawn diary-comic vertical video with Remotion: each sentence revealed three times (text, black-and-white sketch, color illustration) with a left-to-right wipe; Agnes Image or nano-banana-2 for masters, edge-tts or MiniMax for narration. Mandarin-first, with an English teaching mode."
+category: "Work and knowledge"
+include_in_prompt: true
