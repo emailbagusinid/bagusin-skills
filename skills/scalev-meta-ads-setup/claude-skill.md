@@ -34,8 +34,22 @@ operasionalnya.
    Kesalahan kosong → Terbitkan (klik via find) → tawaran duplikat Meta AI: Lewati.
 
 ## Status (3 Des 2026)
-Campaign + 12 iklan diterbitkan, selesai 8 Des 2026. Tersisa: Purchase pertama
-masuk (uji order Confirmed), hak audio, harga coret di LP A.
+Campaign + 12 iklan diterbitkan, selesai 8 Des 2026. Purchase pertama masuk:
+2 uji order via "Conversions API via Scalev" (IDR 99.000 & 149.000, EMQ 8,0,
+dedup bekerja walau order LP A terkirim 3x). Scalev hanya memakai pixel
+1217169717637522; pixel 4696131443996809 tidak ada di portfolio dan tidak dipakai.
+Tersisa: Trigger Purchase hanya Confirmed, hak audio, harga coret di LP A.
+
+## Cek pixel
+Events Manager set data 1217169717637522 → baris Pembelian → Lihat Detail →
+Ringkasan peristiwa (per sumber) → Sampel aktivitas (hover "6 parameter" untuk
+value/currency/URL). Diagnosis harus kosong.
+
+## Kepatuhan materi
+Harga hanya Rp99.000/Rp149.000; tanpa harga coret, bonus, klaim penghasilan;
+disclaimer biaya AI pihak ketiga; jangan tampilkan nama layanan video pihak
+ketiga (Veo dsb.) tanpa label; visual non-aktual diberi label "Ilustrasi".
+Di awal sesi: cocokkan NAMA + ID akun iklan, bukan hanya ID.
 
 ## Monitoring
 Spreadsheet "Monitoring Iklan KreasiLayar AI" (Dashboard, Harian, Per Iklan,

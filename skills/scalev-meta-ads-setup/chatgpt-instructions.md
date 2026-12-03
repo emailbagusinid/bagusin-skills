@@ -32,8 +32,15 @@ pixel di Storefront, lalu uji: order belum dibayar tidak memicu Purchase, order
 Confirmed memicu tepat satu Purchase IDR.
 
 Status 3 Des 2026: campaign dan 12 iklan sudah diterbitkan, tanggal selesai
-8 Des 2026 (tes 5 hari). Masih perlu: Purchase pertama masuk ke set data
-(uji order Confirmed), hak audio ElevenLabs, harga coret di LP A.
+8 Des 2026 (tes 5 hari). Purchase pertama sudah masuk: 2 uji order dari
+Scalev lewat Conversions API, nilai IDR benar, tanpa hitung ganda. Pixel yang
+dipakai hanya 1217169717637522. Masih perlu: Trigger Purchase hanya
+Confirmed, hak audio ElevenLabs, harga coret di LP A.
+
+Kepatuhan materi: harga hanya Rp99.000/Rp149.000, tanpa harga coret, bonus,
+atau klaim penghasilan; cantumkan "Biaya layanan AI pihak ketiga tidak
+termasuk"; jangan tampilkan nama layanan video pihak ketiga tanpa label.
+Selalu cocokkan nama dan ID akun iklan sebelum bekerja.
 
 Monitoring: spreadsheet "Monitoring Iklan KreasiLayar AI". Batas anggaran
 Rp5 juta; CPA target Rp40.000; CPA impas LP A Rp98.500, LP B Rp148.500; iklan

@@ -12,6 +12,7 @@ description: Setup dan audit Scalev untuk Meta Ads (Pixel, Conversions API, even
 - Token CAPI, password, login OAuth, CAPTCHA/checkpoint "confirm you're human", dan centang persetujuan Ketentuan Meta dikerjakan pengguna sendiri. Jangan meminta token ditempel di chat.
 - Data berikut adalah potret 3 Des 2026. Selalu cek ulang di layar sebelum bertindak.
 - Jangan memasang pixel bagusin ke portfolio bisnis lain (mis. EPI atau Arva).
+- Di awal setiap sesi Ads Manager: cocokkan NAMA dan ID akun iklan (selector + `act=` di URL) serta set data yang dipilih di ad set. Pelajaran 1 Des 2026: akun 1138024242475366 dipakai tanpa cek nama dan pixel baru dibuat di sana.
 
 ## Aset
 | Aset | Nilai |
@@ -26,6 +27,7 @@ description: Setup dan audit Scalev untuk Meta Ads (Pixel, Conversions API, even
 | Instagram | @bagusin.ai (ID 17841426926317651), dimiliki portfolio PT Bagusin Kreasi Teknologi sejak 3 Des 2026, jadi identitas Instagram di 12 iklan |
 | Pixel lama di Scalev | Bagusin (1761228928901598), akun Facebook yang sedang login tidak punya akses |
 | Bukan pixel web | Bagusin Kreasi AI (1199154075886102), sumber data aplikasi |
+| Pixel 4696131443996809 | Disebut pemilik 3 Des 2026. Tidak ada di portfolio PT Bagusin (hanya 2 sumber data di atas), akun Echy tidak punya akses, dan tidak terpasang di Scalev. Jangan dipakai sebelum pemilik memastikan ulang asal-usulnya. |
 | Akun lama (jangan dipakai) | 01 bagusin produk digital (1138024242475366), diakses lewat akun FB yang kena checkpoint |
 
 ## Akses browser (Claude in Chrome)
@@ -123,6 +125,39 @@ description: Setup dan audit Scalev untuk Meta Ads (Pixel, Conversions API, even
 - Storefront: belum ada Meta Pixel.
 - Trigger Event Purchase (Gross Revenue): Bank Transfer & E-Payment = bukti upload pembeli/admin, upload admin, Confirmed; COD = Confirmed.
 
+## Audit pixel 3 Des 2026 (setelah 2 uji pembelian pemilik)
+- Scalev > Settings > Tracking > Meta hanya berisi satu entri: Bagusin → 1217169717637522 (set data Kreasi Layar AI). Tidak ada pixel lain.
+- Events Manager set data 1217169717637522: Pembelian 2 (sumber "Conversions API via Scalev", EMQ 8,0/10, dipakai 2 set iklan); Memulai Proses Pembayaran 6; Lihat konten 647; PageView 301; Tambahkan ke keranjang 2. Diagnosis: tidak ada kesalahan.
+- Purchase hanya dari server (CAPI), tidak ada Purchase dari pixel browser → tidak ada risiko hitung ganda browser+server.
+- Sampel aktivitas 24 jam: 4 kiriman Purchase = 1x checkout-b (IDR 149.000) + 3x checkout-a (IDR 99.000, KL-BSC-001). Order LP A terkirim 3 kali (pemicu Purchase masih termasuk upload bukti pembeli/admin + Confirmed), tetapi Meta menghitung total 2 → deduplikasi bekerja. Tetap rapikan: Stores > Trigger Event Purchase, sisakan hanya Confirmed (alur setup langkah 5), atas persetujuan pemilik.
+- Nilai dan mata uang benar (IDR 99.000 / 149.000, num_items 1).
+
+## Cara cek Purchase di Events Manager (teruji)
+- URL: `https://business.facebook.com/events_manager2/list/dataset/1217169717637522/overview?business_id=2377644826342704` (dialihkan ke eventsmanager.facebook.com).
+- Tabel peristiwa: baris Pembelian menunjukkan jumlah, integrasi, EMQ, terakhir diterima. Panel ringkas hanya menampilkan parameter pixel browser.
+- Klik baris Pembelian → Lihat Detail → "Ringkasan peristiwa" (perincian per sumber, mis. "Conversions API via Scalev") → "Sampel aktivitas" → hover "6 parameter" tiap baris untuk value, currency, contents, URL checkout.
+- Tab Diagnosis: `.../dataset/<id>/diagnostics`.
+- Set data yang tidak bisa diakses akun login menampilkan "Anda memerlukan akses" (user_permission_errors).
+
+## Aturan kepatuhan materi iklan (dari brief Direct Purchase)
+- Harga hanya Rp99.000 (Basic) dan Rp149.000 (Cuan Kit). Tanpa harga coret, countdown, stok terbatas, garansi, testimoni, atau "bonus" (materi Cuan Kit adalah isi paket, bukan bonus).
+- Tanpa angka/janji penghasilan, klien, viral, atau monetisasi. B01/B02/B03 wajib memuat: "Biaya layanan AI pihak ketiga tidak termasuk. Produk tidak menjamin penghasilan."
+- KreasiLayar membantu perancangan cerita visual (ide, karakter, scene, prompt video); jangan tampilkan/menyiratkan KreasiLayar membuat video final.
+- Rekaman layanan pihak ketiga (aplikasi video Google: "Veo 3.1 - Lite", "Omni 1.2 Flash", "10 poin AI", jam ponsel) tidak boleh tampil tanpa label; crop/zoom atau ganti dengan rekaman KreasiLayar, dan beri label "AI video + editing eksternal".
+- Visual yang bukan output aktual produk diberi label "Ilustrasi".
+- Isi Cuan Kit (dikonfirmasi pemilik 3 Des 2026): Semua isi Basic + Template 30 Hari Content Plan + Blueprint Cuan dari Jasa Dracin + Blueprint 7 Hari Media Dracin + Content Plan Master (tracker).
+- Basic: Akses KreasiLayar AI, video tutorial, free update sesuai ketentuan, Channel WhatsApp.
+- Matikan fitur AI Meta yang mengubah materi (creative generation, Flex media, Add details to ad layout, Add video effects, overlays/animasi/musik/brightness, Multi-advertiser ads); sisakan Relevant comments.
+
+## Produksi video iklan (Remotion)
+- Project: `D:\AI WORKSPACE\bagusin Claude Video Editor\video`. Komposisi: BagusinKLA01WowEffect, BagusinKLA02ProductDemo, BagusinKLA03BeginnerFriendly, BagusinKLB01BusinessOpportunity, BagusinKLB02FacelessMedia, BagusinKLB03ValueStackOffer (+ akhiran `Feed` untuk 4:5). Props: `{"aspect":"9x16|4x5","draft":false,"showCaptions":true,"showSafeArea":false}`.
+- Final V02 (12 file, MP4 H.264 + AAC, 29,9 dtk): `D:\AI WORKSPACE\MetaAds\VIDEO_FINAL_KreasiLayar_V02\` + `00_DAFTAR_CEK_REVIEW.md`. Salinan upload <10MB: `D:\AI WORKSPACE\MetaAds\_upload_meta_video\`.
+- Render: `npx remotion render src/index.ts <Comp> out\...\x_silent.mp4 --props=<file.json> --codec=h264`, lalu gabung audio mix V01 dengan ffmpeg dari `node_modules\@remotion\compositor-win32-x64-msvc\ffmpeg.exe` (`-map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest`). ffmpeg bawaan Remotion minim (tanpa hstack/tile); buat contact sheet dengan PIL dari `video\.venv`.
+- Cek layout: `npx remotion still ... --frame=N` dengan `showSafeArea:true`; konten 9:16 berakhir ±420 px dari bawah (lebih rendah dari saran Reels 35%).
+- node_modules pernah rusak (esbuild.exe, rspack .node, chrome-headless-shell hilang) → `npm ci` lalu `npx remotion browser ensure`.
+- Verifikasi VO: transkrip dengan faster-whisper di `D:\AI WORKSPACE\bagusin Claude Video Editor\.venv-whisper` (konversi ke WAV 16k dulu karena versi av tidak cocok). VO A01 kalimat penutup tertranskrip "bagus scene" → dengarkan manual.
+- Slot rekaman produk diatur di `src\bagusin-kl-a02\config.ts` (PROOF; `zoomFrom` untuk crop sejak frame pertama).
+
 ## Alur setup tracking
 1. Cocokkan portfolio, akun iklan, dan set data di Events Manager. Cek status pembatasan di Account Quality.
 2. Settings > Tracking > Meta: edit entri Bagusin, ganti Pixel ID ke set data target (1217169717637522).
@@ -142,7 +177,7 @@ description: Setup dan audit Scalev untuk Meta Ads (Pixel, Conversions API, even
 
 ## Blocker sebelum publish
 - ~~Page + Instagram terhubung~~ selesai 3 Des 2026.
-- Set data Kreasi Layar AI menerima event: per 3 Des 2026 masuk ViewContent 33, PageView 16, InitiateCheckout 2 (EMQ 4,4/10), Diagnosis bersih, tapi Purchase belum pernah diterima. Uji satu order sampai Confirmed. (Campaign tetap diterbitkan atas permintaan pengguna.)
+- Set data Kreasi Layar AI menerima event: per 3 Des 2026 masuk ViewContent 33, PageView 16, InitiateCheckout 2 (EMQ 4,4/10), Diagnosis bersih. Purchase pertama diterima 3 Des 2026 (2 uji order, lihat Audit pixel). (Campaign tetap diterbitkan atas permintaan pengguna.)
 - Hak pakai audio ElevenLabs (VO & musik) untuk iklan berbayar.
 - P0 readiness gate brief + persetujuan Growth Lead.
 
@@ -150,6 +185,7 @@ description: Setup dan audit Scalev untuk Meta Ads (Pixel, Conversions API, even
 Otomatis: setiap aktivitas yang berhasil (pengaturan diubah, iklan dibuat/diterbitkan, trik baru teruji) langsung diperbarui di skill ini (Status build / Kondisi audit / Trik + baris changelog), lalu disinkronkan ke repo emailbagusinid/bagusin-skills (SKILL.md, claude-skill.md, chatgpt-instructions.md, skill.yaml version) dan di-push. Tidak perlu menunggu diminta.
 
 ## Changelog
+- 3 Des 2026 v3.7: audit pixel setelah 2 uji pembelian (Purchase 2 via CAPI Scalev, nilai IDR benar, dedup bekerja, Scalev hanya pixel 1217169717637522; pixel 4696131443996809 tidak dipakai); cara cek Purchase di Events Manager; aturan kepatuhan materi iklan; catatan produksi video Remotion; prinsip cek nama + ID akun di awal.
 - 3 Des 2026 v3.6: tab Proyeksi 1000 (target 1.000 penjualan) + bagian realisasi vs proyeksi yang menandai "Tidak sesuai"; Dashboard B28; deck proyeksi Google Slides; tugas terjadwal melaporkan penyimpangan; definisi order terjual mencakup Paid/Completed.
 - 3 Des 2026 v3.5: aturan otomatis Meta STOP_KL_500K_TANPA_PEMBELIAN (1916012522893499) dibuat dan aktif; trik membuat/melihat aturan otomatis dan memilih Chrome yang benar.
 - 3 Des 2026 v3.4: aturan stop/lanjut pemilik (stop Rp500rb tanpa penjualan, lanjut 6 order & Rp600rb) di Asumsi B36:B38, Dashboard D26/A3, Cek Harian; pemantauan jadi tiap 2 jam dan boleh menjeda campaign saat STOP.
