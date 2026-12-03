@@ -1,0 +1,5 @@
+name: "remotion_shorts_skill"
+title: "Remotion Shorts"
+description: "Make finished vertical short videos with Remotion and post them to TikTok, Instagram Reels and YouTube Shorts. Turns a topic, article, URL, dataset, changelog or list into a 1080x1920 kinetic-text short, timed to reading speed and kept inside every app's safe zone, rendered locally with no paid API."
+category: "Work and knowledge"
+include_in_prompt: true
