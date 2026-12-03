@@ -164,6 +164,9 @@ description: Setup dan audit Scalev untuk Meta Ads (Pixel, Conversions API, even
 - get_page_text hanya memuat kolom kiri; untuk Hasil/Biaya per hasil seret scrollbar horizontal tabel (y≈720 di tab Iklan, tepat di bawah baris terakhir di tab Set iklan) lalu zoom.
 - Selalu cocokkan Purchase dengan Scalev > Orders: pisahkan order uji pemilik (email pemilik/keluarga) dari pembeli asli.
 - Snapshot 3–4 Des 2026 (hari 1–2): spend Rp315.292; AS01 Rp198.624, CTR 1,76%, 94 LPV (Rp2.113/LPV), 1 Purchase asli Rp99.000 dari A01_WowEffect_VID; AS02 Rp116.668, CTR 1,17%, 69 LPV (Rp1.691/LPV), 0 Purchase. Iklan terbaik: A03_IMG (60 LPV), B03_IMG (LPV termurah Rp1.313); B01_IMG CTR terendah 0,94%; 5 iklan video hampir tidak tayang.
+- Funnel per LP = per ad set (AS01→LP A, AS02→LP B). Kolom tambahan (Kolom > Sesuaikan Kolom, cari): "Klik Outbound", "Klik Outbound Unik", "Memulai checkout situs web", "Tayangan konten situs web". Tersimpan sebagai preset kolom akun.
+- Events Manager tidak memecah event per URL kecuali Sampel aktivitas 24 jam; total PageView/ViewContent di set data memuat trafik non-iklan (organik, pemilik) dan ViewContent bisa terpicu >1x per kunjungan → pakai angka teratribusi di Ads Manager untuk funnel iklan.
+- Funnel 3–4 Des 2026: LP A outbound 104 (unik 97) → LPV 94 (90%) → checkout 1 (1,1%) → beli 1; LP B outbound 85 (unik 77) → LPV 69 (81%) → checkout 0. Kebocoran terbesar: LPV → klik beli di halaman penawaran, bukan di halaman checkout.
 - Aturan keputusan tes: jangan edit selama fase pembelajaran; evaluasi ad set setelah spend ≥ 3× harga (≈Rp300rb) — 0 Purchase + checkout rendah → pangkas/perbaiki LP.
 
 ## Alur setup tracking
@@ -193,6 +196,7 @@ description: Setup dan audit Scalev untuk Meta Ads (Pixel, Conversions API, even
 Otomatis: setiap aktivitas yang berhasil (pengaturan diubah, iklan dibuat/diterbitkan, trik baru teruji) langsung diperbarui di skill ini (Status build / Kondisi audit / Trik + baris changelog), lalu disinkronkan ke repo emailbagusinid/bagusin-skills (SKILL.md, claude-skill.md, chatgpt-instructions.md, skill.yaml version) dan di-push. Tidak perlu menunggu diminta.
 
 ## Changelog
+- 4 Des 2026 v3.7.3: funnel per LP (outbound→LPV→checkout) dan kolom Ads Manager yang dipakai.
 - 4 Des 2026 v3.7.2: cara baca hasil iklan via Ads Manager + snapshot hari 1–2 + aturan keputusan tes.
 - 3 Des 2026 v3.7.1: Trigger Event Purchase diverifikasi sudah hanya Confirmed (Bank Transfer & E-Payment dan COD).
 - 3 Des 2026 v3.7: audit pixel setelah 2 uji pembelian (Purchase 2 via CAPI Scalev, nilai IDR benar, dedup bekerja, Scalev hanya pixel 1217169717637522; pixel 4696131443996809 tidak dipakai); cara cek Purchase di Events Manager; aturan kepatuhan materi iklan; catatan produksi video Remotion; prinsip cek nama + ID akun di awal.
