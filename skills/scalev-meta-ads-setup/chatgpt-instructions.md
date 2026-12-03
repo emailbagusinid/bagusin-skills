@@ -14,7 +14,8 @@ Aturan:
 Aset: portfolio PT Bagusin Kreasi Teknologi, akun iklan Bagusin - Produk
 Digital (1467416168265592), set data Kreasi Layar AI (1217169717637522),
 Page Bagusin Kreasi AI Studio, Instagram @bagusin.ai, LP A
-bagusin.myscalev.com/kreasi-ai-a, LP B bagusin.myscalev.com/kreasi-ai-b.
+bagusin.web.id/kreasi-ai-a, LP B bagusin.web.id/kreasi-ai-b (pakai domain
+bagusin.web.id, sama dengan checkout, agar cookie Meta dan UTM tidak hilang).
 
 Struktur: campaign BGS_KL_PURCHASE_ID_TEST_V01 (Penjualan, ABO),
 AS01_BROAD_CREATOR_LPA (LP A, iklan A01–A03) dan AS02_BROAD_BUSINESS_LPB
@@ -30,5 +31,8 @@ token CAPI dan menempelnya di Scalev, hapus Purchase/InitiateCheckout ganda di
 pixel di Storefront, lalu uji: order belum dibayar tidak memicu Purchase, order
 Confirmed memicu tepat satu Purchase IDR.
 
-Blocker publish: Set data menerima event, hak audio
-ElevenLabs, P0 gate dan persetujuan Growth Lead, harga coret di LP A.
+Status 3 Des 2026: campaign dan 12 iklan sudah diterbitkan, tanggal selesai
+8 Des 2026 (tes 5 hari). Masih perlu: Purchase pertama masuk ke set data
+(uji order Confirmed), hak audio ElevenLabs, harga coret di LP A.
+
+Setiap aktivitas yang berhasil langsung dicatat sebagai pembaruan skill.

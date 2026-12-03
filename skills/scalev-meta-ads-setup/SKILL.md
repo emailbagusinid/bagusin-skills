@@ -3,7 +3,7 @@
 ## Prinsip
 - Purchase hanya boleh mewakili pembayaran yang sah, bukan formulir terkirim atau bukti transfer yang belum diverifikasi.
 - Audit dulu (read-only), sampaikan rencana perubahan, tunggu persetujuan, baru simpan atau terbitkan.
-- Semua campaign dibuat sebagai DRAFT. Jangan klik "Terbitkan"/"Tinjau dan Terbitkan" tanpa persetujuan eksplisit pengguna.
+- Semua campaign dibuat sebagai DRAFT. Jangan klik "Terbitkan"/"Tinjau dan Terbitkan" tanpa persetujuan eksplisit pengguna (perintah langsung seperti "Terbitkan seluruh iklan" = persetujuan).
 - Token CAPI, password, login OAuth, CAPTCHA/checkpoint "confirm you're human", dan centang persetujuan Ketentuan Meta dikerjakan pengguna sendiri. Jangan meminta token ditempel di chat.
 - Data berikut adalah potret 3 Des 2026. Selalu cek ulang di layar sebelum bertindak.
 - Jangan memasang pixel bagusin ke portfolio bisnis lain (mis. EPI atau Arva).
@@ -13,7 +13,7 @@
 |---|---|
 | Bisnis Scalev | Bagusin (app.scalev.com), toko Bagusin's Store |
 | Domain | bagusin.web.id, bagusin.myscalev.com |
-| LP KreasiLayar | A: https://bagusin.myscalev.com/kreasi-ai-a (creator), B: https://bagusin.myscalev.com/kreasi-ai-b (business) |
+| LP KreasiLayar | A: https://bagusin.web.id/kreasi-ai-a (creator), B: https://bagusin.web.id/kreasi-ai-b (business). Pakai domain bagusin.web.id: checkout ada di bagusin.web.id/checkout-a, jadi LP di bagusin.myscalev.com membuat pengunjung pindah domain (cookie _fbp/_fbc dan UTM bisa hilang). Domain bagusin.myscalev.com masih aktif di Scalev > Settings > Domain. |
 | Portfolio Meta | PT Bagusin Kreasi Teknologi (2377644826342704) |
 | Akun iklan aktif | Bagusin - Produk Digital (1467416168265592) |
 | Set data target | Kreasi Layar AI (1217169717637522), terhubung ke akun iklan di atas, belum menerima aktivitas |
@@ -40,9 +40,10 @@
 - Media tidak ikut pindah antar akun iklan; upload ulang di akun baru.
 
 ## Status build (3 Des 2026)
-- Akun 1467416168265592: campaign 120256207426300161, AS01 120256207426290161, AS02 120256207433250161 (Purchase, Rp250rb/hari), semua draft.
+- Akun 1467416168265592: campaign 120256207426300161, AS01 120256207426290161, AS02 120256207433250161 (Purchase, Rp250rb/hari). DITERBITKAN 3 Des 2026; tanggal selesai 8 Des 2026 (AS01 07.17, AS02 07.19 WIB) = tes 5 hari ±Rp2,5 juta. Jika publish mundur, geser tanggal selesai.
 - 12 iklan draft lengkap (nama, Page Bagusin Kreasi AI Studio, LP, UTM, media 4:5 + 9:16, teks, CTA Belanja sekarang, enhancement off): AS01 = A01_WowEffect / A02_ProductDemo / A03_BeginnerFriendly `_VID`/`_IMG`; AS02 = B01_BusinessOpportunity / B02_FacelessMedia / B03_ValueStack `_VID`/`_IMG`.
-- AS01 masih berisi iklan kosong "Iklan Penjualan Baru" (120256207426310161); hapus draf sebelum publish (konfirmasi pengguna).
+- Iklan kosong "Iklan Penjualan Baru" (120256207426310161) sudah dihapus.
+- 12 iklan diterbitkan 3 Des 2026 (status awal Memproses/Sedang Ditinjau); URL Situs Web semua iklan sudah diganti ke bagusin.web.id.
 - Page Bagusin Kreasi AI Studio (profil 61597241037003): foto profil, sampul, dan website sudah dipasang; email & WhatsApp belum.
 - @bagusin.ai terhubung (3 Des 2026); 12 iklan lengkap tanpa tanda "tidak lengkap". Akun baru bagusinkreasi.ai sempat dibuat tapi langsung ditangguhkan (banding diajukan); jangan dipakai.
 - Akun lama 1138024242475366: 12 iklan hampir lengkap sebelum checkpoint; abaikan.
@@ -63,6 +64,10 @@
 - Page: jika identitas iklan hanya menampilkan "Buat Halaman", portfolio/akun belum punya Page. Buat via Business Settings → Akun → Halaman → Tambahkan → Buat Halaman Facebook baru (bio maks 100 karakter; pengguna yang mencentang Ketentuan).
 - Pixel baru: pengguna yang mengklik Create pixel (menerima Ketentuan).
 - Instagram: tanpa akun IG, 12 iklan tertahan "1 kolom perlu diisi" di Identitas (opsi "Gunakan Halaman Facebook" untuk IG tidak tersedia lagi). Hubungkan IG lewat Pengaturan Bisnis → Akun Instagram → Tambahkan (pengguna login IG; tidak perlu satu Accounts Center). Setelah terhubung, buka tiap iklan di pohon kiri sekali agar profil IG terisi otomatis. Hindari membuat akun IG baru dari browser yang sama: akun baru langsung ditangguhkan.
+
+- Tanggal selesai ad set: Anggaran & jadwal → klik "Tanggal berakhir" → centang "Atur tanggal akhir" → Kustom → pilih tanggal di kalender. Pilihan durasi (4/7/10/14 hari) dihitung dari hari ini, bukan dari tanggal mulai.
+- Terbitkan: halaman Kampanye → "Tinjau dan Terbitkan (N)" → dialog Tinjau Item Konsep (tab Set iklan & Iklan, kolom Kesalahan harus "—") → Terbitkan. Dialog bisa melebar setelah pindah tab; klik tombol via `find` (jangan koordinat lama) karena klik meleset bisa menghapus centang satu baris. Setelah itu muncul tawaran Meta AI "duplikasi untuk memenuhi kebutuhan audiens" → klik Lewati.
+- Item yang sudah pernah terbit tidak muncul lagi di dialog draf; cek status semua iklan di tab Iklan setelah terbit.
 
 ## Peta menu Scalev
 | Menu | URL | Relevansi iklan |
@@ -109,14 +114,15 @@
 
 ## Blocker sebelum publish
 - ~~Page + Instagram terhubung~~ selesai 3 Des 2026.
-- Set data Kreasi Layar AI menerima event (tracking Scalev selesai).
+- Set data Kreasi Layar AI menerima event: per 3 Des 2026 masuk ViewContent 33, PageView 16, InitiateCheckout 2 (EMQ 4,4/10), Diagnosis bersih, tapi Purchase belum pernah diterima. Uji satu order sampai Confirmed. (Campaign tetap diterbitkan atas permintaan pengguna.)
 - Hak pakai audio ElevenLabs (VO & musik) untuk iklan berbayar.
 - P0 readiness gate brief + persetujuan Growth Lead.
 
 ## Pembaruan skill
-Setiap selesai mengubah pengaturan, perbarui bagian Status build / Kondisi audit dan tambah baris changelog.
+Otomatis: setiap aktivitas yang berhasil (pengaturan diubah, iklan dibuat/diterbitkan, trik baru teruji) langsung diperbarui di skill ini (Status build / Kondisi audit / Trik + baris changelog), lalu disinkronkan ke repo emailbagusinid/bagusin-skills (SKILL.md, claude-skill.md, chatgpt-instructions.md, skill.yaml version) dan di-push. Tidak perlu menunggu diminta.
 
 ## Changelog
+- 3 Des 2026 v3.2: URL 12 iklan pindah ke bagusin.web.id; tanggal selesai 8 Des 2026 di AS01/AS02; campaign + 12 iklan diterbitkan; tambah trik tanggal selesai dan alur Terbitkan; status event set data dicatat.
 - 3 Des 2026 v1: audit awal, belum ada pengaturan yang disimpan atau diterbitkan.
 - 3 Des 2026 v3.1: @bagusin.ai dihubungkan ke portfolio dan dipakai di 12 iklan; catatan Instagram ditambahkan ke trik.
 - 3 Des 2026 v3: 12 iklan draft selesai di akun 1467416168265592; foto/sampul/website Page dipasang; tambah alur wizard iklan, urutan isi teks, helper enhancement, trik upload & duplikat.

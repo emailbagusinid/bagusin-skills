@@ -17,7 +17,7 @@ operasionalnya.
 - Akun iklan Bagusin - Produk Digital (1467416168265592).
 - Set data Kreasi Layar AI (1217169717637522).
 - Page Bagusin Kreasi AI Studio; Instagram @bagusin.ai (terhubung ke portfolio, identitas IG di 12 iklan).
-- LP A https://bagusin.myscalev.com/kreasi-ai-a, LP B https://bagusin.myscalev.com/kreasi-ai-b.
+- LP A https://bagusin.web.id/kreasi-ai-a, LP B https://bagusin.web.id/kreasi-ai-b (domain sama dengan checkout).
 
 ## Build campaign (UI Indonesia)
 1. Campaign Penjualan, ABO, matikan berbagi 20% anggaran.
@@ -29,9 +29,16 @@ operasionalnya.
 4. Teks: isi Deskripsi, Judul, lalu Teks utama; verifikasi via JS.
 5. CTA "Belanja sekarang"; UTM di Parameter URL.
 6. Duplikat ke ad set lain → ganti URL di tampilan konsolidasi → edit tiap salinan.
+7. Tanggal selesai: Tanggal berakhir → Atur tanggal akhir → Kustom → kalender.
+8. Terbitkan (hanya atas perintah pengguna): Tinjau dan Terbitkan → kolom
+   Kesalahan kosong → Terbitkan (klik via find) → tawaran duplikat Meta AI: Lewati.
 
-## Blocker sebelum publish
-Set data menerima event, hak audio, P0 gate +
-persetujuan Growth Lead, harga coret di LP dihapus bila belum terbukti.
+## Status (3 Des 2026)
+Campaign + 12 iklan diterbitkan, selesai 8 Des 2026. Tersisa: Purchase pertama
+masuk (uji order Confirmed), hak audio, harga coret di LP A.
+
+## Pembaruan otomatis
+Setiap aktivitas berhasil: perbarui SKILL.md (status, trik, changelog),
+sinkronkan file ini, naikkan versi skill.yaml, commit dan push.
 
 Detail lengkap (helper JS, peta menu Scalev, uji terima) ada di `SKILL.md`.
