@@ -38,7 +38,7 @@ Campaign + 12 iklan diterbitkan, selesai 8 Des 2026. Purchase pertama masuk:
 2 uji order via "Conversions API via Scalev" (IDR 99.000 & 149.000, EMQ 8,0,
 dedup bekerja walau order LP A terkirim 3x). Scalev hanya memakai pixel
 1217169717637522; pixel 4696131443996809 tidak ada di portfolio dan tidak dipakai.
-Tersisa: Trigger Purchase hanya Confirmed, hak audio, harga coret di LP A.
+Tersisa: hak audio, harga coret di LP A.
 
 ## Cek pixel
 Events Manager set data 1217169717637522 → baris Pembelian → Lihat Detail →

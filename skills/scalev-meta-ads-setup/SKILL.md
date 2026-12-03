@@ -123,13 +123,13 @@ description: Setup dan audit Scalev untuk Meta Ads (Pixel, Conversions API, even
 - LP A menampilkan "Harga sebelumnya Rp149.000 / Hemat Rp50.000" (harga coret) — bertentangan dengan checklist kreatif; tinjau sebelum iklan jalan.
 - Checkout A dan B: 5 event; Page opened (2), Checkout started (InitiateCheckout), Form submitted successfully (InitiateCheckout + Purchase).
 - Storefront: belum ada Meta Pixel.
-- Trigger Event Purchase (Gross Revenue): Bank Transfer & E-Payment = bukti upload pembeli/admin, upload admin, Confirmed; COD = Confirmed.
+- Trigger Event Purchase (Gross Revenue): dicek 3 Des 2026 → Bank Transfer & E-Payment = hanya Confirmed; COD = hanya Confirmed. Sudah sesuai.
 
 ## Audit pixel 3 Des 2026 (setelah 2 uji pembelian pemilik)
 - Scalev > Settings > Tracking > Meta hanya berisi satu entri: Bagusin → 1217169717637522 (set data Kreasi Layar AI). Tidak ada pixel lain.
 - Events Manager set data 1217169717637522: Pembelian 2 (sumber "Conversions API via Scalev", EMQ 8,0/10, dipakai 2 set iklan); Memulai Proses Pembayaran 6; Lihat konten 647; PageView 301; Tambahkan ke keranjang 2. Diagnosis: tidak ada kesalahan.
 - Purchase hanya dari server (CAPI), tidak ada Purchase dari pixel browser → tidak ada risiko hitung ganda browser+server.
-- Sampel aktivitas 24 jam: 4 kiriman Purchase = 1x checkout-b (IDR 149.000) + 3x checkout-a (IDR 99.000, KL-BSC-001). Order LP A terkirim 3 kali (pemicu Purchase masih termasuk upload bukti pembeli/admin + Confirmed), tetapi Meta menghitung total 2 → deduplikasi bekerja. Tetap rapikan: Stores > Trigger Event Purchase, sisakan hanya Confirmed (alur setup langkah 5), atas persetujuan pemilik.
+- Sampel aktivitas 24 jam: 4 kiriman Purchase = 1x checkout-b (IDR 149.000) + 3x checkout-a (IDR 99.000, KL-BSC-001). Order LP A terkirim 3 kali (pemicu Purchase masih termasuk upload bukti pembeli/admin + Confirmed), tetapi Meta menghitung total 2 → deduplikasi bekerja. Cek ulang Stores > Trigger Event Purchase (3 Des 2026, disetujui pemilik): kedua tab sudah hanya Confirmed, tidak ada yang diubah. Jika kiriman ganda masih terlihat di Sampel aktivitas, itu dari order lama atau Scalev mengirim ulang; Meta tetap mendedup.
 - Nilai dan mata uang benar (IDR 99.000 / 149.000, num_items 1).
 
 ## Cara cek Purchase di Events Manager (teruji)
@@ -185,6 +185,7 @@ description: Setup dan audit Scalev untuk Meta Ads (Pixel, Conversions API, even
 Otomatis: setiap aktivitas yang berhasil (pengaturan diubah, iklan dibuat/diterbitkan, trik baru teruji) langsung diperbarui di skill ini (Status build / Kondisi audit / Trik + baris changelog), lalu disinkronkan ke repo emailbagusinid/bagusin-skills (SKILL.md, claude-skill.md, chatgpt-instructions.md, skill.yaml version) dan di-push. Tidak perlu menunggu diminta.
 
 ## Changelog
+- 3 Des 2026 v3.7.1: Trigger Event Purchase diverifikasi sudah hanya Confirmed (Bank Transfer & E-Payment dan COD).
 - 3 Des 2026 v3.7: audit pixel setelah 2 uji pembelian (Purchase 2 via CAPI Scalev, nilai IDR benar, dedup bekerja, Scalev hanya pixel 1217169717637522; pixel 4696131443996809 tidak dipakai); cara cek Purchase di Events Manager; aturan kepatuhan materi iklan; catatan produksi video Remotion; prinsip cek nama + ID akun di awal.
 - 3 Des 2026 v3.6: tab Proyeksi 1000 (target 1.000 penjualan) + bagian realisasi vs proyeksi yang menandai "Tidak sesuai"; Dashboard B28; deck proyeksi Google Slides; tugas terjadwal melaporkan penyimpangan; definisi order terjual mencakup Paid/Completed.
 - 3 Des 2026 v3.5: aturan otomatis Meta STOP_KL_500K_TANPA_PEMBELIAN (1916012522893499) dibuat dan aktif; trik membuat/melihat aturan otomatis dan memilih Chrome yang benar.
