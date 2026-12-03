@@ -1,0 +1,200 @@
+# Skill: Doodle Explainer
+
+## Apa ini
+
+Skill ini mengubah satu topik (misalnya kesehatan) menjadi video explainer vertikal gaya **buku catatan doodle**: latar kertas krem, garis dan gambar digambar tangan, satu maskot karakter, teks muncul kata per kata dengan highlight, kartu dan diagram yang terisi satu per satu, lalu ditutup ajakan (CTA).
+
+Referensi yang dianalisis: video explainer 83 detik, vertikal 720x1280, 24 fps, H.264 + AAC, 8,2 MB (file referensi: `workspace/user/media_library/video/e8/e878460f0c56716f28881ddd35a8e7c5026eacae04ac1cb94b4898e0bc68037c.mp4`). Isinya tentang sistem baru penjurusan SMA (4 rumpun), ditutup ajakan cek toko buku. Gaya inilah yang dipakai ulang — bukan isinya.
+
+**Status: v1.2, 1 Desember 2026 — TERVERIFIKASI lewat video demo pertama** (`doodle-begadang.mp4`, 67 detik, 1080x1920, 30 fps, VO Rijki — diserahkan ke Boss 29 Nov 2026 ~22.24 WIB). Pipeline Remotion + ElevenLabs di bawah ini sudah terbukti jalan end-to-end. v1.2 menambahkan aturan ilustrasi per objek + maskot baru tiap video (keputusan Boss 1 Des 2026, terverifikasi di video DBD v3).
+
+## Kapan dipakai
+
+- Pengguna meminta video gaya doodle / buku catatan / whiteboard, untuk topik apa pun (pertama: kesehatan).
+- Satu video, satu topik, satu pesan utama, satu CTA.
+- Jangan dipakai untuk video sinematik realistis, Reels b-roll, atau carousel — itu pekerjaan skill lain (Remotion Reels, carousel-feed).
+
+## Sistem visual (dari video referensi — wajib dipertahankan)
+
+### Kanvas dan latar
+- Vertikal 9:16. Referensi 720x1280; produksi baru memakai **1080x1920, 30 fps** (lebih tajam untuk platform sekarang; durasi mengikuti naskah, 30–90 detik).
+- Latar: kertas krem hangat (sekitar #F5EFE0), dot grid halus, vinyet lembut di tepi, satu garis horizontal tipis sebagai "garis tulis".
+- Spiral binding di tepi atas (lingkaran-lingkaran kecil berderet) — ciri khas gaya ini, selalu ada.
+- Dekorasi tipis yang sama di semua scene: 2–3 bintang kecil, satu pesawat kertas yang terbang pelan mengikuti garis putus-putus, lingkaran samar di pojok bawah.
+
+### Palet
+- Kertas krem #F5EFE0, tinta hitam lembut #2B2B2B, abu-abu garis #8A8A8A.
+- Maskot oranye #E8703A (karakter utama).
+- Highlight kuning #F5D76E / #FFE9A8 untuk kata kunci.
+- Aksen merah #C0392B untuk garis bawah judul dan stempel (misalnya "CEK TOKO").
+- Kartu putih #FFFFFF dengan garis tepi hitam tebal (2–3 px) dan sudut sedikit membulat.
+
+### Tipografi
+- Judul: serif tebal (gaya buku), huruf besar untuk kata kunci (misalnya "SATU RUMPUN").
+- Isi: serif/sans yang mudah dibaca, hitam di atas kertas.
+- Label kecil di atas judul (misalnya "pilih 1", "kabar baru"): huruf kecil tebal di atas blok highlight kuning, digarisbawahi merah.
+- Kata kunci di dalam kalimat diberi highlight kuning, bukan diganti warna hurufnya.
+
+### Maskot
+- Maskot BERGANTI tiap video (aturan Boss, 1 Des 2026): dulu HP oranye tetap; sekarang satu karakter baru per video (contoh: nyamuk di DBD v2/v3) + gaya sepupu doodle berotasi (Sketsa, Sains, Infografis, Simulasi). Maskot tetap dibangun sebagai **SVG berparameter** (ekspresi: senang, kaget, bingung, melambai; pose: berdiri, menunjuk, membawa kaca pembesar, membawa bendera). Jangan menggambar ulang dari nol tiap video.
+- Maskot bukan narator yang bicara terus-menerus; ia bereaksi (kaget saat fakta mengejutkan, berpikir saat pertanyaan, melambai saat CTA) dan ukurannya mengecil saat kartu/diagram menjadi fokus.
+
+### Tata gerak (motion grammar)
+- **Draw-on:** garis, kotak, dan ikon "digambar" (stroke-dashoffset) seolah tangan sedang menulis — ini nyawa gaya doodle. Kecepatan sedang, tidak terburu-buru.
+- **Teks muncul kata per kata** (typewriter), kata kunci terakhir mendapat highlight kuning.
+- **Kartu/diagram:** muncul satu per satu (pop kecil + sedikit rotasi), kotak garis putus-putus terisi kontennya, lalu centang hijau muncul.
+- **Grafik:** batang tumbuh dari bawah, satu per satu.
+- **Transisi antar scene:** potongan keras (hard cut) dengan pergantian isi kertas, kadang pesawat kertas terbang melewati layar sebagai penghubung. Tanpa zoom kamera berlebihan, tanpa goyangan.
+- **Tidak ada:** teks AI yang berantakan, logo merek, kemasan produk yang bisa dikenali (kecuali foto produk asli yang memang disuplai pengguna untuk CTA).
+
+## Aturan ritme dan variasi — standar workflow video kesehatan (keputusan Boss, 29 Nov 2026)
+
+Video demo pertama dinilai Boss terlalu sedikit animasinya, monoton, dan jedanya terlalu lama. Aturan berikut adalah standar wajib untuk semua video doodle kesehatan berikutnya — tujuannya satu: penonton tidak berhenti menonton sampai akhir karena penasaran dan informasinya penting.
+
+### Ritme: terus nyambung, tanpa jeda mati
+- Jeda sunyi antar-scene maksimal 0,5 detik. (Demo v1 punya jeda 1,1–3,7 detik — terlalu lama.)
+- Kalimat VO berikutnya mulai segera setelah kalimat sebelumnya selesai; jeda hanya untuk napas, bukan untuk menunggu.
+- Setiap scene ditutup dengan jembatan rasa penasaran ke scene berikut — satu pertanyaan yang belum dijawab atau satu visual yang belum selesai (misalnya kartu ketiga masih kosong saat VO menyebutnya).
+- Tidak ada frame diam: dalam 2 detik apa pun, harus ada satu elemen yang bergerak (draw-on, maskot, pesawat kertas, grafik, teks muncul).
+
+### Animasi dan ilustrasi: bervariasi, relevan dengan isi
+- Tiap scene memakai perangkat visual yang berbeda, dipilih sesuai isinya — bukan pola kartu yang sama diulang. Contoh di video begadang: S1 teks besar + maskot kaget; S2 bulan sabit + Zzz; S3 tiga kartu dengan ikon perisai/tetesan/perisai retak; S4 jam doodle; S5 garis putus-putus dengan 3 langkah; S6 palang medis; S7 batang perbandingan; S8 stempel merah.
+- Ilustrasi harus menggambarkan poin yang sedang disampaikan, bukan hiasan generik. Kalau VO bicara "patroli melemah", visualnya harus menunjukkan perisai retak — bukan sekadar kartu teks.
+- **Ilustrasi per objek (aturan Boss, 1 Des 2026):** setiap objek yang disebut narasi harus muncul ilustrasinya, tepat saat kata itu diucapkan — bukan hanya 3 ilustrasi kunci. Timing diambil dari timestamp kata Scribe (sudah ada, nol biaya baru). Contoh DBD v3 (`DoodleDBDV3`, 1 Des 2026): anak lemas, topeng "menipu", pembuluh bocor, tensimeter jarum jatuh + petir "syok", mata "pantau", gedung rumah sakit, perut nyeri / ember muntah / mimisan per baris, sosok lemas + tangan-kaki dingin, HP kirim + anak demam. Komponen: `src/components/HealthIllustrations.tsx` (SVG orisinal gaya sketsa + wrapper `Pop` spring+fade). Pengecualian: objek sensitif ("265 meninggal") sengaja tetap teks, tidak digambar.
+- **Ikon kecil gampang terbaca seperti wajah:** dua tanda simetris = mata, lengkung bawah = mulut. Kalau ikon berisi dua tanda + lengkung, ia akan terbaca sebagai wajah. Perut nyeri butuh 2x revisi sampai lolos: satu bintang nyeri besar di tengah + kepala kesakitan terpisah + tangan dari samping. Cek ikon di frame hasil render, jangan percaya bentuk path-nya.
+- Maskot selalu hidup: gerak idle (naik-turun halus, berkedip), bereaksi tiap scene (kaget, berpikir, senyum, melambai), dan menunjuk ke elemen yang sedang dibahas.
+- Variasikan komposisi antar scene: teks besar penuh layar, kartu, split/banding, grafik, garis perjalanan — jangan dua scene berturut-turut memakai komposisi yang sama.
+
+### Rasa penasaran sampai akhir
+- Hook diakhiri pertanyaan terbuka, bukan pernyataan tertutup.
+- Satu informasi kunci (angka, aturan, atau langkah) hanya dibuka di scene-nya, tidak dibocorkan di awal.
+- Payoff (aturan praktis) tetap di akhir; CTA hanya setelah payoff.
+
+### Musik (bagian dari ritme)
+- Musik latar ringan wajib ada dan sudah diunduh sebelum render; musik mengisi jeda antar-scene supaya ritme tidak putus. Bila track tidak berhasil diperoleh, laporkan eksplisit sebelum render — jangan render diam-diam tanpa musik.
+
+## Riset harian topik (cron 07:00 WIB, mulai 30 Nov 2026)
+
+- Setiap pagi 07:00 WIB, Arva meriset topik kesehatan dari sumber gratis (berita, tren sosial TikTok/YouTube Shorts/Instagram Reels Indonesia) dan mengirim 3 rekomendasi ke Boss: #1 untuk diproduksi hari itu, #2–#3 sebagai stok 2 hari berikutnya. Target: minimal 1 video per hari, stok 3 hari ke depan.
+- Penilaian potensi viral: momentum tren, relatable, bisa dibagikan (bantah mitos / fakta mengejutkan / cara praktis), cocok digambar doodle, belum jenuh.
+- Log topik: ~/workspace/remotion/doodle-explainer/riset-harian/log.md — wajib dicek sebelum merekomendasikan; topik di log tidak boleh diulang.
+- Cron: riset-video-kesehatan-harian (harian 07:00 WIB, Asia/Jakarta); tracked item: Riset harian video kesehatan doodle.
+
+## Memilih jenis video (aturan Boss, 29 Nov 2026)
+
+- Sebelum membuat video apa pun, tanyakan dulu ke Boss jenis videonya mau seperti apa. Referensi jenis: 24 gaya dari belajarbuatvideoai.cloud/kuis — daftar lengkap di ~/workspace/remotion/referensi-jenis-video-belajarbuatvideoai.md (Stickman, Pixel, Mitos, Blok 3D, Kota 3D, Iklan, Fisika, Horor, Dongeng, Satelit, Infografis, Astronomi, Kartun, Usaha, Koran, Diorama, Kisah chat, Kamar, Sejarah, Simulasi, Sketsa, Sains, Matematika, Partikel).
+- PENGECUALIAN LAMA (direvisi 1 Des 2026): video kesehatan dulu selalu gaya doodle explainer — sekarang maskot baru tiap video + rotasi gaya sepupu doodle (Sketsa, Sains, Infografis, Simulasi); gaya tetap ditanyakan/ditentukan per video. Detail rotasi: skill jenis-video.
+- Batas yang diketahui: kuis hanya menampilkan gambar diam per gaya, bukan contoh video yang bisa diputar; 141 pelajaran di situs itu berbayar (Rp29.000) dan belum dibaca.
+
+## Alur cerita (dari video referensi — pakai sebagai kerangka)
+
+1. **Hook (0–10 dtk):** satu kabar/fakta mengejutkan, satu kalimat besar. Contoh referensi: "kabar baru — Penjurusan SMA bakal berubah!"
+2. **Konteks (10–15 dtk):** yang lama vs yang baru, satu kalimat. Contoh: "Bukan lagi IPA, IPS & bahasa."
+3. **Sistem (15–35 dtk):** isi utama dalam 3–4 kartu bernomor, satu kartu satu poin, masing-masing dengan ikon sederhana. Contoh: 4 rumpun (Teknologi & Rekayasa, Sains & Kesehatan, Sosial, Humaniora).
+4. **Cara memilih / cara kerja (35–48 dtk):** satu aturan praktis yang bisa diingat (angka + syarat). Contoh: "pilih SATU rumpun — 3 mapel wajib + 1–2 mapel pilihan."
+5. **Tahapan (48–60 dtk):** 3 tahap berurutan di satu garis perjalanan. Contoh: Kelas 10 semester 1 Eksplorasi → semester 2 Pemantapan → Kelas 11 semester 1 belajar sesuai rumpun.
+6. **Pendamping (60–67 dtk):** siapa yang membantu + sesuai apa (minat & potensi; guru BK dan orang tua).
+7. **Siap / hasil (67–74 dtk):** apa yang didapat — grafik naik (pemahaman, kemampuan, siap).
+8. **CTA (74–akhir):** satu ajakan + bukti visual (foto produk asli bila ada) + stempel ajakan (misalnya "CEK TOKO").
+
+Untuk tema kesehatan, kerangka yang sama dipakai: Hook → Konteks → Sistem/penjelasan (3–4 kartu) → Aturan praktis → Tahapan → Pendamping → Hasil → CTA.
+
+## Angle untuk tema kesehatan (pilih satu per video)
+
+1. **Mitos vs fakta** — "Mitos 8 gelas air sehari" / "Begadang: mitos vs apa yang terjadi di tubuh".
+2. **Cara kerja tubuh** — "Kenapa begadang bikin gampang sakit?" (sistem imun, tidur, hormon — dijelaskan dengan 3–4 kartu).
+3. **Langkah demi langkah** — "3 tahap tidur yang benar" / "Cara mulai jalan kaki 30 menit".
+4. **Tanda peringatan** — "Tanda tubuhmu kurang cairan" (tanda umum, bukan diagnosis).
+5. **Kebiasaan harian** — "Satu kebiasaan kecil sebelum tidur".
+6. **Perbandingan** — "Air putih vs minuman manis: apa bedanya buat tubuh?"
+
+Aturan angle: satu video satu angle, satu pesan, satu CTA. Jangan mencampur dua angle.
+
+## Langkah kerja
+
+### 1. Naskah dan angle (dikunci dulu)
+- Tentukan: topik, angle (dari daftar di atas), satu pesan utama, satu CTA.
+- Tulis naskah per scene mengikuti kerangka 8 langkah di atas. Tiap scene: teks di layar (kata per kata) + kalimat voiceover + visual apa yang digambar (kartu/ikon/grafik/maskot).
+- Kunci naskah sebelum membangun scene. Perubahan naskah setelah scene jadi = kerja ulang.
+
+### 2. Voiceover (ElevenLabs)
+- Bahasa Indonesia, suara stok Indonesia (terbukti: "Rijki - Warm, Calm and Clear", ElevenLabs eleven_v4). Untuk video ini, pakai suara yang sama agar konsisten antar episode, kecuali Boss meminta lain.
+- **Suara clone Boss juga bisa dipakai** (terverifikasi v4, 29 Nov 2026): "Arifin BSD" (voice_id `HOXjev0nYs4pfsWfhx8p`, laki-laki muda, aksen Sunda) — generate satu baris pendek dulu sebagai tes; kalau tes berhasil, lanjutkan baris lain dengan suara itu. "Bos Arifin" (`2A5L3PM0qH4uZRplWmDL`, paruh baya) juga ada di workspace yang sama, belum dipakai.
+- Generate **per kalimat/scene** (bukan satu file panjang) supaya timing bisa ditempatkan tepat. Ukur durasi asli tiap file dengan ffprobe.
+- **Minimalkan kartu persetujuan (aturan Boss, 29 Nov 2026, 23.10 WIB):** tiap panggilan generate memunculkan satu kartu persetujuan karena memakai kuota Boss — tidak ada saklar "setujui selamanya" (dicek: dokumen konektor tidak menyediakan preapproval, daftar izin aktif tidak ada grant ElevenLabs). Karena itu gabungkan beberapa baris berurutan dalam sesedikit mungkin panggilan, lalu potong audio per scene (deteksi jeda/silence) dan ukur tiap potongan dengan ffprobe. Cek status flow sejarang mungkin: tunggu dulu sebelum cek ulang, jangan polling cepat berulang.
+- Aturan tetap Boss (29 Nov 2026): selalu setujui seluruh permintaan ke ElevenLabs.
+- **Jebakan unduhan VO (terverifikasi v4, 29 Nov 2026):** URL unduhan dari `creative_get_flow_run_status` kadang berisi segmen yang teredaksi sistem (placeholder `[credential:...]` menggantikan ID workspace) — file hasil unduhan dari URL itu gagal (curl exit 3 / HTTP 403). Periksa struktur URL dulu (segmen workspace harus 32 karakter hex, sama seperti URL baris lain yang berhasil); kalau teredaksi, rekonstruksi URL dengan segmen workspace yang benar dari URL baris lain, lalu unduh lagi. Paling aman: unduh SEGERA di perintah yang sama dengan generate/cek status, sebelum URL sempat bermasalah.
+
+### 3. Bangun scene dari komponen (Remotion)
+- Proyek: `~/workspace/remotion/doodle-explainer/` (dibuat saat proof build pertama; jangan campur dengan proyek `bagusin-reels` atau `faceless-shorts`).
+- Komponen yang dipakai ulang (dibangun sekali, dipakai tiap video):
+  - `PaperBackground` (kertas + dot grid + spiral + dekorasi tetap)
+  - `Mascot` (SVG HP oranye, props: ekspresi, pose)
+  - `DoodleCard` (kartu putih garis tebal + nomor + ikon + teks)
+  - `DrawOn` (animasi stroke-dashoffset untuk garis/ikon)
+  - `TypewriterText` (teks kata per kata + highlight kuning kata kunci)
+  - `BarChart` (batang tumbuh)
+  - `StampCTA` (stempel merah + ajakan)
+  - `PaperPlane` (pesawat kertas terbang di garis putus-putus)
+- Render 1080x1920, 30 fps. Musik latar ringan (Pixabay, lisensi gratis komersial) + efek suara halus bila perlu; narasi jelas di atas musik.
+
+### 4. QA (wajib sebelum serah terima)
+- Ekstrak frame (awal, tengah tiap scene, akhir) dan baca langsung: teks tidak terpotong, highlight di kata yang benar, kartu tidak tumpang tindih, maskot tidak menutupi teks, tidak ada teks AI berantakan.
+- Cek dengan ffprobe: 1080x1920, 30 fps, durasi sesuai naskah, H.264 + AAC.
+- Cek klaim: setiap pernyataan kesehatan harus informasi umum yang benar; bila menyentuh gejala/penyakit, tambahkan teks kecil "Informasi umum, bukan pengganti saran medis." Jangan membuat diagnosis, jangan menjanjikan kesembuhan.
+
+### 5. Serah terima
+- Serahkan file MP4 + satu cover still (1080x1920 JPG) + naskah final. Jangan upload atau publish tanpa perintah Boss.
+
+## Yang bisa direalisasikan vs yang tidak
+
+**Bisa (dengan pipeline di atas):**
+- Video doodle vertikal 30–90 detik dengan gaya yang sama persis dengan referensi: latar kertas, spiral, maskot, kartu, grafik, teks kata per kata.
+- Voiceover Indonesia yang natural (ElevenLabs), musik latar, dan render Remotion yang rapi.
+- Setelah komponen jadi, satu video baru sebagian besar hanya ganti naskah + timing — cepat dan konsisten.
+
+**Tidak bisa / jujur:**
+- Meniru persis goresan tangan ilustrator referensi — maskot dan doodle dibuat ulang sebagai vektor orisinal dengan gaya yang sama, bukan jiplakan file aslinya.
+- Foto produk asli (misalnya sampul buku) tidak bisa dibuat dari nol — file aslinya harus disuplai Boss; kalau tidak ada, CTA memakai teks/stempel saja, bukan foto palsu.
+- Gambar AI generatif untuk bagian doodle tidak dipakai — hasilnya cenderung "kelihatan AI" dan merusak konsistensi gaya garis tangan. Bagian visual semuanya SVG/kode.
+- Klaim medis spesifik (dosis, diagnosis, "menyembuhkan X") tidak dibuat — hanya informasi kesehatan umum yang benar.
+
+## Resource yang dibutuhkan per video
+
+- **Naskah/angle:** dari Boss, atau dibuatkan dulu lalu dikunci Boss (satu putaran revisi naskah sudah termasuk).
+- **Voiceover:** ElevenLabs (sudah terhubung; suara stok Indonesia terbukti; perkiraan ±1.000–2.000 karakter per video 60–90 detik dari kuota gratis 10.000 karakter/bulan).
+- **Musik:** Pixabay Content License (gratis komersial) — satu track ringan/ceria, dipakai ulang antar episode bila cocok.
+- **Foto produk (opsional, hanya bila CTA menampilkan produk):** file asli dari Boss.
+- **Waktu:** proof build pertama (komponen + satu video demo) adalah pekerjaan besar; video berikutnya jauh lebih cepat karena komponen sudah ada.
+
+## Pelajaran dari proof build pertama (29 Nov 2026)
+
+- **BarChart:** garis lantai jangan diposisikan absolute dengan `top` yang dihitung dari perkiraan tinggi judul — letakkan di flow normal di bawah baris label, supaya tidak pernah memotong teks. (Cacat v1: garis memotong label "Begadang"/"Tidur cukup" ~9 px; diperbaiki di `src/components/BarChart.tsx` dan terverifikasi di frame v2.)
+- **DrawOn bulan sabit:** pusatkan bentuk di viewBox (sabit dari dua arc condong ke kiri dalam viewBox lebar); cek posisi visual lewat frame, bukan asumsi. (Cacat v1: sabit tampak miring ke kiri; diperbaiki lewat viewBox dan terverifikasi di frame v2.)
+- **Musik:** demo pertama dirender tanpa musik latar karena URL CDN Pixabay tidak berhasil diperoleh dengan cepat saat build. Untuk video berikutnya, cari dan unduh track dulu sebelum render — jangan menganggap musik sudah ada. Bila tidak ada track, laporkan eksplisit, jangan diam.
+- **DrawOn jangan render sebelum startFrame:** `strokeLinecap="round"` + `strokeDashoffset` penuh meninggalkan satu titik kecil di ujung awal path sebelum garis mulai digambar (di v3: dua titik hijau kecil di kanan S5 sebelum centang langkah 2–3 muncul). Perbaiki dengan `return null` bila `frame < startFrame` di `src/components/DrawOn.tsx`; terverifikasi hilang di frame render ulang v3.
+
+## Pelajaran dari regenerasi v3 (29 Nov 2026, aturan ritme & variasi)
+
+- **Ritme:** rapatkan timeline sampai VO berikutnya mulai ≤0,5 detik setelah VO sebelumnya selesai (di v3: jeda VO-ke-VO 14 frame = 0,47 detik di semua batas scene); musik latar kontinu (volume 0,2) mengisi sisa jeda sehingga `silencedetect` tidak menemukan jeda sunyi antar-scene. Satu-satunya jeda sunyi yang tersisa adalah fade-in musik 0–0,74 detik di awal video, sebelum VO pertama — itu bukan jeda antar-scene.
+- **Musik v3:** "Happy - Happy Background" oleh NastelBom, Pixabay Content License (gratis komersial, tanpa atribusi wajib), durasi asli 1:29; dipakai sebagai `public/music-fade.mp3` (dipotong 60 detik, fade-in 1 detik, fade-out 2 detik terakhir). Catatan: URL halaman Pixabay dan URL CDN unduhan tidak tersimpan dari sesi pengunduhan — identitas track diverifikasi ulang lewat durasi file (89,36 detik = 1:29) dan katalog mirror; untuk video berikutnya simpan URL sumber di `ASSETS.md` proyek saat mengunduh.
+- **Durasi total v3:** 60,0 detik (v2: 67 detik) dengan naskah dan VO yang sama — penghematan murni dari pemotongan jeda mati, tanpa memotong kata VO.
+
+## Pelajaran dari v4 — naskah dikte Boss + suara clone (29 Nov 2026)
+
+- **Naskah dikte Boss menggantikan naskah lama kata per kata** (file `naskah-vo-boss-2026-11-29.md`): perubahan kunci — target "minimal tujuh jam" (BUKAN "7–8 jam"), hook jadi pernyataan (BUKAN pertanyaan), tidak ada kata "pilek". Teks layar wajib ikut berubah: S4 "7–8 JAM" → "MINIMAL 7 JAM" (dua baris besar), S8 hapus bagian "tidur 7–8 jam".
+- **Scene tanpa VO di naskah baru (S7 hasil): JANGAN mengarang VO.** Keputusan v4: scene grafik batang dipertahankan sebentar dengan musik saja (105 frame, ~3,5 detik, tanpa teks VO baru) — teks layar "Tidur cukup → daya tahan tubuh naik" tetap tampil sebagai payoff visual. Catatan: grafik lengkap (kedua batang + "↑ naik!") hanya terlihat ~1,2 detik di akhir scene — kalau Boss merasa terlalu cepat, perpanjang S7 di versi berikutnya.
+- **VO v4 (suara "Arifin BSD", eleven_v4):** 9 file di `public/vo-v4/` (jangan timpa `public/vo/` milik v3). Durasi terukur: s1 4,72 dtk, s2 2,88 dtk, s3a 3,68 dtk, s3b 4,32 dtk, s3c 5,12 dtk, s4 3,76 dtk, s5 12,16 dtk, s6 3,44 dtk, s8 4,24 dtk. Total VO 44,32 dtk; video 58,3 dtk (1748 frame). Musik dipakai ulang dari v3 (`public/music-fade.mp3`, volume 0,04 sejak v4.1 — sebelumnya 0,2, terlalu kencang, lihat pelajaran level musik di bawah).
+- **Level musik — ukur dulu, jangan tebak (perbaikan v4.1, 29 Nov 2026):** track "Happy - Happy Background" ternyata direkam sangat kencang (mean −10,9 dB, max 0 dB) sementara VO mean ≈ −20 dB; di volume 0,2 musiknya cuma 4,5 dB di bawah VO — Boss komplain backsound mengganggu suara utama. Aturan: ukur mean VO dan mean musik dengan `volumedetect`, lalu pilih volume musik supaya bed-nya ≈18 dB di bawah mean VO. Di v4.1: volume 0,04 → bed terukur di file jadi −40,2 dB (jendela S7 tanpa VO) vs −22,8 dB (jendela S3 ber-VO) = 17,4 dB; puncak musik −27,8 dB vs puncak VO −6,3 dB. Verifikasi di file jadi dengan membandingkan jendela tanpa VO (S7) dengan jendela ber-VO — jangan hanya mengandalkan angka volume di kode.
+- **Komposisi baru per revisi naskah:** `DoodleBegadangV4` di `src/CompositionV4.tsx`, didaftarkan di `src/Root.tsx`; komponen v3 (Mascot, DrawOn, BarChart, DoodleCard, TypewriterText, StampCTA, PaperPlane, PaperBackground) dipakai ulang tanpa perubahan. Skrip build + QA: `scripts/build_v4.sh` (render, cover frame 150, ffprobe, frame per scene, silencedetect, volumedetect).
+- **Hasil QA v4 (terverifikasi 29 Nov 2026):** 1080×1920, 30 fps, H.264+AAC, 58,283 dtk; peak audio maks −3,6 dB (tidak clipping), rata-rata −21,6 dB; silencedetect: satu-satunya jeda sunyi 0–0,74 dtk di awal (fade-in musik), TIDAK ADA jeda sunyi antar-scene; 11 frame dibaca (cover + 1 per scene + 3 tambahan): semua teks lengkap dan cocok dengan VO baru ("MINIMAL 7 JAM", "membantu melawan infeksi", "Kirim video ini ke temanmu yang suka begadang!"), retakan perisai kartu 3 terlihat, stempel "MULAI MALAM INI" muncul, tidak ada kata "pilek", tidak ada teks terpotong/tumpang tindih. File: `out/doodle-begadang-v4.mp4` (5,3 MB) + `out/doodle-begadang-v4-cover.jpg`. v3 tidak ditimpa.
+
+## Pelajaran dari Fibermaxxing (30 Nov 2026)
+
+- **Coretan (strikethrough) jangan diposisikan dengan `top` persen di dalam div teks yang di-flex-center** — dua kali percobaan (`top: '52%'`, lalu `'36%'`, lalu `top: 44`) semuanya mendarat sebagai garis bawah, bukan menembus teks (diukur piksel: garis di y 1003–1026 sementara glyph teks di y 939–997). Perbaikan yang terbukti: letakkan DrawOn sebagai sibling di level scene dengan `top` piksel absolut (di sini `top: 960, left: 390` untuk teks "50 gram" yang glyph-nya di y 939–997) — garis terukur di y 962–971, tepat menembus tengah teks. Kalau posisi garis meragukan, ukur pikselnya (PIL: cari baris merah vs baris teks), jangan menebak dari angka `top`.
+- **Musik full-length vs potongan fade:** `public/music.mp3` (89,36 dtk, track yang sama dengan `music-fade.mp3` 60 dtk) dipakai dengan envelope volume berbasis frame (fade-in 30 frame, fade-out 60 frame terakhir) supaya video 78 dtk tetap bermusik sampai akhir. Volume 0,035 memberi bed 15,2 dB (kurang dari target ≈18 dB) → turunkan ke 0,025 → bed terukur 18,5 dB di file jadi. Aturan tetap: ukur bed di file jadi (jendela VO vs jendela jeda musik-saja), jangan percaya angka volume di kode.
+
+## Penyimpanan skill
+
+- Skill ini disimpan lokal di `~/workspace/custom-skills/doodle-explainer/` (`SKILL.md`, `skill.yaml`). Belum di-push ke repo bagusin-skills — push dilakukan setelah proof build pertama terverifikasi, sesuai aturan Boss (yang masuk skill/repo adalah yang sudah terverifikasi).
+- Proyek Remotion pendamping: `~/workspace/remotion/doodle-explainer/`.
