@@ -37,6 +37,12 @@ operasionalnya.
 Campaign + 12 iklan diterbitkan, selesai 8 Des 2026. Tersisa: Purchase pertama
 masuk (uji order Confirmed), hak audio, harga coret di LP A.
 
+## Monitoring
+Spreadsheet "Monitoring Iklan KreasiLayar AI" (Dashboard, Harian, Per Iklan,
+Cek Harian, Asumsi). Batas anggaran Rp5 juta, CPA target Rp40.000, CPA impas
+LP A Rp98.500 / LP B Rp148.500, matikan iklan Rp80.000 tanpa pembelian.
+Pemantauan terjadwal 4x sehari hanya membaca dan mengisi spreadsheet.
+
 ## Pembaruan otomatis
 Setiap aktivitas berhasil: perbarui SKILL.md (status, trik, changelog),
 sinkronkan file ini, naikkan versi skill.yaml, commit dan push.

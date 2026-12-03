@@ -69,6 +69,13 @@
 - Terbitkan: halaman Kampanye → "Tinjau dan Terbitkan (N)" → dialog Tinjau Item Konsep (tab Set iklan & Iklan, kolom Kesalahan harus "—") → Terbitkan. Dialog bisa melebar setelah pindah tab; klik tombol via `find` (jangan koordinat lama) karena klik meleset bisa menghapus centang satu baris. Setelah itu muncul tawaran Meta AI "duplikasi untuk memenuhi kebutuhan audiens" → klik Lewati.
 - Item yang sudah pernah terbit tidak muncul lagi di dialog draf; cek status semua iklan di tab Iklan setelah terbit.
 
+## Monitoring anggaran & hasil (sejak 3 Des 2026)
+- Spreadsheet "Monitoring Iklan KreasiLayar AI" (Google Sheets ID 1x2MUZ22vGIxA2VHHNzWAmUtqJuchMM3WC39rMpqu2w8): tab Dashboard, Harian, Per Iklan, Cek Harian, Asumsi.
+- Modal & asumsi: domain Rp10.000, Scalev Rp163.170/bulan, WA Scalev Rp500/order, batas anggaran iklan Rp5.000.000, harga LP A Rp99.000, LP B Rp149.000, order bump Rp50.000.
+- Parameter keberhasilan: CPA impas LP A Rp98.500, LP B Rp148.500; CPA target (Aman) Rp40.000; iklan dimatikan bila biaya Rp80.000 tanpa pembelian; waspada bila anggaran terpakai 80%.
+- Isi hanya kolom input (biru); kolom hitam berisi rumus. Locale spreadsheet en_US: locale in_ID membuat rumus via API error (pemisah `;`), jadi tetap en_US.
+- Pemantauan otomatis: scheduled task `pantau-iklan-kreasilayar` jam 08.00, 12.00, 16.00, 20.00 WIB; hanya membaca Ads Manager/Scalev, mengisi spreadsheet, dan memberi peringatan. Tidak pernah mengubah iklan.
+
 ## Peta menu Scalev
 | Menu | URL | Relevansi iklan |
 |---|---|---|
@@ -122,6 +129,7 @@
 Otomatis: setiap aktivitas yang berhasil (pengaturan diubah, iklan dibuat/diterbitkan, trik baru teruji) langsung diperbarui di skill ini (Status build / Kondisi audit / Trik + baris changelog), lalu disinkronkan ke repo emailbagusinid/bagusin-skills (SKILL.md, claude-skill.md, chatgpt-instructions.md, skill.yaml version) dan di-push. Tidak perlu menunggu diminta.
 
 ## Changelog
+- 3 Des 2026 v3.3: spreadsheet monitoring (Dashboard/Harian/Per Iklan/Cek Harian/Asumsi) dan pemantauan terjadwal 4x sehari; parameter keberhasilan dan batas anggaran Rp5 juta dicatat.
 - 3 Des 2026 v3.2: URL 12 iklan pindah ke bagusin.web.id; tanggal selesai 8 Des 2026 di AS01/AS02; campaign + 12 iklan diterbitkan; tambah trik tanggal selesai dan alur Terbitkan; status event set data dicatat.
 - 3 Des 2026 v1: audit awal, belum ada pengaturan yang disimpan atau diterbitkan.
 - 3 Des 2026 v3.1: @bagusin.ai dihubungkan ke portfolio dan dipakai di 12 iklan; catatan Instagram ditambahkan ke trik.

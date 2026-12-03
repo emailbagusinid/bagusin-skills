@@ -35,4 +35,8 @@ Status 3 Des 2026: campaign dan 12 iklan sudah diterbitkan, tanggal selesai
 8 Des 2026 (tes 5 hari). Masih perlu: Purchase pertama masuk ke set data
 (uji order Confirmed), hak audio ElevenLabs, harga coret di LP A.
 
+Monitoring: spreadsheet "Monitoring Iklan KreasiLayar AI". Batas anggaran
+Rp5 juta; CPA target Rp40.000; CPA impas LP A Rp98.500, LP B Rp148.500; iklan
+dimatikan bila Rp80.000 tanpa pembelian; waspada di 80% anggaran.
+
 Setiap aktivitas yang berhasil langsung dicatat sebagai pembaruan skill.
