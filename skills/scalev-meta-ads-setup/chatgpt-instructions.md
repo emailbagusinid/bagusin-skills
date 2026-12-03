@@ -39,4 +39,9 @@ Monitoring: spreadsheet "Monitoring Iklan KreasiLayar AI". Batas anggaran
 Rp5 juta; CPA target Rp40.000; CPA impas LP A Rp98.500, LP B Rp148.500; iklan
 dimatikan bila Rp80.000 tanpa pembelian; waspada di 80% anggaran.
 
+Aturan stop/lanjut pemilik (cek setiap kali melihat dashboard iklan): bila
+biaya iklan sudah Rp500.000 tanpa penjualan, campaign wajib dijeda; bila
+sudah 6 order dengan total minimal Rp600.000, iklan dilanjutkan; di antaranya,
+beri peringatan dan biarkan pemilik memutuskan.
+
 Setiap aktivitas yang berhasil langsung dicatat sebagai pembaruan skill.

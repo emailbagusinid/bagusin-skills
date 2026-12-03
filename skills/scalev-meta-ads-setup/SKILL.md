@@ -74,7 +74,15 @@
 - Modal & asumsi: domain Rp10.000, Scalev Rp163.170/bulan, WA Scalev Rp500/order, batas anggaran iklan Rp5.000.000, harga LP A Rp99.000, LP B Rp149.000, order bump Rp50.000.
 - Parameter keberhasilan: CPA impas LP A Rp98.500, LP B Rp148.500; CPA target (Aman) Rp40.000; iklan dimatikan bila biaya Rp80.000 tanpa pembelian; waspada bila anggaran terpakai 80%.
 - Isi hanya kolom input (biru); kolom hitam berisi rumus. Locale spreadsheet en_US: locale in_ID membuat rumus via API error (pemisah `;`), jadi tetap en_US.
-- Pemantauan otomatis: scheduled task `pantau-iklan-kreasilayar` jam 08.00, 12.00, 16.00, 20.00 WIB; hanya membaca Ads Manager/Scalev, mengisi spreadsheet, dan memberi peringatan. Tidak pernah mengubah iklan.
+- **Aturan stop/lanjut dari pemilik (wajib dicek di setiap cek dashboard iklan):**
+  - STOP: total biaya iklan campaign >= Rp500.000 dan 0 order Confirmed → campaign WAJIB dijeda.
+  - LANJUT: >= 6 order Confirmed DAN pendapatan >= Rp600.000 → iklan dilanjutkan.
+  - Di antaranya (biaya >= Rp500.000, ada penjualan tapi syarat lanjut belum terpenuhi) → tetap aktif, beri PERINGATAN, pemilik yang memutuskan.
+  - Anggaran Rp5 juta habis → campaign juga dijeda.
+  - Angka aturan di tab Asumsi B36 (batas tanpa penjualan), B37 (minimal order), B38 (minimal pendapatan), B11 (batas anggaran). Keputusan dihitung di Dashboard!D26 (juga judul A3): Fase uji / STOP: matikan iklan / Waspada: syarat lanjut belum terpenuhi / Lanjutkan iklan. Cek Harian baris 16 berisi butir aturan ini.
+  - Catatan: 6 order LP A tanpa order bump = Rp594.000, belum memenuhi Rp600.000.
+- Pemantauan otomatis: scheduled task `pantau-iklan-kreasilayar` tiap 2 jam (cron `0 */2 * * *`, hanya saat aplikasi Claude terbuka). Membaca Ads Manager + Scalev, mengisi spreadsheet, menerapkan aturan di atas. Satu-satunya perubahan yang boleh: MENJEDA campaign (toggle Nonaktif) saat STOP/anggaran habis, lalu catat di Harian kolom W. Tidak pernah mengaktifkan kembali, menerbitkan, menghapus, atau mengubah anggaran/target/materi; tidak menjeda berdasarkan angka tebakan.
+- Jeda cek 2 jam berarti biaya bisa lewat batas sekitar 2 jam belanja (±Rp40rb pada Rp500rb/hari). Untuk stop yang presisi, buat aturan otomatis di Ads Manager (perlu izin eksplisit pengguna).
 
 ## Peta menu Scalev
 | Menu | URL | Relevansi iklan |
@@ -129,6 +137,7 @@
 Otomatis: setiap aktivitas yang berhasil (pengaturan diubah, iklan dibuat/diterbitkan, trik baru teruji) langsung diperbarui di skill ini (Status build / Kondisi audit / Trik + baris changelog), lalu disinkronkan ke repo emailbagusinid/bagusin-skills (SKILL.md, claude-skill.md, chatgpt-instructions.md, skill.yaml version) dan di-push. Tidak perlu menunggu diminta.
 
 ## Changelog
+- 3 Des 2026 v3.4: aturan stop/lanjut pemilik (stop Rp500rb tanpa penjualan, lanjut 6 order & Rp600rb) di Asumsi B36:B38, Dashboard D26/A3, Cek Harian; pemantauan jadi tiap 2 jam dan boleh menjeda campaign saat STOP.
 - 3 Des 2026 v3.3: spreadsheet monitoring (Dashboard/Harian/Per Iklan/Cek Harian/Asumsi) dan pemantauan terjadwal 4x sehari; parameter keberhasilan dan batas anggaran Rp5 juta dicatat.
 - 3 Des 2026 v3.2: URL 12 iklan pindah ke bagusin.web.id; tanggal selesai 8 Des 2026 di AS01/AS02; campaign + 12 iklan diterbitkan; tambah trik tanggal selesai dan alur Terbitkan; status event set data dicatat.
 - 3 Des 2026 v1: audit awal, belum ada pengaturan yang disimpan atau diterbitkan.

@@ -41,7 +41,11 @@ masuk (uji order Confirmed), hak audio, harga coret di LP A.
 Spreadsheet "Monitoring Iklan KreasiLayar AI" (Dashboard, Harian, Per Iklan,
 Cek Harian, Asumsi). Batas anggaran Rp5 juta, CPA target Rp40.000, CPA impas
 LP A Rp98.500 / LP B Rp148.500, matikan iklan Rp80.000 tanpa pembelian.
-Pemantauan terjadwal 4x sehari hanya membaca dan mengisi spreadsheet.
+Aturan stop/lanjut pemilik, wajib dicek setiap cek dashboard iklan: biaya
+>= Rp500.000 tanpa penjualan → jeda campaign; >= 6 order dan >= Rp600.000 →
+lanjut; di antaranya → peringatan, pemilik memutuskan. Angka di Asumsi
+B36:B38, keputusan di Dashboard D26. Pemantauan terjadwal tiap 2 jam mengisi
+spreadsheet dan hanya boleh MENJEDA campaign saat STOP atau anggaran habis.
 
 ## Pembaruan otomatis
 Setiap aktivitas berhasil: perbarui SKILL.md (status, trik, changelog),
