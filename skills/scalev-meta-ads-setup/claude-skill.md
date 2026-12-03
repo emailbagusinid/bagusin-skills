@@ -75,3 +75,6 @@ Setiap aktivitas berhasil: perbarui SKILL.md (status, trik, changelog),
 sinkronkan file ini, naikkan versi skill.yaml, commit dan push.
 
 Detail lengkap (helper JS, peta menu Scalev, uji terima) ada di `SKILL.md`.
+
+## Baca hasil
+Ads Manager via Chrome (MCP tanpa insights). Cocokkan Purchase dengan Scalev Orders, pisahkan order uji. Evaluasi ad set setelah spend ≥ Rp300rb; jangan edit selama pembelajaran.

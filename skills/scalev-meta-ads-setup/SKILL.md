@@ -158,6 +158,14 @@ description: Setup dan audit Scalev untuk Meta Ads (Pixel, Conversions API, even
 - Verifikasi VO: transkrip dengan faster-whisper di `D:\AI WORKSPACE\bagusin Claude Video Editor\.venv-whisper` (konversi ke WAV 16k dulu karena versi av tidak cocok). VO A01 kalimat penutup tertranskrip "bagus scene" → dengarkan manual.
 - Slot rekaman produk diatur di `src\bagusin-kl-a02\config.ts` (PROOF; `zoomFrom` untuk crop sejak frame pertama).
 
+## Cara baca hasil iklan (teruji 4 Des 2026)
+- Konektor Meta MCP tidak punya alat insights untuk akun ini (benchmark peers: TOOL_UNAVAILABLE) → baca lewat Ads Manager di Chrome.
+- URL: `adsmanager.facebook.com/adsmanager/manage/{campaigns|adsets|ads}?act=1467416168265592&business_id=2377644826342704&date=YYYY-MM-DD_YYYY-MM-DD` (tanggal akhir eksklusif; pakai besok untuk memasukkan hari ini). Tambah `&breakdown_regrouping=1&time_breakdown=days_1` untuk per hari.
+- get_page_text hanya memuat kolom kiri; untuk Hasil/Biaya per hasil seret scrollbar horizontal tabel (y≈720 di tab Iklan, tepat di bawah baris terakhir di tab Set iklan) lalu zoom.
+- Selalu cocokkan Purchase dengan Scalev > Orders: pisahkan order uji pemilik (email pemilik/keluarga) dari pembeli asli.
+- Snapshot 3–4 Des 2026 (hari 1–2): spend Rp315.292; AS01 Rp198.624, CTR 1,76%, 94 LPV (Rp2.113/LPV), 1 Purchase asli Rp99.000 dari A01_WowEffect_VID; AS02 Rp116.668, CTR 1,17%, 69 LPV (Rp1.691/LPV), 0 Purchase. Iklan terbaik: A03_IMG (60 LPV), B03_IMG (LPV termurah Rp1.313); B01_IMG CTR terendah 0,94%; 5 iklan video hampir tidak tayang.
+- Aturan keputusan tes: jangan edit selama fase pembelajaran; evaluasi ad set setelah spend ≥ 3× harga (≈Rp300rb) — 0 Purchase + checkout rendah → pangkas/perbaiki LP.
+
 ## Alur setup tracking
 1. Cocokkan portfolio, akun iklan, dan set data di Events Manager. Cek status pembatasan di Account Quality.
 2. Settings > Tracking > Meta: edit entri Bagusin, ganti Pixel ID ke set data target (1217169717637522).
@@ -185,6 +193,7 @@ description: Setup dan audit Scalev untuk Meta Ads (Pixel, Conversions API, even
 Otomatis: setiap aktivitas yang berhasil (pengaturan diubah, iklan dibuat/diterbitkan, trik baru teruji) langsung diperbarui di skill ini (Status build / Kondisi audit / Trik + baris changelog), lalu disinkronkan ke repo emailbagusinid/bagusin-skills (SKILL.md, claude-skill.md, chatgpt-instructions.md, skill.yaml version) dan di-push. Tidak perlu menunggu diminta.
 
 ## Changelog
+- 4 Des 2026 v3.7.2: cara baca hasil iklan via Ads Manager + snapshot hari 1–2 + aturan keputusan tes.
 - 3 Des 2026 v3.7.1: Trigger Event Purchase diverifikasi sudah hanya Confirmed (Bank Transfer & E-Payment dan COD).
 - 3 Des 2026 v3.7: audit pixel setelah 2 uji pembelian (Purchase 2 via CAPI Scalev, nilai IDR benar, dedup bekerja, Scalev hanya pixel 1217169717637522; pixel 4696131443996809 tidak dipakai); cara cek Purchase di Events Manager; aturan kepatuhan materi iklan; catatan produksi video Remotion; prinsip cek nama + ID akun di awal.
 - 3 Des 2026 v3.6: tab Proyeksi 1000 (target 1.000 penjualan) + bagian realisasi vs proyeksi yang menandai "Tidak sesuai"; Dashboard B28; deck proyeksi Google Slides; tugas terjadwal melaporkan penyimpangan; definisi order terjual mencakup Paid/Completed.

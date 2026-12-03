@@ -59,3 +59,5 @@ realisasi dengan proyeksi dan menandai ukuran yang "Tidak sesuai"; laporkan
 setiap penyimpangan ke pemilik.
 
 Setiap aktivitas yang berhasil langsung dicatat sebagai pembaruan skill.
+
+Baca hasil iklan di Ads Manager; cocokkan pembelian dengan order Scalev dan pisahkan order uji. Evaluasi ad set setelah belanja minimal Rp300 ribu; jangan ubah iklan selama fase pembelajaran.
