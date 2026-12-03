@@ -49,6 +49,12 @@ spreadsheet dan hanya boleh MENJEDA campaign saat STOP atau anggaran habis.
 Aturan otomatis Meta STOP_KL_500K_TANPA_PEMBELIAN (1916012522893499) menjeda
 campaign bila pengeluaran > Rp499.999 dan Pembelian (Meta Pixel) < 1, dicek
 ±30 menit; memakai Purchase pixel, jadi cocokkan dengan order Scalev.
+Order terjual = Scalev Confirmed/Paid/Completed (order uji pemilik dikecualikan).
+Tab "Proyeksi 1000": proyeksi 1.000 penjualan (Rp134 juta, laba Rp53–93 juta
+pada CPA Rp80rb–40rb) dan bagian realisasi vs proyeksi (A43:E56, ringkasan di
+Dashboard B28) yang menandai "Tidak sesuai"; tugas 2 jam wajib melaporkannya
+dengan awalan PERINGATAN. Deck Google Slides proyeksi:
+1WuwSeSGHOBrWzkZBtdRJ0xrsUQTzKlA13uioilDWCEQ.
 
 ## Pembaruan otomatis
 Setiap aktivitas berhasil: perbarui SKILL.md (status, trik, changelog),

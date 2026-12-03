@@ -1,3 +1,8 @@
+---
+name: scalev-meta-ads-setup
+description: Setup dan audit Scalev untuk Meta Ads (Pixel, Conversions API, event Purchase riil) serta membangun campaign Meta Ads bagusin di Ads Manager. Pakai setiap kali membahas tracking, pixel, CAPI, Page, atau iklan Meta di Scalev/Ads Manager.
+---
+
 # Scalev x Meta Ads (bagusin)
 
 ## Prinsip
@@ -86,6 +91,11 @@
 - Pemantauan otomatis: scheduled task `pantau-iklan-kreasilayar` tiap 2 jam (cron `0 */2 * * *`, hanya saat aplikasi Claude terbuka). Membaca Ads Manager + Scalev, mengisi spreadsheet, menerapkan aturan di atas. Satu-satunya perubahan yang boleh: MENJEDA campaign (toggle Nonaktif) saat STOP/anggaran habis, lalu catat di Harian kolom W. Tidak pernah mengaktifkan kembali, menerbitkan, menghapus, atau mengubah anggaran/target/materi; tidak menjeda berdasarkan angka tebakan.
 - Aturan otomatis Meta `STOP_KL_500K_TANPA_PEMBELIAN` (ID 1916012522893499, dibuat 3 Des 2026 atas izin pengguna): Nonaktifkan kampanye bila Pengeluaran Sepanjang Masa Promosi > Rp499.999 DAN Pembelian (Meta Pixel) < 1; rentang 37 bulan (Maksimal), jadwal Terus-menerus (dicek ±30 menit), notifikasi Facebook ke Echy Caeumz. Dicatat di Asumsi baris 39. Aturan ini memakai Purchase pixel, bukan order Scalev: selama Purchase belum masuk ke set data, campaign bisa dijeda walau ada penjualan Scalev; jangan aktifkan ulang otomatis, laporkan ke pemilik. Bila Asumsi B36 diubah, ubah aturan ini juga.
 - Cek terjadwal 2 jam tetap jalan sebagai cadangan dan pembanding order Scalev.
+- Definisi order terjual untuk aturan & monitoring: status Scalev Confirmed, Paid, atau Completed (bukan Pending/Unpaid/Cancelled); order uji pemilik dikecualikan (3 Des 2026 10.23 Rp99.000 dan 11.06 Rp149.000).
+- **Proyeksi 1.000 penjualan** (tab `Proyeksi 1000` di spreadsheet yang sama): input biru B3 target 1000, B4 porsi LP A 50%, B6 order bump 20%, CPA skenario Rp40rb/60rb/80rb (B23 dari Asumsi!B26, C23, D23). Hasil: pendapatan Rp134 juta (Rp134rb/order); laba bersih Rp93,0 / 72,8 / 52,5 juta; ROAS 3,35x / 2,23x / 1,68x; modal Rp5 juta membiayai 125/83/62 order pertama.
+- **Realisasi vs proyeksi** ('Proyeksi 1000'!A43:E56) dihitung otomatis dari Harian & Dashboard: hari iklan, biaya, order, CPA, porsi LP A, porsi bump, pendapatan/order, pendapatan, ROAS, progres 1.000, laba 1.000 dengan CPA nyata. Kolom E berisi "Sesuai" / "Belum cukup data" / "Tidak sesuai: ..." (merah); B56 merangkum ("ADA YANG TIDAK SESUAI: n ukuran"), ditampilkan di Dashboard!B28. Tugas terjadwal membaca bagian ini dan wajib melaporkan setiap "Tidak sesuai" dengan awalan PERINGATAN.
+- Deck "Proyeksi Pendapatan KreasiLayar AI – Target 1.000 Penjualan" (Google Slides 1WuwSeSGHOBrWzkZBtdRJ0xrsUQTzKlA13uioilDWCEQ), 8 slide. Grafik laba di slide 4 digambar dengan shape (tidak ikut berubah bila sheet berubah).
+- Trik Google Workspace: `createSheetsChart` lewat konektor Slides ditolak "Permission denied" (LINKED maupun NOT_LINKED_IMAGE) → gambar batang dengan shape. Cek visual deck: ekspor PDF via Drive `download_file_content`, render dengan PyMuPDF (`python -m pip install pymupdf`; pdftoppm tidak ada), gabung PNG dengan PIL. Jalankan Python dengan PYTHONUTF8=1 agar tidak error cp1252.
 
 ## Peta menu Scalev
 | Menu | URL | Relevansi iklan |
@@ -140,6 +150,7 @@
 Otomatis: setiap aktivitas yang berhasil (pengaturan diubah, iklan dibuat/diterbitkan, trik baru teruji) langsung diperbarui di skill ini (Status build / Kondisi audit / Trik + baris changelog), lalu disinkronkan ke repo emailbagusinid/bagusin-skills (SKILL.md, claude-skill.md, chatgpt-instructions.md, skill.yaml version) dan di-push. Tidak perlu menunggu diminta.
 
 ## Changelog
+- 3 Des 2026 v3.6: tab Proyeksi 1000 (target 1.000 penjualan) + bagian realisasi vs proyeksi yang menandai "Tidak sesuai"; Dashboard B28; deck proyeksi Google Slides; tugas terjadwal melaporkan penyimpangan; definisi order terjual mencakup Paid/Completed.
 - 3 Des 2026 v3.5: aturan otomatis Meta STOP_KL_500K_TANPA_PEMBELIAN (1916012522893499) dibuat dan aktif; trik membuat/melihat aturan otomatis dan memilih Chrome yang benar.
 - 3 Des 2026 v3.4: aturan stop/lanjut pemilik (stop Rp500rb tanpa penjualan, lanjut 6 order & Rp600rb) di Asumsi B36:B38, Dashboard D26/A3, Cek Harian; pemantauan jadi tiap 2 jam dan boleh menjeda campaign saat STOP.
 - 3 Des 2026 v3.3: spreadsheet monitoring (Dashboard/Harian/Per Iklan/Cek Harian/Asumsi) dan pemantauan terjadwal 4x sehari; parameter keberhasilan dan batas anggaran Rp5 juta dicatat.

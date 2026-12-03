@@ -46,4 +46,9 @@ beri peringatan dan biarkan pemilik memutuskan. Aturan otomatis Meta
 STOP_KL_500K_TANPA_PEMBELIAN menjeda campaign bila pengeluaran > Rp499.999 dan
 Pembelian (Meta Pixel) < 1.
 
+Proyeksi: target 1.000 penjualan = pendapatan Rp134 juta, laba bersih Rp53–93
+juta tergantung CPA (Rp80rb–40rb). Spreadsheet tab "Proyeksi 1000" membandingkan
+realisasi dengan proyeksi dan menandai ukuran yang "Tidak sesuai"; laporkan
+setiap penyimpangan ke pemilik.
+
 Setiap aktivitas yang berhasil langsung dicatat sebagai pembaruan skill.
