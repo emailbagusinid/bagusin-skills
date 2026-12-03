@@ -29,6 +29,8 @@ skills/
 
 - **meta-ads-direct-purchase** — Jual KreasiLayar AI lewat Meta Ads dengan optimasi langsung ke event Purchase — Sales objective, Website, checkout Scalev, LP A/B, testing Rp2,5 juta/5 hari, target CPA Rp40.000.
 
+- **scalev-meta-ads-setup** — Audit tracking Scalev untuk Meta (Pixel, Conversions API, Purchase riil) dan bangun campaign Meta Ads Bagusin di Ads Manager sebagai draft: Page, ad set, 12 iklan, media 4:5 + 9:16, UTM, enhancement off, plus trik UI yang sudah teruji.
+
 - **scalev-management** — Kelola Scalev Bagusin untuk jual produk digital, audit produk dan bundle, checkout dan order bump, landing page, tracking, dan QA sebelum launch, termasuk Operation 1000. Setiap pembaruan kerja Scalev wajib memperbarui skill ini.
 
 ## Cara pakai

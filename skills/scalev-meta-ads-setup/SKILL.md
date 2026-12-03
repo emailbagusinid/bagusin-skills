@@ -1,0 +1,121 @@
+# Scalev x Meta Ads (bagusin)
+
+## Prinsip
+- Purchase hanya boleh mewakili pembayaran yang sah, bukan formulir terkirim atau bukti transfer yang belum diverifikasi.
+- Audit dulu (read-only), sampaikan rencana perubahan, tunggu persetujuan, baru simpan atau terbitkan.
+- Semua campaign dibuat sebagai DRAFT. Jangan klik "Terbitkan"/"Tinjau dan Terbitkan" tanpa persetujuan eksplisit pengguna.
+- Token CAPI, password, login OAuth, CAPTCHA/checkpoint "confirm you're human", dan centang persetujuan Ketentuan Meta dikerjakan pengguna sendiri. Jangan meminta token ditempel di chat.
+- Data berikut adalah potret 3 Des 2026. Selalu cek ulang di layar sebelum bertindak.
+- Jangan memasang pixel bagusin ke portfolio bisnis lain (mis. EPI atau Arva).
+
+## Aset
+| Aset | Nilai |
+|---|---|
+| Bisnis Scalev | Bagusin (app.scalev.com), toko Bagusin's Store |
+| Domain | bagusin.web.id, bagusin.myscalev.com |
+| LP KreasiLayar | A: https://bagusin.myscalev.com/kreasi-ai-a (creator), B: https://bagusin.myscalev.com/kreasi-ai-b (business) |
+| Portfolio Meta | PT Bagusin Kreasi Teknologi (2377644826342704) |
+| Akun iklan aktif | Bagusin - Produk Digital (1467416168265592) |
+| Set data target | Kreasi Layar AI (1217169717637522), terhubung ke akun iklan di atas, belum menerima aktivitas |
+| Page | Bagusin Kreasi AI Studio, dibuat di portfolio 3 Des 2026 (cek status; awalnya portfolio tidak punya Page) |
+| Instagram | @bagusin.ai (perlu dihubungkan ke Page/portfolio) |
+| Pixel lama di Scalev | Bagusin (1761228928901598), akun Facebook yang sedang login tidak punya akses |
+| Bukan pixel web | Bagusin Kreasi AI (1199154075886102), sumber data aplikasi |
+| Akun lama (jangan dipakai) | 01 bagusin produk digital (1138024242475366), diakses lewat akun FB yang kena checkpoint |
+
+## Akses browser (Claude in Chrome)
+- Ada beberapa Chrome terhubung. Pakai `list_connected_browsers` lalu `select_browser`; cek siapa yang login sebelum bekerja.
+- Profil yang punya akses ke portfolio PT Bagusin Kreasi Teknologi: akun Facebook "Echy Caeumz" (UI Bahasa Indonesia).
+- URL Ads Manager: `https://adsmanager.facebook.com/adsmanager/manage/campaigns?act=1467416168265592&business_id=2377644826342704`. Tanpa akses, Meta diam-diam mengalihkan ke akun pribadi; cek `act=` di URL akhir.
+
+## Struktur campaign KreasiLayar (BGS_KL_PURCHASE_ID_TEST_V01)
+- Sumber: `D:\AI WORKSPACE\MetaAds\CAMPAIGN_BUILD_SHEET_BGS_KL_PURCHASE_ID_TEST_V01.md` (copy semua iklan).
+- Campaign: Penjualan (Sales), Lelang, Anggaran set iklan (ABO). Matikan "Bagikan hingga 20% anggaran Anda dengan set iklan lainnya" agar uji LP A vs B adil.
+- Ad set: Situs web, set data Kreasi Layar AI, peristiwa **Pembelian** (cari "Pembelian", bukan "Purchase", di UI Indonesia), Volume tertinggi, Rp250.000/hari, Indonesia 18+, Advantage+ Audience & Placements.
+  - AS01_BROAD_CREATOR_LPA → LP A, iklan A01/A02/A03.
+  - AS02_BROAD_BUSINESS_LPB → LP B, iklan B01/B02/B03.
+- Iklan: 12 = 6 video + 6 gambar (`<kode>_VID`, `<kode>_IMG`), CTA Shop now / Beli Sekarang.
+- UTM: `utm_source=meta&utm_medium=paid_social&utm_campaign=kreasilayar_purchase_test&utm_content={{ad.name}}&utm_term={{adset.name}}&campaign_id={{campaign.id}}&adset_id={{adset.id}}&ad_id={{ad.id}}`
+- Media: video `D:\AI WORKSPACE\MetaAds\_upload_meta_video\` (salinan <10MB), gambar `D:\AI WORKSPACE\MetaAds\Ad Creatives\`. 4:5 untuk grup Feeds dan Right column, 9:16 untuk grup Stories/Reels. Video tidak tayang di Desktop right column; gambar bisa.
+- Media tidak ikut pindah antar akun iklan; upload ulang di akun baru.
+
+## Status build (3 Des 2026)
+- Akun 1467416168265592: campaign 120256207426300161, AS01 120256207426290161, AS02 120256207433250161 (Purchase, Rp250rb/hari), semua draft.
+- 12 iklan draft lengkap (nama, Page Bagusin Kreasi AI Studio, LP, UTM, media 4:5 + 9:16, teks, CTA Belanja sekarang, enhancement off): AS01 = A01_WowEffect / A02_ProductDemo / A03_BeginnerFriendly `_VID`/`_IMG`; AS02 = B01_BusinessOpportunity / B02_FacelessMedia / B03_ValueStack `_VID`/`_IMG`.
+- AS01 masih berisi iklan kosong "Iklan Penjualan Baru" (120256207426310161); hapus draf sebelum publish (konfirmasi pengguna).
+- Page Bagusin Kreasi AI Studio (profil 61597241037003): foto profil, sampul, dan website sudah dipasang; email & WhatsApp belum.
+- Semua iklan error "Pilih Akun Instagram" (#1772103) sampai @bagusin.ai dihubungkan.
+- Akun lama 1138024242475366: 12 iklan hampir lengkap sebelum checkpoint; abaikan.
+
+## Trik Ads Manager (teruji)
+- Upload file: dialog file native tidak bisa dipakai. Jalankan hook ini via javascript_tool, klik Upload, lalu `find "file-input"` dan `file_upload` (maks 10MB per panggilan):
+  `if(!window.__fileHook){const o=HTMLInputElement.prototype.click;HTMLInputElement.prototype.click=function(){if(this.type==='file'){if(!this.isConnected){this.style.display='none';document.body.appendChild(this);}return;}return o.apply(this,arguments);};window.__fileHook=true;}`
+- Ganti media per placement: hover grup → ikon pensil → (Lanjutkan jika muncul "kustomisasi akan dihapus") → Change → tab Images/Videos → cari nama file → pilih → Save.
+- Iklan hasil duplikat menyimpan override teks di grup Stories (primary text & headline iklan asal). Hapus lewat ikon tempat sampah di dialog grup, lalu cek teksnya sudah ikut iklan.
+- Duplikat ke ad set lain: menu Duplicate → Existing campaign → hapus ad set asal → pilih ad set tujuan → Number of copies. Setelah itu tampilan konsolidasi bisa isi nama, Website URL, primary text, headline, description, URL parameters untuk beberapa iklan sekaligus.
+- "Duplikat cepat" (Quick duplicate) menyalin di ad set yang sama.
+- Alur iklan UI Indonesia (teruji): nama → Identitas Page → URL → Materi iklan: tempat sampah "Hapus media" → Tambahkan media → Tambahkan gambar/video → wizard: Penyiapan (Berikutnya) → Media (ketik nama file, klik saran "Nama yang berisi …" untuk filter, pilih 4:5) → Durasi video "Lewati dan lanjutkan" → Pangkas: kartu Vertikal → Ganti → pilih file 9:16 → Simpan (video: kartu Vertikal paling kiri; gambar: kartu Vertikal di tengah) → Teks → Pembuatan gambar AI (biarkan 0 dipilih) → Penyempurnaan → Selesai.
+- Di langkah Teks, isi Deskripsi dulu, lalu Judul, lalu Teks utama (posisi bergeser setelah teks utama panjang). Verifikasi: `const d=[...document.querySelectorAll('[role=dialog]')].pop();[...d.querySelectorAll('[contenteditable=true],textarea,input[type=text]')].map(e=>(e.value??e.innerText).slice(0,60)).join(' | ')`. `\n` di aksi type menghasilkan baris baru.
+- Matikan enhancement sekaligus di langkah Penyempurnaan dengan helper `window.__enhOff` (definisikan ulang setelah reload): loop switch yang teksnya diawali Penyempurnaan teks, Tingkatkan CTA, Tambahkan detail ke tata letak, Peningkatan video, Peningkatan visual, Media flex, Tambahkan overlay, Tambahkan animasi, Tambahkan musik, Sesuaikan kecerahan, Tingkatkan gambar, Perluas gambar; klik bila aktif, lalu klik tombol "Nonaktifkan" bila muncul dialog konfirmasi.
+- Upload: gambar bisa banyak file sekaligus lewat input yang accept image (total <10MB per panggilan). Video satu file per klik Unggah, tunggu tidak ada "Mengunggah video"/"Memproses" sebelum file berikutnya.
+- Setelah duplikat ke ad set lain, tampilan konsolidasi "Pengeditan Anda akan diterapkan ke N iklan" bisa ganti URL Situs Web semua salinan sekaligus; lalu buka tiap salinan dari pohon kiri untuk ganti nama/media/teks.
+- Enhancement: Meta menyalakan sendiri "Add overlays", "Add animation", "Adjust brightness and contrast" di iklan gambar. Matikan semua kecuali "Relevant comments" (Edit di Essential enhancements / Advanced preview). Cek ulang tiap iklan.
+- Page: jika identitas iklan hanya menampilkan "Buat Halaman", portfolio/akun belum punya Page. Buat via Business Settings → Akun → Halaman → Tambahkan → Buat Halaman Facebook baru (bio maks 100 karakter; pengguna yang mencentang Ketentuan).
+- Pixel baru: pengguna yang mengklik Create pixel (menerima Ketentuan).
+
+## Peta menu Scalev
+| Menu | URL | Relevansi iklan |
+|---|---|---|
+| Home, Insights, Web Analytics | /dashboard, /insights, /web-analytics | Pembanding revenue, UTM, trafik |
+| E-Payment | /epayment | Pembayaran |
+| Products, Bundles, Inventory | menu Products | Katalog |
+| Landing Pages | /pages | Studio > Settings > Tracking: pixel dan trigger |
+| Checkout Flows | /checkout-flows | Studio > Settings > Tracking; halaman: Checkout, Instruksi Pembayaran, Thank You |
+| Orders, Abandoned, Suspicious, Deleted, Ongkir | menu Orders (/order) | Verifikasi order |
+| Subscriptions, Customers | /subscription, /customer | Retensi |
+| Ads & WhatsApp | /advertising (Report, Ads Manager, Configurations/Ad Funnel, Broadcast) | Laporan iklan setelah Facebook terhubung |
+| Stores | /store | Storefront Settings > Tracking; Trigger Event Purchase; Meta Custom Audience |
+| Settings > Tracking | /setting/tracking/meta | Nama, Pixel ID, token Conversion/Dataset Quality API, Kode Testing |
+| Settings > Integrations > Facebook | /setting/integration/facebook | OAuth untuk Ads Manager dan Custom Audience |
+| Settings > Privasi pelanggan | /setting/customer-privacy | Persetujuan pelacakan; Indonesia OFF |
+| Settings lain | Bisnis, Verifikasi (Verified), Anggota, Peran, Gudang, Payment Methods, Bank Transfer, Discount Code, Courier, Domain, Agent Skills, Billing, Add-ons, Bahasa, Suppressed IPs, OAuth Apps, Developers (Webhook), Profil | Pendukung |
+
+## Kondisi audit Scalev 3 Des 2026
+- Token CAPI dan Kode Testing kosong.
+- Facebook integration: Not Connected. Ad Funnel: belum ada.
+- Landing Kreasi AI A dan B: pixel Bagusin, PageView + ViewContent.
+- LP A menampilkan "Harga sebelumnya Rp149.000 / Hemat Rp50.000" (harga coret) — bertentangan dengan checklist kreatif; tinjau sebelum iklan jalan.
+- Checkout A dan B: 5 event; Page opened (2), Checkout started (InitiateCheckout), Form submitted successfully (InitiateCheckout + Purchase).
+- Storefront: belum ada Meta Pixel.
+- Trigger Event Purchase (Gross Revenue): Bank Transfer & E-Payment = bukti upload pembeli/admin, upload admin, Confirmed; COD = Confirmed.
+
+## Alur setup tracking
+1. Cocokkan portfolio, akun iklan, dan set data di Events Manager. Cek status pembatasan di Account Quality.
+2. Settings > Tracking > Meta: edit entri Bagusin, ganti Pixel ID ke set data target (1217169717637522).
+3. Pengguna: Events Manager > set data > Pengaturan > Conversions API, aktifkan opsi Dataset Quality API, buat token, tempel di Scalev, Save. Isi Kode Testing dari tab Uji peristiwa.
+4. Checkout A dan B: hapus Purchase dan InitiateCheckout ganda dari Form submitted successfully, lalu terbitkan.
+5. Stores > Trigger Event Purchase: hilangkan dua centang bukti transfer; pertahankan Confirmed.
+6. Pasang pixel di Storefront.
+7. Cek landing, checkout, dan storefront memakai Pixel ID baru; terbitkan ulang bila perlu.
+
+## Uji terima
+- PageView, ViewContent, InitiateCheckout muncul di Uji peristiwa.
+- Order belum dibayar: tidak ada Purchase.
+- Order dibayar/Confirmed: satu Purchase dari server, nilai dan mata uang IDR sesuai order.
+- Tidak ada Purchase ganda (cek deduplikasi di Events Manager).
+- Setelah lulus, kosongkan Kode Testing.
+- Mingguan: bandingkan jumlah Purchase Meta dengan order Confirmed di Scalev.
+
+## Blocker sebelum publish
+- Page + Instagram terhubung ke portfolio dan akun iklan.
+- Set data Kreasi Layar AI menerima event (tracking Scalev selesai).
+- Hak pakai audio ElevenLabs (VO & musik) untuk iklan berbayar.
+- P0 readiness gate brief + persetujuan Growth Lead.
+
+## Pembaruan skill
+Setiap selesai mengubah pengaturan, perbarui bagian Status build / Kondisi audit dan tambah baris changelog.
+
+## Changelog
+- 3 Des 2026 v1: audit awal, belum ada pengaturan yang disimpan atau diterbitkan.
+- 3 Des 2026 v3: 12 iklan draft selesai di akun 1467416168265592; foto/sampul/website Page dipasang; tambah alur wizard iklan, urutan isi teks, helper enhancement, trik upload & duplikat.
+- 3 Des 2026 v2: pindah ke akun iklan 1467416168265592 (akun FB lama kena checkpoint); campaign + 2 ad set draft dibuat; Page Bagusin Kreasi AI Studio dibuat di portfolio; tambah struktur campaign, trik Ads Manager, akses browser, blocker.

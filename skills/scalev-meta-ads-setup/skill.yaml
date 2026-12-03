@@ -1,0 +1,35 @@
+name: scalev-meta-ads-setup
+version: "3.0.0"
+description: Setup dan audit Scalev untuk Meta Ads (Pixel, Conversions API, event Purchase riil) serta membangun campaign Meta Ads Bagusin di Ads Manager sebagai draft — Page, ad set, 12 iklan, media 4:5 + 9:16, UTM, enhancement off.
+author: BAGUSIN
+created: "2026-12-03"
+verified: "2026-12-03"
+related_skills:
+  - meta-ads-direct-purchase
+  - scalev-management
+platforms:
+  - Muse
+  - ChatGPT
+  - Claude
+inputs:
+  - ad_account
+  - business_portfolio
+  - dataset
+  - facebook_page
+  - landing_pages
+  - creative_files
+  - build_sheet
+outputs:
+  - audit tracking Scalev
+  - campaign draft Sales Website Purchase
+  - 2 ad set draft
+  - 12 iklan draft
+  - daftar blocker sebelum publish
+tags:
+  - meta-ads
+  - ads-manager
+  - scalev
+  - pixel
+  - conversions-api
+  - purchase
+  - kreasilayar-ai
