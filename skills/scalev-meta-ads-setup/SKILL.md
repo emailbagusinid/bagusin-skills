@@ -68,6 +68,8 @@
 - Tanggal selesai ad set: Anggaran & jadwal → klik "Tanggal berakhir" → centang "Atur tanggal akhir" → Kustom → pilih tanggal di kalender. Pilihan durasi (4/7/10/14 hari) dihitung dari hari ini, bukan dari tanggal mulai.
 - Terbitkan: halaman Kampanye → "Tinjau dan Terbitkan (N)" → dialog Tinjau Item Konsep (tab Set iklan & Iklan, kolom Kesalahan harus "—") → Terbitkan. Dialog bisa melebar setelah pindah tab; klik tombol via `find` (jangan koordinat lama) karena klik meleset bisa menghapus centang satu baris. Setelah itu muncul tawaran Meta AI "duplikasi untuk memenuhi kebutuhan audiens" → klik Lewati.
 - Item yang sudah pernah terbit tidak muncul lagi di dialog draf; cek status semua iklan di tab Iklan setelah terbit.
+- Aturan otomatis: centang campaign → Lainnya → Buat aturan baru → Aturan kustom → Berikutnya → Nama, Tindakan "Nonaktifkan kampanye", Syarat (pilih metrik, operator, nilai, Tambahkan; "+" untuk syarat kedua; cari metrik "Pembelian" → "Pembelian (Meta Pixel)") → Buat. Operator hanya "lebih besar dari/kurang dari", jadi >= Rp500rb ditulis > 499.999. Lihat daftar lewat Lainnya → Kelola aturan (business.facebook.com/ads/manager/rules/management/?act=...); URL adsmanager .../manage/rules mengalihkan ke akun pribadi.
+- Chrome: ada 3 browser terhubung; yang benar ber-UI Indonesia dan login Echy Caeumz. Browser lain mengalihkan ke act 1180360475802604 atau "No ad accounts to show"/halaman login.
 
 ## Monitoring anggaran & hasil (sejak 3 Des 2026)
 - Spreadsheet "Monitoring Iklan KreasiLayar AI" (Google Sheets ID 1x2MUZ22vGIxA2VHHNzWAmUtqJuchMM3WC39rMpqu2w8): tab Dashboard, Harian, Per Iklan, Cek Harian, Asumsi.
@@ -82,7 +84,8 @@
   - Angka aturan di tab Asumsi B36 (batas tanpa penjualan), B37 (minimal order), B38 (minimal pendapatan), B11 (batas anggaran). Keputusan dihitung di Dashboard!D26 (juga judul A3): Fase uji / STOP: matikan iklan / Waspada: syarat lanjut belum terpenuhi / Lanjutkan iklan. Cek Harian baris 16 berisi butir aturan ini.
   - Catatan: 6 order LP A tanpa order bump = Rp594.000, belum memenuhi Rp600.000.
 - Pemantauan otomatis: scheduled task `pantau-iklan-kreasilayar` tiap 2 jam (cron `0 */2 * * *`, hanya saat aplikasi Claude terbuka). Membaca Ads Manager + Scalev, mengisi spreadsheet, menerapkan aturan di atas. Satu-satunya perubahan yang boleh: MENJEDA campaign (toggle Nonaktif) saat STOP/anggaran habis, lalu catat di Harian kolom W. Tidak pernah mengaktifkan kembali, menerbitkan, menghapus, atau mengubah anggaran/target/materi; tidak menjeda berdasarkan angka tebakan.
-- Jeda cek 2 jam berarti biaya bisa lewat batas sekitar 2 jam belanja (±Rp40rb pada Rp500rb/hari). Untuk stop yang presisi, buat aturan otomatis di Ads Manager (perlu izin eksplisit pengguna).
+- Aturan otomatis Meta `STOP_KL_500K_TANPA_PEMBELIAN` (ID 1916012522893499, dibuat 3 Des 2026 atas izin pengguna): Nonaktifkan kampanye bila Pengeluaran Sepanjang Masa Promosi > Rp499.999 DAN Pembelian (Meta Pixel) < 1; rentang 37 bulan (Maksimal), jadwal Terus-menerus (dicek ±30 menit), notifikasi Facebook ke Echy Caeumz. Dicatat di Asumsi baris 39. Aturan ini memakai Purchase pixel, bukan order Scalev: selama Purchase belum masuk ke set data, campaign bisa dijeda walau ada penjualan Scalev; jangan aktifkan ulang otomatis, laporkan ke pemilik. Bila Asumsi B36 diubah, ubah aturan ini juga.
+- Cek terjadwal 2 jam tetap jalan sebagai cadangan dan pembanding order Scalev.
 
 ## Peta menu Scalev
 | Menu | URL | Relevansi iklan |
@@ -137,6 +140,7 @@
 Otomatis: setiap aktivitas yang berhasil (pengaturan diubah, iklan dibuat/diterbitkan, trik baru teruji) langsung diperbarui di skill ini (Status build / Kondisi audit / Trik + baris changelog), lalu disinkronkan ke repo emailbagusinid/bagusin-skills (SKILL.md, claude-skill.md, chatgpt-instructions.md, skill.yaml version) dan di-push. Tidak perlu menunggu diminta.
 
 ## Changelog
+- 3 Des 2026 v3.5: aturan otomatis Meta STOP_KL_500K_TANPA_PEMBELIAN (1916012522893499) dibuat dan aktif; trik membuat/melihat aturan otomatis dan memilih Chrome yang benar.
 - 3 Des 2026 v3.4: aturan stop/lanjut pemilik (stop Rp500rb tanpa penjualan, lanjut 6 order & Rp600rb) di Asumsi B36:B38, Dashboard D26/A3, Cek Harian; pemantauan jadi tiap 2 jam dan boleh menjeda campaign saat STOP.
 - 3 Des 2026 v3.3: spreadsheet monitoring (Dashboard/Harian/Per Iklan/Cek Harian/Asumsi) dan pemantauan terjadwal 4x sehari; parameter keberhasilan dan batas anggaran Rp5 juta dicatat.
 - 3 Des 2026 v3.2: URL 12 iklan pindah ke bagusin.web.id; tanggal selesai 8 Des 2026 di AS01/AS02; campaign + 12 iklan diterbitkan; tambah trik tanggal selesai dan alur Terbitkan; status event set data dicatat.

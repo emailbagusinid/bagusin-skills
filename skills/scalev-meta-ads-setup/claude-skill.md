@@ -46,6 +46,9 @@ Aturan stop/lanjut pemilik, wajib dicek setiap cek dashboard iklan: biaya
 lanjut; di antaranya → peringatan, pemilik memutuskan. Angka di Asumsi
 B36:B38, keputusan di Dashboard D26. Pemantauan terjadwal tiap 2 jam mengisi
 spreadsheet dan hanya boleh MENJEDA campaign saat STOP atau anggaran habis.
+Aturan otomatis Meta STOP_KL_500K_TANPA_PEMBELIAN (1916012522893499) menjeda
+campaign bila pengeluaran > Rp499.999 dan Pembelian (Meta Pixel) < 1, dicek
+±30 menit; memakai Purchase pixel, jadi cocokkan dengan order Scalev.
 
 ## Pembaruan otomatis
 Setiap aktivitas berhasil: perbarui SKILL.md (status, trik, changelog),

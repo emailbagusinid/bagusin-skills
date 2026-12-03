@@ -42,6 +42,8 @@ dimatikan bila Rp80.000 tanpa pembelian; waspada di 80% anggaran.
 Aturan stop/lanjut pemilik (cek setiap kali melihat dashboard iklan): bila
 biaya iklan sudah Rp500.000 tanpa penjualan, campaign wajib dijeda; bila
 sudah 6 order dengan total minimal Rp600.000, iklan dilanjutkan; di antaranya,
-beri peringatan dan biarkan pemilik memutuskan.
+beri peringatan dan biarkan pemilik memutuskan. Aturan otomatis Meta
+STOP_KL_500K_TANPA_PEMBELIAN menjeda campaign bila pengeluaran > Rp499.999 dan
+Pembelian (Meta Pixel) < 1.
 
 Setiap aktivitas yang berhasil langsung dicatat sebagai pembaruan skill.
