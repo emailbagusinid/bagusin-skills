@@ -168,6 +168,7 @@ description: Setup dan audit Scalev untuk Meta Ads (Pixel, Conversions API, even
 - Events Manager tidak memecah event per URL kecuali Sampel aktivitas 24 jam; total PageView/ViewContent di set data memuat trafik non-iklan (organik, pemilik) dan ViewContent bisa terpicu >1x per kunjungan → pakai angka teratribusi di Ads Manager untuk funnel iklan.
 - Funnel 3–4 Des 2026: LP A outbound 104 (unik 97) → LPV 94 (90%) → checkout 1 (1,1%) → beli 1; LP B outbound 85 (unik 77) → LPV 69 (81%) → checkout 0. Kebocoran terbesar: LPV → klik beli di halaman penawaran, bukan di halaman checkout.
 - Audit LP 4 Des 2026 (`AUDIT_LP_KreasiLayar_2026-12-04.md`): kedua LP cepat (<1 dtk konten utama) dan link checkout berfungsi; masalahnya hanya 1 tombol ke checkout di ±80–85% halaman (LP B lewat pop-up, 3 langkah), tidak ada demo aplikasi asli (LP A menampilkan "Demo alur kerja menyusul."), harga coret masih tampil (A Rp149rb, B Rp249rb), disclaimer LP B berulang ±5x. Cara audit cepat: curl HTML + parser lokal untuk outline, lalu JS di Chrome untuk performance timing, posisi tombol, dan href checkout (link checkout disuntik JS, tidak ada di HTML mentah).
+- Mematikan iklan lewat toggle di tab Iklan: perubahan langsung live (tanpa Tinjau dan Terbitkan), dan baris langsung pindah urutan setelah toggle pertama (diurutkan per Penayangan) → jangan klik beberapa toggle berdasarkan koordinat sekaligus; toggle satu per satu lalu muat ulang dan verifikasi status per nama iklan (JS: role=switch + nama baris). 5 Des 2026: dimatikan atas permintaan pemilik karena spend Rp0: A02_ProductDemo_VID, B01_BusinessOpportunity_VID, B02_FacelessMedia_VID.
 - Aturan keputusan tes: jangan edit selama fase pembelajaran; evaluasi ad set setelah spend ≥ 3× harga (≈Rp300rb) — 0 Purchase + checkout rendah → pangkas/perbaiki LP.
 
 ## Alur setup tracking
@@ -197,6 +198,7 @@ description: Setup dan audit Scalev untuk Meta Ads (Pixel, Conversions API, even
 Otomatis: setiap aktivitas yang berhasil (pengaturan diubah, iklan dibuat/diterbitkan, trik baru teruji) langsung diperbarui di skill ini (Status build / Kondisi audit / Trik + baris changelog), lalu disinkronkan ke repo emailbagusinid/bagusin-skills (SKILL.md, claude-skill.md, chatgpt-instructions.md, skill.yaml version) dan di-push. Tidak perlu menunggu diminta.
 
 ## Changelog
+- 5 Des 2026 v3.7.5: mematikan iklan Rp0 + jebakan urutan baris saat toggle.
 - 4 Des 2026 v3.7.4: hasil dan cara audit landing page.
 - 4 Des 2026 v3.7.3: funnel per LP (outbound→LPV→checkout) dan kolom Ads Manager yang dipakai.
 - 4 Des 2026 v3.7.2: cara baca hasil iklan via Ads Manager + snapshot hari 1–2 + aturan keputusan tes.
