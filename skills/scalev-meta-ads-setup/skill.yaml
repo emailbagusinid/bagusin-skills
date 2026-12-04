@@ -1,5 +1,5 @@
 name: scalev-meta-ads-setup
-version: "3.7.11"
+version: "3.7.12"
 description: Setup dan audit Scalev untuk Meta Ads (Pixel, Conversions API, event Purchase riil) serta membangun campaign Meta Ads Bagusin di Ads Manager sebagai draft — Page, ad set, 12 iklan, media 4:5 + 9:16, UTM, enhancement off.
 author: BAGUSIN
 created: "2026-12-03"

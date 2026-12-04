@@ -73,3 +73,5 @@ Update 4 Des 2026 (v3.7.9): Kode Testing di Scalev dikosongkan; LP D diaudit unt
 Update 4 Des 2026 (v3.7.10): A/B LP C vs LP D sebagai 2 kampanye CBO Rp100rb (draf); setelah duplikat kampanye, cek ulang 'Iklan multi-pengiklan' per iklan.
 
 Update 4 Des 2026 (v3.7.11): CTA semua iklan 'Pelajari selengkapnya'; judul huruf besar bervariasi per iklan dan ad set, relevan dengan copy; kampanye R2 LPC & LPD diterbitkan.
+
+Update 4 Des 2026 (v3.7.12): uji A/B Meta LP C vs LP D aktif s.d. 12 Des, metrik biaya per pembelian.

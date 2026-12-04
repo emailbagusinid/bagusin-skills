@@ -195,6 +195,8 @@ description: Setup dan audit Scalev untuk Meta Ads (Pixel, Conversions API, even
 - Judul per iklan: video = input placeholder "Tulis judul yang singkat"; gambar = textarea ke-2. Cara paling stabil: JS `el.scrollIntoView({block:'center'}); el.focus(); el.select(); document.execCommand('insertText', false, judul)` lalu `blur()` (tersimpan setelah reload). Klik koordinat sering meleset karena layout bergeser. Pakai map judul per (ad set, kreatif) di JS dan baca nama iklan dari breadcrumb agar tidak salah iklan; urutan ID iklan TIDAK selalu sama dengan urutan pohon.
 - Checkbox multi-pengiklan tervirtualisasi (rect 0) saat jauh dari layar: scroll ±10 tick setelah load, lalu `find` "Iklan multi-pengiklan checkbox" dan klik ref-nya. Edit massal CTA di LPC menunjukkan 6 iklan masih multi-pengiklan → semua dimatikan per iklan.
 - Terbitkan: nyalakan toggle kampanye dulu (draf duplikat off), lalu "Tinjau dan Terbitkan (30)" (2 kampanye + 4 ad set + 24 iklan). "Perbaiki Kesalahan" pada iklan video = peringatan penempatan Kolom Kanan (video), tidak memblokir. Setelah terbit Meta menawarkan "variasi iklan tambahan" Meta AI → klik Lewati (agar A/B adil). Status awal "Set Iklan Tidak Aktif/Memproses" = normal selama review.
+- Uji A/B Meta dibuat 4 Des 2026 setelah terbit: centang 2 kampanye di tab Kampanye → tombol "Uji A/B" → Kampanye yang Ada (A = LPD, B = LPC) → Berikutnya → nama `AB_LP_C_vs_LP_D_R2_Des2026`, Metrik Utama ganti dari default "Biaya per 1.000 Akun Meta yang dijangkau" ke "Biaya per hasil – Pembelian di situs web"; jadwal default Meta 4–12 Des + "Akhiri pengujian lebih awal" ON → Terbitkan pengujian. Hasil di Ads Manager > Eksperimen; kampanye bertanda ikon labu.
+- Jika Claude in Chrome terputus setelah tab terakhir grup ditutup: minta pemilik buka Chrome profil akun iklan + klik ikon Claude untuk sambung ulang, lalu `list_connected_browsers`.
 - Tekan Escape di panel edit memunculkan dialog "Terbitkan item konsep?" → pilih Tutup, jangan Terbitkan.
 - Aturan keputusan tes: jangan edit selama fase pembelajaran; evaluasi ad set setelah spend ≥ 3× harga (≈Rp300rb) — 0 Purchase + checkout rendah → pangkas/perbaiki LP.
 
@@ -225,6 +227,7 @@ description: Setup dan audit Scalev untuk Meta Ads (Pixel, Conversions API, even
 Otomatis: setiap aktivitas yang berhasil (pengaturan diubah, iklan dibuat/diterbitkan, trik baru teruji) langsung diperbarui di skill ini (Status build / Kondisi audit / Trik + baris changelog), lalu disinkronkan ke repo emailbagusinid/bagusin-skills (SKILL.md, claude-skill.md, chatgpt-instructions.md, skill.yaml version) dan di-push. Tidak perlu menunggu diminta.
 
 ## Changelog
+- 4 Des 2026 v3.7.12: uji A/B Meta LP C vs LP D dibuat (biaya per pembelian, 4–12 Des).
 - 4 Des 2026 v3.7.11: CTA Pelajari selengkapnya + 12 judul huruf besar per ad set (identik LPC/LPD); cara isi judul via insertText; multi-pengiklan dimatikan; 2 kampanye R2 diterbitkan.
 - 4 Des 2026 v3.7.10: A/B LP C vs LP D disiapkan sebagai 2 kampanye draf Rp100rb; jebakan multi-pengiklan setelah duplikat; UTM tidak terbawa ke checkout; sheet disesuaikan.
 - 4 Des 2026 v3.7.9: Kode Testing Scalev dikosongkan; audit LP D; rekomendasi A/B test LP C vs LP D.
