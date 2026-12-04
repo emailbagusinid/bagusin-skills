@@ -82,3 +82,5 @@ Ads Manager via Chrome (MCP tanpa insights). Cocokkan Purchase dengan Scalev Ord
 Update 4 Des 2026 (v3.7.6): kampanye lama dimatikan; kampanye R2 CBO Rp200rb/hari, 2 ad set ke LP A, 4 video baru + 2 gambar CTR tertinggi, disiapkan sebagai draf. Aturan: Keputusan "Matikan" di sheet Monitoring = matikan iklan di Ads Manager.
 
 Update 4 Des 2026 (v3.7.7): sheet Monitoring memakai kampanye R2 (CBO Rp200rb/hari, 12 iklan); belanja kampanye lama tetap dihitung dalam modal Rp5 juta, target tidak berubah.
+
+Update 4 Des 2026 (v3.7.8): kampanye R2 kini ke LP C bagusin.web.id/kreasi-ai-c (checkout A, Basic Rp99.000); nama kampanye/ad set berakhiran LPC; pixel LP C dan checkout A sudah dicek.
