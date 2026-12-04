@@ -86,3 +86,5 @@ Update 4 Des 2026 (v3.7.7): sheet Monitoring memakai kampanye R2 (CBO Rp200rb/ha
 Update 4 Des 2026 (v3.7.8): kampanye R2 kini ke LP C bagusin.web.id/kreasi-ai-c (checkout A, Basic Rp99.000); nama kampanye/ad set berakhiran LPC; pixel LP C dan checkout A sudah dicek.
 
 Update 4 Des 2026 (v3.7.9): Kode Testing di Scalev dikosongkan; LP D diaudit untuk A/B test LP C vs LP D.
+
+Update 4 Des 2026 (v3.7.10): A/B LP C vs LP D sebagai 2 kampanye CBO Rp100rb (draf); setelah duplikat kampanye, cek ulang 'Iklan multi-pengiklan' per iklan.

@@ -185,6 +185,11 @@ description: Setup dan audit Scalev untuk Meta Ads (Pixel, Conversions API, even
 - Risiko kepatuhan LP C: harga coret Rp346.000, "Diskon 71%", "Awas, kuota hampir habis!", "Promo Terbatas 100 Calon Creator" (bertentangan dengan aturan materi tanpa harga coret/kelangkaan).
 - 4 Des 2026: Kode Testing di Scalev Settings > Tracking > Meta dikosongkan atas persetujuan pemilik (token CAPI tetap). Setelah Save, buka ulang entri hanya untuk cek; keluar dari halaman memicu dialog "Leave site?" walau tidak ada perubahan.
 - LP D `kreasi-ai-d` (dicek 4 Des 2026): pixel 1217169717637522 PageView + ViewContent, semua tombol ke checkout-a (Basic Rp99.000), tetapi masih menampilkan "VID-01 / PLACEHOLDER" dan "Diskon 35%" + kalimat kuota. Rencana pemilik: A/B test LP C vs LP D. Rekomendasi: fitur Uji A/B Meta dengan 2 kampanye identik (beda URL saja), anggaran dibagi rata; kedua LP memakai checkout yang sama sehingga Scalev Orders tidak bisa membedakan LP tanpa checkout terpisah atau UTM yang terbawa ke checkout.
+- A/B LP C vs LP D (disiapkan 4 Des 2026, draf): `BGS_KL_PURCHASE_CBO_R2_LPC` (120256239575400161) dan `BGS_KL_PURCHASE_CBO_R2_LPD` (120256240192480161), masing-masing CBO Rp100.000/hari, ad set `AS01_BROAD_CREATOR_LPD` / `AS02_INTEREST_DRAMA_CREATOR_LPD`, 12 iklan identik ke `kreasi-ai-d`. Duplikat kampanye: hilangkan centang rekomendasi "Tambahkan musik ke Reels"; biarkan "Aktifkan salinan" tidak dicentang (kampanye off, ad set/iklan tetap on).
+- JEBAKAN: duplikat kampanye menyalakan lagi "Iklan multi-pengiklan" di sebagian iklan (6 dari 12). Edit massal menampilkan kotak "−" (campuran). Cek per iklan (JS cari checkbox berlabel multi-pengiklan → scrollIntoView center → klik nyata di koordinat), lalu muat ulang dan verifikasi.
+- Uji A/B Meta (Lainnya > Uji A/B) nonaktif untuk kampanye draf; buat setelah kedua kampanye diterbitkan (pilih 2 kampanye yang ada, metrik Biaya per Pembelian).
+- UTM dari URL LP TIDAK terbawa ke checkout-a (link checkout statis, tidak ada di storage/cookie) → Scalev Orders tidak bisa memisahkan order LP C vs LP D; pakai atribusi Meta per kampanye, atau buat checkout terpisah/skrip penerus query di LP.
+- Sheet Monitoring untuk A/B: Asumsi B5 (Harga LP B / LP D) = 99.000 karena LP D memakai checkout A; B13 = Rp100rb per kampanye, B14 = 2; Harian kolom B/J = LP A lalu LP C, C/K = LP B lalu LP D; Per Iklan baris 38–49 = 12 iklan LPD.
 - Tekan Escape di panel edit memunculkan dialog "Terbitkan item konsep?" → pilih Tutup, jangan Terbitkan.
 - Aturan keputusan tes: jangan edit selama fase pembelajaran; evaluasi ad set setelah spend ≥ 3× harga (≈Rp300rb) — 0 Purchase + checkout rendah → pangkas/perbaiki LP.
 
@@ -215,6 +220,7 @@ description: Setup dan audit Scalev untuk Meta Ads (Pixel, Conversions API, even
 Otomatis: setiap aktivitas yang berhasil (pengaturan diubah, iklan dibuat/diterbitkan, trik baru teruji) langsung diperbarui di skill ini (Status build / Kondisi audit / Trik + baris changelog), lalu disinkronkan ke repo emailbagusinid/bagusin-skills (SKILL.md, claude-skill.md, chatgpt-instructions.md, skill.yaml version) dan di-push. Tidak perlu menunggu diminta.
 
 ## Changelog
+- 4 Des 2026 v3.7.10: A/B LP C vs LP D disiapkan sebagai 2 kampanye draf Rp100rb; jebakan multi-pengiklan setelah duplikat; UTM tidak terbawa ke checkout; sheet disesuaikan.
 - 4 Des 2026 v3.7.9: Kode Testing Scalev dikosongkan; audit LP D; rekomendasi A/B test LP C vs LP D.
 - 4 Des 2026 v3.7.8: tujuan kampanye R2 diganti ke LP C (kreasi-ai-c), nama LPA→LPC, audit pixel LP C + checkout A + Scalev.
 - 4 Des 2026 v3.7.7: sheet Monitoring diperbarui untuk kampanye R2 (data kampanye lama tetap dihitung dalam modal Rp5 juta).
