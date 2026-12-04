@@ -169,6 +169,16 @@ description: Setup dan audit Scalev untuk Meta Ads (Pixel, Conversions API, even
 - Funnel 3–4 Des 2026: LP A outbound 104 (unik 97) → LPV 94 (90%) → checkout 1 (1,1%) → beli 1; LP B outbound 85 (unik 77) → LPV 69 (81%) → checkout 0. Kebocoran terbesar: LPV → klik beli di halaman penawaran, bukan di halaman checkout.
 - Audit LP 4 Des 2026 (`AUDIT_LP_KreasiLayar_2026-12-04.md`): kedua LP cepat (<1 dtk konten utama) dan link checkout berfungsi; masalahnya hanya 1 tombol ke checkout di ±80–85% halaman (LP B lewat pop-up, 3 langkah), tidak ada demo aplikasi asli (LP A menampilkan "Demo alur kerja menyusul."), harga coret masih tampil (A Rp149rb, B Rp249rb), disclaimer LP B berulang ±5x. Cara audit cepat: curl HTML + parser lokal untuk outline, lalu JS di Chrome untuk performance timing, posisi tombol, dan href checkout (link checkout disuntik JS, tidak ada di HTML mentah).
 - Mematikan iklan lewat toggle di tab Iklan: perubahan langsung live (tanpa Tinjau dan Terbitkan), dan baris langsung pindah urutan setelah toggle pertama (diurutkan per Penayangan) → jangan klik beberapa toggle berdasarkan koordinat sekaligus; toggle satu per satu lalu muat ulang dan verifikasi status per nama iklan (JS: role=switch + nama baris). 5 Des 2026: dimatikan atas permintaan pemilik karena spend Rp0: A02_ProductDemo_VID, B01_BusinessOpportunity_VID, B02_FacelessMedia_VID.
+- Aturan tetap pemilik (Des 2026): bila kolom Keputusan di sheet Monitoring 'Per Iklan' bernilai "Matikan", matikan iklan itu di Ads Manager lalu tulis statusnya di kolom K "Status Ads Manager".
+- 4 Des 2026: kampanye lama BGS_KL_PURCHASE_ID_TEST_V01 dimatikan (boncos, biaya ±Rp423rb, 1 Purchase). Kolom K Per Iklan baris 14–25 diisi "Nonaktif: kampanye lama dimatikan".
+
+## Kampanye R2 (CBO, draf 4 Des 2026)
+- Kampanye `BGS_KL_PURCHASE_CBO_R2_LPA` (120256239575400161), dibuat dengan Duplikat kampanye lama (centang "Kampanye penjualan Advantage+" DIMATIKAN agar tetap 2 ad set), lalu Strategi anggaran = Anggaran kampanye Rp200.000/hari, tanpa tanggal akhir. Status: Dalam draf, toggle kampanye off; tayang setelah LP diperbaiki (pemilik menyalakan + Tinjau dan Terbitkan).
+- Ad set: `AS01_BROAD_CREATOR_LPA` (Advantage+ broad, Indonesia) dan `AS02_INTEREST_DRAMA_CREATOR_LPA` (saran audiens: Drama korea, Film drama, Kecerdasan buatan, jabatan Content Creator). Keduanya ke LP A (Basic Rp99.000).
+- 6 iklan per ad set (total 12): R2_V01_SinetronTanpaKamera_VID, R2_V02_GiliranCeritamu_VID, R2_V03_SemuaGenreBisa_VID, R2_V04_KeburuCapek_VID, A01_WowEffect_IMG, A03_BeginnerFriendly_IMG (gambar dipilih dari CTR semua tertinggi: A01 2,42%, A03 1,81%).
+- Video R2: sumber `D:\AI WORKSPACE\MetaAds\Ad Creatives\WhatsApp Video 2026-12-03 *.mp4` (presenter AI 9:16, 720×1280). Dirapikan ke `_upload_meta_video\R2_2026-12\`: potong akhiran "Komen MAU" (19.33, -t 10.65) dan "Klik di bio" (20.10, -t 15.35), tambah label drawtext "Ilustrasi · video final pakai AI video + editing eksternal" (y=240, arialbd; ffmpeg Windows butuh fontfile). Caption di `CAPTION_KAMPANYE_R2_2026-12-04.md`, semua memuat catatan biaya AI pihak ketiga.
+- Cara cepat: ubah iklan VID hasil duplikat (nama → hapus media → Tambahkan video → Unggah file baru → teks → lewati gambar AI → enhancement off), lalu "Duplikat cepat" untuk iklan ke-4; hapus iklan draf yang tak dipakai lewat checkbox tabel + Hapus; salin 6 iklan ke ad set lain lewat Duplikat → Kampanye yang sudah ada → hapus AS01 → pilih AS02; hapus akhiran " - Salin". Iklan/ad set hasil duplikat dari item Nonaktif ikut off: nyalakan togglenya (masih draf).
+- Tekan Escape di panel edit memunculkan dialog "Terbitkan item konsep?" → pilih Tutup, jangan Terbitkan.
 - Aturan keputusan tes: jangan edit selama fase pembelajaran; evaluasi ad set setelah spend ≥ 3× harga (≈Rp300rb) — 0 Purchase + checkout rendah → pangkas/perbaiki LP.
 
 ## Alur setup tracking
@@ -198,6 +208,7 @@ description: Setup dan audit Scalev untuk Meta Ads (Pixel, Conversions API, even
 Otomatis: setiap aktivitas yang berhasil (pengaturan diubah, iklan dibuat/diterbitkan, trik baru teruji) langsung diperbarui di skill ini (Status build / Kondisi audit / Trik + baris changelog), lalu disinkronkan ke repo emailbagusinid/bagusin-skills (SKILL.md, claude-skill.md, chatgpt-instructions.md, skill.yaml version) dan di-push. Tidak perlu menunggu diminta.
 
 ## Changelog
+- 4 Des 2026 v3.7.6: aturan Matikan dari sheet; kampanye lama dimatikan; kampanye R2 CBO Rp200rb (2 ad set ke LP A, 4 video baru + 2 gambar CTR tertinggi) dibuat sebagai draf.
 - 5 Des 2026 v3.7.5: mematikan iklan Rp0 + jebakan urutan baris saat toggle.
 - 4 Des 2026 v3.7.4: hasil dan cara audit landing page.
 - 4 Des 2026 v3.7.3: funnel per LP (outbound→LPV→checkout) dan kolom Ads Manager yang dipakai.

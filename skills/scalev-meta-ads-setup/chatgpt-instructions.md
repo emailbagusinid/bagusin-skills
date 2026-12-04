@@ -61,3 +61,5 @@ setiap penyimpangan ke pemilik.
 Setiap aktivitas yang berhasil langsung dicatat sebagai pembaruan skill.
 
 Baca hasil iklan di Ads Manager; cocokkan pembelian dengan order Scalev dan pisahkan order uji. Evaluasi ad set setelah belanja minimal Rp300 ribu; jangan ubah iklan selama fase pembelajaran.
+
+Update 4 Des 2026 (v3.7.6): kampanye lama dimatikan; kampanye R2 CBO Rp200rb/hari, 2 ad set ke LP A, 4 video baru + 2 gambar CTR tertinggi, disiapkan sebagai draf. Aturan: Keputusan "Matikan" di sheet Monitoring = matikan iklan di Ads Manager.
