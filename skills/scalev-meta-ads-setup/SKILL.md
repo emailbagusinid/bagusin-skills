@@ -190,6 +190,11 @@ description: Setup dan audit Scalev untuk Meta Ads (Pixel, Conversions API, even
 - Uji A/B Meta (Lainnya > Uji A/B) nonaktif untuk kampanye draf; buat setelah kedua kampanye diterbitkan (pilih 2 kampanye yang ada, metrik Biaya per Pembelian).
 - UTM dari URL LP TIDAK terbawa ke checkout-a (link checkout statis, tidak ada di storage/cookie) → Scalev Orders tidak bisa memisahkan order LP C vs LP D; pakai atribusi Meta per kampanye, atau buat checkout terpisah/skrip penerus query di LP.
 - Sheet Monitoring untuk A/B: Asumsi B5 (Harga LP B / LP D) = 99.000 karena LP D memakai checkout A; B13 = Rp100rb per kampanye, B14 = 2; Harian kolom B/J = LP A lalu LP C, C/K = LP B lalu LP D; Per Iklan baris 38–49 = 12 iklan LPD.
+- CTA & judul (4 Des 2026, permintaan pemilik): CTA semua iklan = "Pelajari selengkapnya" (bukan Belanja sekarang). Judul HURUF BESAR, berbeda per iklan DAN per ad set, relevan dengan teks utama/video (contoh: "BIKIN DRACIN TERNYATA SEMUDAH INI"); pasangan iklan LPC vs LPD memakai judul identik agar uji LP adil. Daftar judul ada di `CAPTION_KAMPANYE_R2_2026-12-04.md`.
+- CTA bisa diedit massal: buka edit standalone dengan `selected_ad_ids=<12 id dipisah %2C>`, scroll panel tengah 20 tick, combobox "Pilih item Belanja sekarang" → opsi "Pelajari selengkapnya".
+- Judul per iklan: video = input placeholder "Tulis judul yang singkat"; gambar = textarea ke-2. Cara paling stabil: JS `el.scrollIntoView({block:'center'}); el.focus(); el.select(); document.execCommand('insertText', false, judul)` lalu `blur()` (tersimpan setelah reload). Klik koordinat sering meleset karena layout bergeser. Pakai map judul per (ad set, kreatif) di JS dan baca nama iklan dari breadcrumb agar tidak salah iklan; urutan ID iklan TIDAK selalu sama dengan urutan pohon.
+- Checkbox multi-pengiklan tervirtualisasi (rect 0) saat jauh dari layar: scroll ±10 tick setelah load, lalu `find` "Iklan multi-pengiklan checkbox" dan klik ref-nya. Edit massal CTA di LPC menunjukkan 6 iklan masih multi-pengiklan → semua dimatikan per iklan.
+- Terbitkan: nyalakan toggle kampanye dulu (draf duplikat off), lalu "Tinjau dan Terbitkan (30)" (2 kampanye + 4 ad set + 24 iklan). "Perbaiki Kesalahan" pada iklan video = peringatan penempatan Kolom Kanan (video), tidak memblokir. Setelah terbit Meta menawarkan "variasi iklan tambahan" Meta AI → klik Lewati (agar A/B adil). Status awal "Set Iklan Tidak Aktif/Memproses" = normal selama review.
 - Tekan Escape di panel edit memunculkan dialog "Terbitkan item konsep?" → pilih Tutup, jangan Terbitkan.
 - Aturan keputusan tes: jangan edit selama fase pembelajaran; evaluasi ad set setelah spend ≥ 3× harga (≈Rp300rb) — 0 Purchase + checkout rendah → pangkas/perbaiki LP.
 
@@ -220,6 +225,7 @@ description: Setup dan audit Scalev untuk Meta Ads (Pixel, Conversions API, even
 Otomatis: setiap aktivitas yang berhasil (pengaturan diubah, iklan dibuat/diterbitkan, trik baru teruji) langsung diperbarui di skill ini (Status build / Kondisi audit / Trik + baris changelog), lalu disinkronkan ke repo emailbagusinid/bagusin-skills (SKILL.md, claude-skill.md, chatgpt-instructions.md, skill.yaml version) dan di-push. Tidak perlu menunggu diminta.
 
 ## Changelog
+- 4 Des 2026 v3.7.11: CTA Pelajari selengkapnya + 12 judul huruf besar per ad set (identik LPC/LPD); cara isi judul via insertText; multi-pengiklan dimatikan; 2 kampanye R2 diterbitkan.
 - 4 Des 2026 v3.7.10: A/B LP C vs LP D disiapkan sebagai 2 kampanye draf Rp100rb; jebakan multi-pengiklan setelah duplikat; UTM tidak terbawa ke checkout; sheet disesuaikan.
 - 4 Des 2026 v3.7.9: Kode Testing Scalev dikosongkan; audit LP D; rekomendasi A/B test LP C vs LP D.
 - 4 Des 2026 v3.7.8: tujuan kampanye R2 diganti ke LP C (kreasi-ai-c), nama LPA→LPC, audit pixel LP C + checkout A + Scalev.
