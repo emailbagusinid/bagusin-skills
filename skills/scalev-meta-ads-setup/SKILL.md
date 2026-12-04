@@ -178,6 +178,8 @@ description: Setup dan audit Scalev untuk Meta Ads (Pixel, Conversions API, even
 - 6 iklan per ad set (total 12): R2_V01_SinetronTanpaKamera_VID, R2_V02_GiliranCeritamu_VID, R2_V03_SemuaGenreBisa_VID, R2_V04_KeburuCapek_VID, A01_WowEffect_IMG, A03_BeginnerFriendly_IMG (gambar dipilih dari CTR semua tertinggi: A01 2,42%, A03 1,81%).
 - Video R2: sumber `D:\AI WORKSPACE\MetaAds\Ad Creatives\WhatsApp Video 2026-12-03 *.mp4` (presenter AI 9:16, 720×1280). Dirapikan ke `_upload_meta_video\R2_2026-12\`: potong akhiran "Komen MAU" (19.33, -t 10.65) dan "Klik di bio" (20.10, -t 15.35), tambah label drawtext "Ilustrasi · video final pakai AI video + editing eksternal" (y=240, arialbd; ffmpeg Windows butuh fontfile). Caption di `CAPTION_KAMPANYE_R2_2026-12-04.md`, semua memuat catatan biaya AI pihak ketiga.
 - Cara cepat: ubah iklan VID hasil duplikat (nama → hapus media → Tambahkan video → Unggah file baru → teks → lewati gambar AI → enhancement off), lalu "Duplikat cepat" untuk iklan ke-4; hapus iklan draf yang tak dipakai lewat checkbox tabel + Hapus; salin 6 iklan ke ad set lain lewat Duplikat → Kampanye yang sudah ada → hapus AS01 → pilih AS02; hapus akhiran " - Salin". Iklan/ad set hasil duplikat dari item Nonaktif ikut off: nyalakan togglenya (masih draf).
+- Sheet Monitoring setelah ganti ke R2 (4 Des 2026): belanja kampanye lama TETAP tercatat (Harian baris 3-4 Des, Per Iklan baris 2-25) karena bagian dari modal Rp5 juta; target (1.000 order, CPA Rp40rb, aturan stop/lanjut) tidak diubah. Asumsi B13 = anggaran harian kampanye CBO Rp200rb, B14 = jumlah kampanye aktif 1; B15/B16 tetap (B15 jadi tanggal awal Harian, jangan diubah). Harian kolom B/C kini "Biaya ke LP A/LP B": seluruh biaya R2 masuk kolom B. Per Iklan baris 26-37 = 12 iklan R2 (isi tanggal + angka saat sudah tayang).
+- Jebakan Sheets: updateCells dengan sel kosong `{}` dan fields `userEnteredValue` MENGHAPUS isi sel itu. Tulis hanya sel yang diubah (satu updateCells per sel/rentang), lalu verifikasi.
 - Tekan Escape di panel edit memunculkan dialog "Terbitkan item konsep?" → pilih Tutup, jangan Terbitkan.
 - Aturan keputusan tes: jangan edit selama fase pembelajaran; evaluasi ad set setelah spend ≥ 3× harga (≈Rp300rb) — 0 Purchase + checkout rendah → pangkas/perbaiki LP.
 
@@ -208,6 +210,7 @@ description: Setup dan audit Scalev untuk Meta Ads (Pixel, Conversions API, even
 Otomatis: setiap aktivitas yang berhasil (pengaturan diubah, iklan dibuat/diterbitkan, trik baru teruji) langsung diperbarui di skill ini (Status build / Kondisi audit / Trik + baris changelog), lalu disinkronkan ke repo emailbagusinid/bagusin-skills (SKILL.md, claude-skill.md, chatgpt-instructions.md, skill.yaml version) dan di-push. Tidak perlu menunggu diminta.
 
 ## Changelog
+- 4 Des 2026 v3.7.7: sheet Monitoring diperbarui untuk kampanye R2 (data kampanye lama tetap dihitung dalam modal Rp5 juta).
 - 4 Des 2026 v3.7.6: aturan Matikan dari sheet; kampanye lama dimatikan; kampanye R2 CBO Rp200rb (2 ad set ke LP A, 4 video baru + 2 gambar CTR tertinggi) dibuat sebagai draf.
 - 5 Des 2026 v3.7.5: mematikan iklan Rp0 + jebakan urutan baris saat toggle.
 - 4 Des 2026 v3.7.4: hasil dan cara audit landing page.

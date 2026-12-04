@@ -80,3 +80,5 @@ Detail lengkap (helper JS, peta menu Scalev, uji terima) ada di `SKILL.md`.
 Ads Manager via Chrome (MCP tanpa insights). Cocokkan Purchase dengan Scalev Orders, pisahkan order uji. Evaluasi ad set setelah spend ≥ Rp300rb; jangan edit selama pembelajaran.
 
 Update 4 Des 2026 (v3.7.6): kampanye lama dimatikan; kampanye R2 CBO Rp200rb/hari, 2 ad set ke LP A, 4 video baru + 2 gambar CTR tertinggi, disiapkan sebagai draf. Aturan: Keputusan "Matikan" di sheet Monitoring = matikan iklan di Ads Manager.
+
+Update 4 Des 2026 (v3.7.7): sheet Monitoring memakai kampanye R2 (CBO Rp200rb/hari, 12 iklan); belanja kampanye lama tetap dihitung dalam modal Rp5 juta, target tidak berubah.
