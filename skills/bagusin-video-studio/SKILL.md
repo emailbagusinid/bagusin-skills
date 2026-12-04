@@ -26,12 +26,36 @@ Skill ini **bukan** skill isi/konten. Naskah, angle, dan klaim diatur skill alur
 - Naskah terkunci video kesehatan: `~/workspace/remotion/doodle-explainer/naskah-*.md`.
 - Semua path yang di skill lama berbentuk Windows (`D:\...`) artinya `~/bagusin/...` di VM ini. Perintah PowerShell diganti padanan bash.
 
+## Sumber skill: repo bagusin-skills (satu tempat)
+
+Sejak 4 Des 2026 semua skill studio video ada di repo ini, bukan hanya di bundle tar:
+
+| Skill | Lokasi di repo |
+|---|---|
+| Editor video, brand, **lessons** | `skills/bagusin-video/` (`SKILL.md`, `brand.md`, `lessons.md`, `references/`, `scripts/`) |
+| Video edukasi kesehatan | `skills/health-explainer-video/` |
+| Stok reels kesehatan harian | `skills/health-reels-daily/` |
+| Remotion (resmi, pihak ketiga) | `vendor/remotion-skills/remotion-*/` |
+| Instagram (MIT, pihak ketiga) | `vendor/ig-skills/ig-*/` |
+
+Di VM: clone/pull repo ini (mis. `~/bagusin-skills`), lalu salin ke proyek agar Claude Code memuatnya otomatis:
+
+```bash
+cd ~/bagusin-skills && git pull
+mkdir -p ~/bagusin/video/.claude/skills ~/bagusin/.claude/skills
+rsync -a skills/bagusin-video/ ~/bagusin/video/.claude/skills/bagusin-video/
+rsync -a vendor/remotion-skills/ vendor/ig-skills/ ~/bagusin/video/.claude/skills/ --exclude LICENSE --exclude SOURCE.md
+rsync -a skills/health-explainer-video skills/health-reels-daily ~/bagusin/.claude/skills/
+```
+
+Pelajaran baru: tulis di `lessons.md` salinan proyek, lalu salin balik ke `skills/bagusin-video/lessons.md` di repo dan kirim lewat branch + pull request (jangan push langsung ke `main`).
+
 ## Sebelum mengerjakan video apa pun
 
-1. Baca `~/bagusin/video/.claude/skills/bagusin-video/SKILL.md`, `brand.md`, dan `lessons.md`.
-2. Untuk Remotion, baca skill `~/bagusin/video/.claude/skills/remotion-*/SKILL.md` yang relevan (mulai dari `remotion-best-practices`).
-3. Untuk video edukasi kesehatan: `~/bagusin/.claude/skills/health-explainer-video/SKILL.md`. Untuk stok reels harian: `~/bagusin/.claude/skills/health-reels-daily/SKILL.md`.
-4. Untuk Instagram: `~/bagusin/video/.claude/skills/ig-*/SKILL.md`.
+1. Baca `skills/bagusin-video/SKILL.md`, `brand.md`, dan `lessons.md` (atau salinannya di `~/bagusin/video/.claude/skills/bagusin-video/`).
+2. Untuk Remotion, baca skill `remotion-*` yang relevan (mulai dari `remotion-best-practices`).
+3. Untuk video edukasi kesehatan: `health-explainer-video`. Untuk stok reels harian: `health-reels-daily`.
+4. Untuk Instagram: `ig-*`.
 
 ## Setup studio di VM baru
 

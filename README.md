@@ -30,6 +30,19 @@ skills/
 - **muse-video-prompt-skill** — Prompt engineering workflow for Muse built-in video generation: six-part prompt templates, multi-segment stitching with snapshot chaining, and frame verification with a local ffprobe/ffmpeg script. Note: built-in video generation is currently blocked upstream by region (403 video_not_available, per the skill README as of 1 Dec 2026) — generation may not work until the block lifts.
 - **google-ai-studio-app** — DIARSIPKAN, jangan dipakai. Aplikasi Google AI Studio sudah dihapus atas perintah Boss 29 Nov 2026; digantikan oleh gemini-canvas-app.
 
+- **bagusin-video** — Editor video profesional BAGUSIN dan Coach Arifin: edit talking head, subtitle Indonesia dari audio asli, B-roll, musik/SFX, motion graphics Remotion, reels/Shorts, dan draf CapCut. Berisi `brand.md` dan `lessons.md` (semua pelajaran kerja studio video).
+
+- **health-explainer-video** — Video pendek 9:16 edukasi kesehatan/sains populer dari brief: naskah, narasi, caption sinkron, adegan animasi Remotion (notebook doodle / cinematic cutaway), SFX, render MP4 + cover.
+
+- **health-reels-daily** — Workflow harian stok reels kesehatan: jaga stok 3 hari, produksi yang kurang, tunggu persetujuan, lalu jadwalkan ke akun bertag kesehatan.
+
+## Skill pihak ketiga (vendor/)
+
+Disalin apa adanya dari sumber aslinya; jangan diedit di sini. Sumber dan lisensi di `SOURCE.md` masing-masing.
+
+- **vendor/remotion-skills/** — 13 skill resmi Remotion (`remotion-best-practices`, `remotion-captions`, `remotion-render`, dst.) dari `remotion-dev/skills`.
+- **vendor/ig-skills/** — 13 skill Instagram (`ig-reel`, `ig-caption`, `ig-carousel`, dst.) dari `Jakeschincariol/instagram-agent-skill`, lisensi MIT.
+
 ## Cara pakai
 
 - **Muse:** pakai `SKILL.md` dan `skill.yaml` di folder skill.

@@ -15,7 +15,7 @@ Skill ini menjalankan studio video Bagusin dan Esok Jago AI di VM Muse: merender
 
 ## Sebelum mengerjakan video apa pun
 
-Baca skill `bagusin-video` (`SKILL.md`, `brand.md`, `lessons.md`) dan skill Remotion yang relevan (mulai dari `remotion-best-practices`). Untuk video kesehatan, baca juga skill video edukasi kesehatannya; untuk Instagram, skill `ig-*`.
+Baca skill `bagusin-video` (`SKILL.md`, `brand.md`, `lessons.md`) dan skill Remotion yang relevan (mulai dari `remotion-best-practices`). Untuk video kesehatan, baca juga skill video edukasi kesehatannya; untuk Instagram, skill `ig-*`. Semua skill itu ada di repo bagusin-skills: `skills/bagusin-video/`, `skills/health-explainer-video/`, `skills/health-reels-daily/`, `vendor/remotion-skills/`, `vendor/ig-skills/`.
 
 ## Setup studio di VM baru
 

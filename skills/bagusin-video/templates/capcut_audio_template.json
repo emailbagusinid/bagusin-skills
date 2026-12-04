@@ -1,0 +1,223 @@
+{
+ "note": "Template trek audio CapCut 9.7.1, diambil dari draf 1029 (7 Nov 2026).",
+ "track": {
+  "id": "23921BE5-D0C8-4af2-86DD-5775B4117F95",
+  "type": "audio",
+  "flag": 0,
+  "attribute": 0,
+  "name": "",
+  "is_default_name": true
+ },
+ "segment": {
+  "id": "2BEF2386-E16E-418d-8200-7DBD2958EF63",
+  "source_timerange": {
+   "start": 0,
+   "duration": 43833333
+  },
+  "target_timerange": {
+   "start": 0,
+   "duration": 43833333
+  },
+  "render_timerange": {
+   "start": 0,
+   "duration": 0
+  },
+  "desc": "",
+  "state": 0,
+  "speed": 1.0,
+  "is_loop": false,
+  "is_tone_modify": false,
+  "reverse": false,
+  "intensifies_audio": false,
+  "cartoon": false,
+  "volume": 1.0,
+  "last_nonzero_volume": 1.0,
+  "clip": null,
+  "uniform_scale": null,
+  "material_id": "2EE3C2A9-9B21-43c4-949A-16E79DAEC0B6",
+  "extra_material_refs": [
+   "4A60C433-6740-4095-B9E8-815F305467CB",
+   "86194A60-9E03-4718-8757-05ED4B462ABA",
+   "FD8D3E47-FFFF-4af6-BA1C-D1532A3AB05B",
+   "77AD4DCA-1FFE-4a68-9BB3-E263B4AB20E1",
+   "8B11238A-0EEF-4478-A77D-95623E1B6599"
+  ],
+  "render_index": 0,
+  "keyframe_refs": [],
+  "enable_lut": false,
+  "enable_adjust": false,
+  "enable_hsl": false,
+  "visible": true,
+  "group_id": "",
+  "enable_color_curves": true,
+  "enable_hsl_curves": true,
+  "track_render_index": 5,
+  "hdr_settings": null,
+  "enable_color_wheels": true,
+  "track_attribute": 0,
+  "is_placeholder": false,
+  "template_id": "",
+  "enable_smart_color_adjust": false,
+  "template_scene": "default",
+  "common_keyframes": [],
+  "caption_info": null,
+  "responsive_layout": {
+   "enable": false,
+   "target_follow": "",
+   "size_layout": 0,
+   "horizontal_pos_layout": 0,
+   "vertical_pos_layout": 0
+  },
+  "enable_color_match_adjust": false,
+  "enable_color_correct_adjust": false,
+  "enable_adjust_mask": false,
+  "raw_segment_id": "",
+  "lyric_keyframes": null,
+  "enable_video_mask": true,
+  "digital_human_template_group_id": "",
+  "color_correct_alg_result": "",
+  "source": "segmentsourcenormal",
+  "enable_mask_stroke": false,
+  "enable_mask_shadow": false
+ },
+ "material": {
+  "id": "2EE3C2A9-9B21-43c4-949A-16E79DAEC0B6",
+  "type": "extract_music",
+  "name": "VO-SEREE-2.mp3",
+  "duration": 43833333,
+  "path": "C:/Users/<user>/Downloads/VO-SEREE-2.mp3",
+  "category_name": "local",
+  "wave_points": [],
+  "music_id": "4cf8af66-54da-457a-8491-7e86c7ab6053",
+  "app_id": 0,
+  "text_id": "",
+  "tone_type": "",
+  "source_platform": 0,
+  "video_id": "",
+  "effect_id": "",
+  "resource_id": "",
+  "third_resource_id": "",
+  "category_id": "",
+  "intensifies_path": "",
+  "formula_id": "",
+  "check_flag": 1,
+  "team_id": "",
+  "local_material_id": "418d8c33-0dd8-4e2f-84e3-8da7561217c2",
+  "tone_speaker": "",
+  "mock_tone_speaker": "",
+  "tone_effect_id": "",
+  "tone_effect_name": "",
+  "tone_platform": "",
+  "cloned_model_type": "",
+  "tone_category_id": "",
+  "tone_category_name": "",
+  "tone_second_category_id": "",
+  "tone_second_category_name": "",
+  "tone_emotion_name_key": "",
+  "tone_emotion_style": "",
+  "tone_emotion_role": "",
+  "tone_emotion_selection": "",
+  "tone_emotion_scale": 0.0,
+  "moyin_emotion": "",
+  "request_id": "",
+  "query": "",
+  "search_id": "",
+  "sound_separate_type": "",
+  "is_text_edit_overdub": false,
+  "is_ugc": false,
+  "is_ai_clone_tone": false,
+  "is_ai_clone_tone_post": false,
+  "source_from": "",
+  "copyright_limit_type": "none",
+  "aigc_history_id": "",
+  "aigc_item_id": "",
+  "music_source": "",
+  "pgc_id": "",
+  "pgc_name": "",
+  "similiar_music_info": {
+   "original_song_id": "",
+   "original_song_name": ""
+  },
+  "ai_music_type": 0,
+  "ai_music_enter_from": "",
+  "lyric_type": 0,
+  "tts_task_id": "",
+  "tts_generate_scene": "",
+  "ai_music_generate_scene": 0,
+  "tts_benefit_info": {
+   "benefit_type": "none",
+   "benefit_log_id": "",
+   "benefit_log_extra": "",
+   "benefit_amount": -1
+  }
+ },
+ "refs": [
+  {
+   "kind": "speeds",
+   "material": {
+    "id": "4A60C433-6740-4095-B9E8-815F305467CB",
+    "type": "speed",
+    "mode": 0,
+    "speed": 1.0,
+    "curve_speed": null
+   }
+  },
+  {
+   "kind": "placeholder_infos",
+   "material": {
+    "id": "86194A60-9E03-4718-8757-05ED4B462ABA",
+    "type": "placeholder_info",
+    "meta_type": "none",
+    "res_path": "",
+    "res_text": "",
+    "error_path": "",
+    "error_text": ""
+   }
+  },
+  {
+   "kind": "beats",
+   "material": {
+    "id": "FD8D3E47-FFFF-4af6-BA1C-D1532A3AB05B",
+    "type": "beats",
+    "enable_ai_beats": false,
+    "gear": 404,
+    "gear_count": 0,
+    "mode": 404,
+    "user_beats": [],
+    "user_delete_ai_beats": null,
+    "ai_beats": {
+     "melody_url": "",
+     "melody_path": "",
+     "beats_url": "",
+     "beats_path": "",
+     "melody_percents": [
+      0.0
+     ],
+     "beat_speed_infos": []
+    }
+   }
+  },
+  {
+   "kind": "sound_channel_mappings",
+   "material": {
+    "id": "77AD4DCA-1FFE-4a68-9BB3-E263B4AB20E1",
+    "type": "none",
+    "audio_channel_mapping": 0,
+    "is_config_open": false
+   }
+  },
+  {
+   "kind": "vocal_separations",
+   "material": {
+    "id": "8B11238A-0EEF-4478-A77D-95623E1B6599",
+    "type": "vocal_separation",
+    "choice": 0,
+    "removed_sounds": [],
+    "time_range": null,
+    "production_path": "",
+    "final_algorithm": "",
+    "enter_from": ""
+   }
+  }
+ ]
+}

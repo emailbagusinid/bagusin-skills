@@ -1,0 +1,5 @@
+name: "health_reels_daily"
+title: "Health Reels Daily"
+description: "Workflow harian stok reels kesehatan: jaga stok 3 hari video siap tayang, produksi yang kurang (naskah, VO Arifin BSD, visual Remotion, musik Mixkit), tunggu persetujuan, lalu jadwalkan ke akun bertag kesehatan."
+category: "Work and knowledge"
+include_in_prompt: true
