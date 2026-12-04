@@ -1,0 +1,4 @@
+name: nexabot
+description: Generate video (teks/gambar→video, 3–15 detik, 720p/1080p, tanpa watermark), gambar premium, suara ElevenLabs, dan clone suara lewat NexaBot REST API v1 — untuk konten lain, bukan untuk flow video kesehatan.
+version: 1.0.0
+status: v1.0 — didokumentasikan dari https://nexabot.id/developers (dibaca 4 Des 2026); uji live belum dilakukan, menunggu API key Boss; harga 1 kredit dalam rupiah belum diketahui
