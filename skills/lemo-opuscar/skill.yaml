@@ -1,5 +1,0 @@
-name: "lemo_opuscar"
-title: "Lemo-Opuscar"
-description: "Direct and produce a short film made entirely in code, in one of the 99 styles of the Lemo-Opuscar library (painting, sketch, print, 3D, documentary, data maps, and more)."
-category: "Work and knowledge"
-include_in_prompt: true
