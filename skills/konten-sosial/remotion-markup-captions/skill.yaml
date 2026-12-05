@@ -1,0 +1,5 @@
+name: "remotion-markup-captions"
+title: "Remotion Markup dan Captions"
+description: "Rancang markup Remotion untuk B-roll dan motion pendek, lalu buat dan tampilkan captions yang terbaca di HP; tanpa rendering."
+category: "Work and knowledge"
+include_in_prompt: true
