@@ -1,0 +1,5 @@
+name: "jenis_video"
+title: "Jenis Video"
+description: "Referensi 24 gaya video dari belajarbuatvideoai.cloud/kuis — tanyakan jenisnya dulu sebelum membuat video apa pun (video kesehatan pengecualian: selalu doodle), lengkap dengan gerak yang teramati dan cara membuatnya."
+category: "Video"
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: "muse_video_prompt_skill"
+title: "Muse Video Prompt Skill"
+description: "Prompt engineering workflow for Muse built-in video generation: six-part prompt templates, multi-segment stitching with snapshot chaining, and frame verification with a local ffprobe/ffmpeg script. Note: built-in video generation is currently blocked upstream by region (403 video_not_available)."
+category: "Video"
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: "gemini_canvas_app"
+title: "Gemini Canvas App Builder"
+description: "Ubah alur kerja yang sudah terverifikasi menjadi aplikasi interaktif di Gemini Canvas: langkah berurutan yang bisa dikunci, rekomendasi AI di bagian penting, dropdown pilihan baku, dan mode manual yang tetap jalan tanpa ketergantungan pihak ketiga."
+category: "Aplikasi"
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: "kinetic_typography"
+title: "Kinetic Typography"
+description: "Animate headlines and title cards with kinetic typography — character/word/line staggers, mask/blur/wipe reveals, variable-font weight transitions, and text on a path — in CSS, GSAP, Framer Motion, and Remotion."
+category: "Video"
+include_in_prompt: true

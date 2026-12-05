@@ -1,0 +1,5 @@
+name: "doudou_remotion_whiteboard_skill"
+title: "Doudou Remotion Whiteboard"
+description: "Build whiteboard and hand-drawn animation videos in Remotion — a real pencil/hand follower with lift dynamics, hand-drawn shapes and arrows, cross-hatch sketch shading, handwritten text reveals, and five paper textures (sketch, blueprint, chalkboard, kraft, whiteboard)."
+category: "Video"
+include_in_prompt: true
