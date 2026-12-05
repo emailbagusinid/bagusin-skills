@@ -137,6 +137,7 @@ description: Setup dan audit Scalev untuk Meta Ads (Pixel, Conversions API, even
 - Tabel peristiwa: baris Pembelian menunjukkan jumlah, integrasi, EMQ, terakhir diterima. Panel ringkas hanya menampilkan parameter pixel browser.
 - Klik baris Pembelian → Lihat Detail → "Ringkasan peristiwa" (perincian per sumber, mis. "Conversions API via Scalev") → "Sampel aktivitas" → hover "6 parameter" tiap baris untuk value, currency, contents, URL checkout.
 - Tab Diagnosis: `.../dataset/<id>/diagnostics`.
+- Jika pemilik bilang "Scalev sudah terjual tapi Ads Manager belum tercatat" (teruji 5 Des 2026, order 261205QLFSJMG Rp149rb): buka order di Scalev → panel kanan "Purchase Event Triggered" (status konfirmasi CAPI + jam kirim) → "See Payload" (cek value, event_id = order ID, `fbc` berisi fbclid dari klik iklan, `fbp`, em/ph ter-hash). Order yang langsung Completed (QRIS DOKU) tetap memicu Purchase. Kalau payload lengkap dan ada `fbc`, penyebabnya hanya jeda pelaporan Ads Manager (event 17.23 sudah muncul sebagai 1 Pembelian di kampanye LPC dalam ~1 jam); refresh Ads Manager, jangan ubah setelan trigger. UTM term/content di panel "UTM & Others" menunjukkan ad set & iklan asal.
 - Set data yang tidak bisa diakses akun login menampilkan "Anda memerlukan akses" (user_permission_errors).
 
 ## Aturan kepatuhan materi iklan (dari brief Direct Purchase)
@@ -227,6 +228,7 @@ description: Setup dan audit Scalev untuk Meta Ads (Pixel, Conversions API, even
 Otomatis: setiap aktivitas yang berhasil (pengaturan diubah, iklan dibuat/diterbitkan, trik baru teruji) langsung diperbarui di skill ini (Status build / Kondisi audit / Trik + baris changelog), lalu disinkronkan ke repo emailbagusinid/bagusin-skills (SKILL.md, claude-skill.md, chatgpt-instructions.md, skill.yaml version) dan di-push. Tidak perlu menunggu diminta.
 
 ## Changelog
+- 5 Des 2026 v3.7.13: cara cek Purchase yang belum muncul di Ads Manager lewat Purchase Event Triggered + payload order Scalev (penjualan pertama R2 LPC, AS01 V01).
 - 4 Des 2026 v3.7.12: uji A/B Meta LP C vs LP D dibuat (biaya per pembelian, 4–12 Des).
 - 4 Des 2026 v3.7.11: CTA Pelajari selengkapnya + 12 judul huruf besar per ad set (identik LPC/LPD); cara isi judul via insertText; multi-pengiklan dimatikan; 2 kampanye R2 diterbitkan.
 - 4 Des 2026 v3.7.10: A/B LP C vs LP D disiapkan sebagai 2 kampanye draf Rp100rb; jebakan multi-pengiklan setelah duplikat; UTM tidak terbawa ke checkout; sheet disesuaikan.

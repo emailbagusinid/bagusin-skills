@@ -92,3 +92,5 @@ Update 4 Des 2026 (v3.7.10): A/B LP C vs LP D sebagai 2 kampanye CBO Rp100rb (dr
 Update 4 Des 2026 (v3.7.11): CTA semua iklan 'Pelajari selengkapnya'; judul huruf besar bervariasi per iklan dan ad set, relevan dengan copy; kampanye R2 LPC & LPD diterbitkan.
 
 Update 4 Des 2026 (v3.7.12): uji A/B Meta LP C vs LP D aktif s.d. 12 Des, metrik biaya per pembelian.
+
+Update 5 Des 2026 (v3.7.13): bila penjualan Scalev belum tampil di Ads Manager, cek order > Purchase Event Triggered > See Payload (fbc/fbp, value); biasanya hanya jeda pelaporan.
