@@ -1,5 +1,0 @@
-name: "doodle_explainer"
-title: "Doodle Explainer"
-description: "Buat video explainer vertikal gaya buku catatan doodle (latar kertas krem, spiral, maskot, teks kata per kata, kartu dan diagram draw-on) dari satu topik dan satu angle, dengan voiceover ElevenLabs dan render Remotion 1080x1920. Dipakai pertama untuk tema kesehatan."
-category: "Work and knowledge"
-include_in_prompt: true
