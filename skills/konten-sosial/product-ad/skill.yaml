@@ -1,0 +1,5 @@
+name: "product-ad"
+title: "Iklan Produk"
+description: "Buat iklan dari foto produk asli klien, lalu verifikasi produk, harga, dan penawaran terhadap sumber sebelum menyerahkan desain."
+category: "Work and knowledge"
+include_in_prompt: true

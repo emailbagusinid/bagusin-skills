@@ -1,0 +1,5 @@
+name: "design-feedback"
+title: "Audit Desain"
+description: "Audit carousel dan feed pada PNG yang diekspor dengan lensa hierarki, layout, copy, konsistensi, keterbacaan, dan kesesuaian, lengkap dengan tingkat High/Med/Low dan perbaikan konkret."
+category: "Work and knowledge"
+include_in_prompt: true

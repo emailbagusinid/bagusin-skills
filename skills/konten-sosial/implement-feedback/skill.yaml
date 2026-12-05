@@ -1,0 +1,5 @@
+name: "implement-feedback"
+title: "Terapkan Revisi"
+description: "Baca semua komentar revisi, terapkan perubahan yang jelas, dan pisahkan yang butuh keputusan pengguna atau tindakan manual."
+category: "Work and knowledge"
+include_in_prompt: true
